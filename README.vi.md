@@ -1,6 +1,6 @@
 # lumina-en2vi: model nhỏ dịch tiếng Anh sang tiếng Việt
 
-Status: 0.1.0
+Status: 0.1.1
 
 [English](README.md)
 
@@ -58,6 +58,13 @@ không bao giờ bị ghi đè.
 [examples/standalone.py](examples/standalone.py) dùng `model.zip` mà chỉ cần `ctranslate2` và
 `sentencepiece`, không cần phần còn lại của repo. Xem mục "Use the model without this code" trong
 [README.md](README.md).
+
+Viết bằng ngôn ngữ khác (Rust, C#, C++...) thì chuyển `standalone.py` sang rồi đối chiếu với
+[examples/cases.json](examples/cases.json): mỗi ca có câu vào, danh sách mảnh (`pieces`) phải gửi cho
+model và câu dịch cuối. `pieces` phải khớp từng mảnh; câu dịch khớp khi dùng đúng phiên bản thư
+viện ghi trong file.
+
+Trong `model.zip` có sẵn `standalone.py` và `cases.json` đúng phiên bản của model đó.
 
 ## Giấy phép
 Code và model: Apache-2.0, xem [LICENSE](LICENSE). Nguồn dữ liệu: [NOTICE](NOTICE). Một phần dữ

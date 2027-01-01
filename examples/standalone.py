@@ -1,7 +1,7 @@
 """Use model.zip from your own program, with nothing but CTranslate2 and SentencePiece.
 
     pip install ctranslate2 sentencepiece
-    python standalone.py FOLDER_OF_THE_UNPACKED_MODEL
+    python standalone.py [FOLDER_OF_THE_UNPACKED_MODEL]
 
 Copy this file and adapt it. SRT files, joining sentences and a better fallback for markup are
 in the `envi` package of the repository.
@@ -119,7 +119,9 @@ class Model:
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    model = Model(sys.argv[1] if len(sys.argv) > 1 else "model")
+    beside = Path(__file__).parent  # model.zip puts this file next to the model
+    default = beside if (beside / "model.bin").is_file() else "model"
+    model = Model(sys.argv[1] if len(sys.argv) > 1 else default)
     print(model.translate("I've been waiting for you all night."))
     print(model.translate("Come with me, I'll show you the way.", style="epic"))
     print(model.translate("I gave it to your brother.", style="casual", previous=["Where is the key?"]))

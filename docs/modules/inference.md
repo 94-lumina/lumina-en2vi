@@ -6,7 +6,7 @@ Status: approved 2026-12-27
 CTranslate2 with int8 weights. Release: model, tokenizer, model card, license, attribution.
 `.\envi release --repo FOLDER` fills a clone of the public repository and writes `dist/model.zip`;
 it commits nothing. It refuses a checkpoint trained on anything but public data, an export older
-than its checkpoint, uncommitted work, personal details, and a folder that is not the public
+than its checkpoint, a model that does not reproduce `examples/cases.json`, uncommitted work, personal details, and a folder that is not the public
 repository. Blocks marked private in the documents are left out.
 
 `python -I -m envi.export RUN_DIR` writes `RUN_DIR/ct2/` (int8, with the tokenizer). The library

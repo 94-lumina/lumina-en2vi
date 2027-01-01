@@ -1,6 +1,6 @@
 [project]
 name = "lumina-en2vi"
-version = "0.1.0"
+version = "0.1.1"
 description = "Small English to Vietnamese translation model for CPU inference"
 readme = "README.md"
 license = "Apache-2.0"

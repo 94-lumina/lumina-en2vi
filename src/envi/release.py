@@ -6,8 +6,12 @@ Nothing is committed or pushed. All checks run before anything is written.
 """
 
 import argparse
+import importlib.util
+import json
 import re
 import subprocess
+import sys
+import tomllib
 import zipfile
 from pathlib import Path
 
@@ -33,7 +37,9 @@ PUBLIC = [
     "uv.lock",
 ]
 MODEL_FILES = ["config.json", "model.bin", "shared_vocabulary.json", "spm.model"]
-PAPERS = ["LICENSE", "NOTICE", "MODEL_CARD.md"]
+# Packed with the model, so that each download holds the code and the cases of its own version.
+EXTRAS = {name: Path(name).name for name in (
+    "LICENSE", "NOTICE", "MODEL_CARD.md", "examples/standalone.py", "examples/cases.json")}
 _PRIVATE_BLOCK = re.compile(r"^<!-- private -->\n.*?^<!-- /private -->\n", re.MULTILINE | re.DOTALL)
 _PRIVATE_MARK = re.compile(r"<!-- /?private -->")
 
@@ -97,6 +103,22 @@ def _check_model(run: Path) -> Path:
     return export
 
 
+def _check_cases(source: Path, export: Path) -> None:
+    """The example must give, with this very model, what cases.json says it gives."""
+    version = tomllib.loads((source / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+    expected = json.loads((source / "examples/cases.json").read_text(encoding="utf-8"))
+    if expected["model"] != version:
+        raise Refused(f"examples/cases.json is for version {expected['model']}, not {version}")
+
+    spec = importlib.util.spec_from_file_location("make_cases", source / "examples/make_cases.py")
+    make_cases = importlib.util.module_from_spec(spec)
+    sys.modules.pop("standalone", None)  # take the one beside make_cases.py
+    spec.loader.exec_module(make_cases)
+    if make_cases.run(export.resolve(), expected["cases"]) != expected["cases"]:
+        raise Refused("this model does not give what examples/cases.json says; "
+                      "run examples/make_cases.py on it, check the differences and commit")
+
+
 def _check_personal_details(source: Path, files: dict[str, bytes]) -> None:
     terms = local_private_terms(source)
     findings = [
@@ -129,7 +151,7 @@ def release(source: Path, target: Path, run: Path, dist: Path, force: bool = Fal
     _check_target(source, target, force)
     files = _public_files(source)
     export = _check_model(run)
-    papers = {name: files[name] for name in PAPERS}
+    _check_cases(source, export)
     _check_personal_details(source, files | {"config.json": (export / "config.json").read_bytes()})
 
     dist.mkdir(parents=True, exist_ok=True)
@@ -137,8 +159,8 @@ def release(source: Path, target: Path, run: Path, dist: Path, force: bool = Fal
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as packed:
         for name in MODEL_FILES:
             packed.write(export / name, name)
-        for name, data in papers.items():
-            packed.writestr(name, data)
+        for name, packed_name in EXTRAS.items():
+            packed.writestr(packed_name, files[name])
     _replace_tree(target, files)
     return archive
 

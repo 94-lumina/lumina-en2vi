@@ -1,6 +1,6 @@
-# Model card: lumina-en2vi 0.1.0
+# Model card: lumina-en2vi 0.1.1
 
-Status: 0.1.0
+Status: 0.1.1
 
 ## Model
 - Task: English to Vietnamese, one line at a time, with a style tag and up to two previous
@@ -10,6 +10,8 @@ Status: 0.1.0
 - Tokenizer: SentencePiece, 32,000 pieces.
 - Release format: CTranslate2 int8, about 85 MB, CPU.
 - License: Apache-2.0.
+
+0.1.1 has the same weights as 0.1.0; `model.zip` now also holds `standalone.py` and `cases.json`.
 
 ## Intended use
 Game and film subtitles and near real-time captions. Not for legal, medical, or other text where

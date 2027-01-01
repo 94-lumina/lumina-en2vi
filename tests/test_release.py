@@ -1,3 +1,4 @@
+import json
 import os
 import subprocess
 import zipfile
@@ -34,7 +35,13 @@ def source(tmp_path):
                  "docs/decisions.md"]:
         write(folder, name)
     write(folder, "docs/modules/data.md", "shared\n<!-- private -->\nsecret plan\n<!-- /private -->\nend\n")
-    write(folder, ".gitignore", "/runs/\n/dist/\n")
+    write(folder, "pyproject.toml", '[project]\nversion = "1.2.3"\n')
+    write(folder, "examples/standalone.py")
+    # Stands in for the real one: "translating" returns what the model folder's config says.
+    write(folder, "examples/make_cases.py", "def run(folder, cases):\n"
+          "    return [case | {'output': (folder / 'config.json').read_text()} for case in cases]\n")
+    write(folder, "examples/cases.json", json.dumps({"model": "1.2.3", "cases": [{"output": "x\n"}]}))
+    write(folder, ".gitignore", "/runs/\n/dist/\n__pycache__/\n")
     commit(folder)
 
     run = folder / "runs" / "public" / "styles"
@@ -66,15 +73,15 @@ def test_only_the_public_files_are_exported_without_private_parts(source, target
     run(source, target)
     assert files(target) == [
         ".gitignore", "LICENSE", "MODEL_CARD.md", "NOTICE", "README.md", "docs/modules/data.md",
-        "pyproject.toml", "src/envi/a.py", "tests/test_a.py", "testsets/t.csv",
+        "examples/cases.json", "examples/make_cases.py", "examples/standalone.py", "pyproject.toml", "src/envi/a.py", "tests/test_a.py", "testsets/t.csv",
     ]
     assert (target / "docs/modules/data.md").read_bytes() == b"shared\nend\n"
 
 
-def test_the_model_zip_holds_the_model_and_its_papers(source, target):
+def test_the_model_zip_holds_the_model_its_papers_and_its_example(source, target):
     archive = run(source, target)
     with zipfile.ZipFile(archive) as packed:
-        assert sorted(packed.namelist()) == sorted([*release.MODEL_FILES, "LICENSE", "NOTICE", "MODEL_CARD.md"])
+        assert sorted(packed.namelist()) == sorted([*release.MODEL_FILES, "LICENSE", "NOTICE", "MODEL_CARD.md", "standalone.py", "cases.json"])
 
 
 def test_files_gone_from_the_source_are_removed_but_the_history_stays(source, target):
@@ -158,3 +165,14 @@ def test_files_git_ignores_in_the_public_folder_are_kept(source, target):
     run(source, target)
     assert (target / "model/model.bin").read_text(encoding="utf-8") == "downloaded\n"
     assert not (target / "pkg").exists()
+
+
+def test_a_model_that_does_not_reproduce_the_cases_is_refused(source, target):
+    write(source / "runs/public/styles/ct2", "config.json", "another model\n")
+    refused(source, target, "make_cases")
+
+
+def test_cases_made_for_another_version_are_refused(source, target):
+    write(source, "pyproject.toml", '[project]\nversion = "1.2.4"\n')
+    commit(source)
+    refused(source, target, "1.2.4")

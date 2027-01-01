@@ -1,6 +1,6 @@
 # lumina-en2vi: small English to Vietnamese translation
 
-Status: 0.1.0
+Status: 0.1.1
 
 [Tiếng Việt](README.vi.md)
 
@@ -77,6 +77,15 @@ program. Passing a plain sentence to the model does not work; the input must be:
    The style tag is always there; the two earlier English lines are optional.
 
 Decode the first hypothesis with the same `spm.model`.
+
+`model.zip` holds the `standalone.py` and `cases.json` of its own version; use those with that
+model.
+
+**Writing this in another language** (Rust, C#, C++, ...): CTranslate2 and SentencePiece are C++
+libraries with third-party bindings. Port `standalone.py`, then run your code over
+[examples/cases.json](examples/cases.json). Each case has the input (`text`, `style`,
+`previous`), the `pieces` the model must be given (`null`: do not call it) and the final `output`.
+The pieces must match exactly; the output matches with the versions named in the file.
 
 ## Training
 `uv sync --extra train --group data`, then see [data](docs/modules/data.md) and
