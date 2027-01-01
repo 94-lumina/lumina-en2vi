@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import subprocess
@@ -7,6 +8,18 @@ import pytest
 import torch
 
 from envi import release
+
+
+SCORES = {"dialogue": 40.0}
+
+
+@pytest.fixture(autouse=True)
+def no_real_scoring(monkeypatch):
+    monkeypatch.setattr(release, "_score", lambda source, export: SCORES)
+
+
+def scores_file(source):
+    return source / "docs/ops/scores.json"
 
 
 def git(folder, *args):
@@ -42,6 +55,9 @@ def source(tmp_path):
           "    return [case | {'output': (folder / 'config.json').read_text()} for case in cases]\n")
     write(folder, "examples/cases.json", json.dumps({"model": "1.2.3", "cases": [{"output": "x\n"}]}))
     write(folder, ".gitignore", "/runs/\n/dist/\n__pycache__/\n")
+    write(folder, "docs/ops/changes.md", "## 1.2.3\nNew things.\n\n### Changes\n- One.\n\n### Upgrade\nNone\n")
+    weights = hashlib.sha256(b"x\n").hexdigest()
+    write(folder, "docs/ops/scores.json", json.dumps({"1.2.3": {"weights": weights, "chrf": SCORES}}))
     commit(folder)
 
     run = folder / "runs" / "public" / "styles"
@@ -176,3 +192,25 @@ def test_cases_made_for_another_version_are_refused(source, target):
     write(source, "pyproject.toml", '[project]\nversion = "1.2.4"\n')
     commit(source)
     refused(source, target, "1.2.4")
+
+
+def test_the_release_notes_are_written_beside_the_model(source, target):
+    run(source, target)
+    written = (source / "dist/release-notes.md").read_text(encoding="utf-8")
+    assert written.startswith("New things.\n") and "| Dialogue | 40.0 |" in written
+    assert "`standalone.py`" in written
+
+
+def test_scores_not_yet_recorded_are_written_down_for_a_commit(source, target):
+    scores_file(source).write_text("{}\n", encoding="utf-8")
+    commit(source)
+    refused(source, target, "commit")
+    assert json.loads(scores_file(source).read_text(encoding="utf-8"))["1.2.3"]["chrf"] == SCORES
+    commit(source)
+    run(source, target)
+
+
+def test_a_version_without_notes_is_refused(source, target):
+    write(source, "docs/ops/changes.md", "# Changes\n")
+    commit(source)
+    refused(source, target, "1.2.3")

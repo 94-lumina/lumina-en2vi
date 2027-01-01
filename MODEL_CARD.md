@@ -35,7 +35,7 @@ glossary, 100 markup lines), written for this project.
 
 | Test set | lumina-en2vi, style given | lumina-en2vi, `neutral` only | OPUS-MT en-vi |
 |---|---|---|---|
-| Dialogue | 44.9 | 38.9 | 35.6 |
+| Dialogue | 44.8 | 38.8 | 35.6 |
 | Style contrast | 53.0 | 35.8 | 37.7 |
 | Glossary | 47.7 | 41.3 | 37.1 |
 | Markup | 61.7 | 54.2 | 41.3 |

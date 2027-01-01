@@ -73,5 +73,5 @@ write "Ông/Bà" in formal lines. Synthetic data needs filters for both.
 
 ## Style stage
 Fine-tuned model, int8, greedy, 2027-01-01. chrF with the style tag / with `neutral` only: dialogue
-44.9 / 38.9, style contrast 53.0 / 35.8, glossary 47.7 / 41.3, markup 61.7 / 54.2, every
+44.8 / 38.8, style contrast 53.0 / 35.8, glossary 47.7 / 41.3, markup 61.7 / 54.2, every
 protected token kept. Latency on 4 CPU threads: p50 13 ms, p95 20 ms.

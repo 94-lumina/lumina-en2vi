@@ -6,15 +6,18 @@ Nothing is committed or pushed. All checks run before anything is written.
 """
 
 import argparse
+import hashlib
 import importlib.util
 import json
 import re
 import subprocess
 import sys
+import tempfile
 import tomllib
 import zipfile
 from pathlib import Path
 
+from envi import release_notes
 from envi.hygiene import local_private_terms, scan_text
 
 # What the public repository holds. A name ending in "/" takes the whole folder.
@@ -40,6 +43,7 @@ MODEL_FILES = ["config.json", "model.bin", "shared_vocabulary.json", "spm.model"
 # Packed with the model, so that each download holds the code and the cases of its own version.
 EXTRAS = {name: Path(name).name for name in (
     "LICENSE", "NOTICE", "MODEL_CARD.md", "examples/standalone.py", "examples/cases.json")}
+CHANGES, SCORES = "docs/ops/changes.md", "docs/ops/scores.json"
 _PRIVATE_BLOCK = re.compile(r"^<!-- private -->\n.*?^<!-- /private -->\n", re.MULTILINE | re.DOTALL)
 _PRIVATE_MARK = re.compile(r"<!-- /?private -->")
 
@@ -103,9 +107,48 @@ def _check_model(run: Path) -> Path:
     return export
 
 
+def _version(source: Path) -> str:
+    return tomllib.loads((source / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+
+
+def _score(source: Path, export: Path) -> dict[str, float]:
+    """chrF of this export on each test set, with the style of every line given."""
+    from envi.eval import runner
+    from envi.eval.prompts import contexts
+    from envi.translate import Translator
+
+    translator = Translator(export, threads=4)
+
+    def translate_set(rows):
+        return translator.translate_batch([r["english"] for r in rows], [r["style"] for r in rows], contexts(rows))
+
+    with tempfile.TemporaryDirectory() as out:
+        summary = runner.evaluate(translate_set, source / "testsets", Path(out))
+    return {name: round(result["chrf"], 1) for name, result in summary["sets"].items()}
+
+
+def _release_notes(source: Path, export: Path) -> str:
+    version = _version(source)
+    changes, scores = source / CHANGES, source / SCORES
+    try:
+        written = release_notes.section(changes.read_text(encoding="utf-8") if changes.is_file() else "", version)
+    except ValueError as error:
+        raise Refused(f"{CHANGES}: {error}") from error
+
+    records = json.loads(scores.read_text(encoding="utf-8")) if scores.is_file() else {}
+    record = {"weights": hashlib.sha256((export / "model.bin").read_bytes()).hexdigest(),
+              "chrf": _score(source, export)}
+    if records.get(version) != record:
+        records[version] = record
+        scores.parent.mkdir(parents=True, exist_ok=True)
+        scores.write_text(json.dumps(records, indent=1) + "\n", encoding="utf-8", newline="\n")
+        raise Refused(f"wrote the scores of {version} to {SCORES}; check them, commit and run again")
+    return release_notes.render(version, written, records, [*MODEL_FILES, *EXTRAS.values()])
+
+
 def _check_cases(source: Path, export: Path) -> None:
     """The example must give, with this very model, what cases.json says it gives."""
-    version = tomllib.loads((source / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+    version = _version(source)
     expected = json.loads((source / "examples/cases.json").read_text(encoding="utf-8"))
     if expected["model"] != version:
         raise Refused(f"examples/cases.json is for version {expected['model']}, not {version}")
@@ -152,10 +195,13 @@ def release(source: Path, target: Path, run: Path, dist: Path, force: bool = Fal
     files = _public_files(source)
     export = _check_model(run)
     _check_cases(source, export)
-    _check_personal_details(source, files | {"config.json": (export / "config.json").read_bytes()})
+    description = _release_notes(source, export)
+    going_out = {"config.json": (export / "config.json").read_bytes(), "release-notes.md": description.encode()}
+    _check_personal_details(source, files | going_out)
 
     dist.mkdir(parents=True, exist_ok=True)
     archive = dist / "model.zip"
+    (dist / "release-notes.md").write_text(description, encoding="utf-8", newline="\n")
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as packed:
         for name in MODEL_FILES:
             packed.write(export / name, name)
@@ -178,7 +224,8 @@ def main(argv: list[str] | None = None) -> None:
     except Refused as error:
         parser.error(str(error))
     print(f"public files -> {args.repo}\nmodel -> {archive} ({archive.stat().st_size / 1e6:.0f} MB)")
-    print("Nothing is committed. Review the changes there, then commit and push.")
+    print("release notes -> dist/release-notes.md")
+    print("Nothing is committed. Review the changes there, then commit and push (docs/ops/release.md).")
 
 
 if __name__ == "__main__":
