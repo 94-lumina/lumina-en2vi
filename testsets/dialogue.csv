@@ -1,0 +1,501 @@
+﻿id,scene,setting,speaker,style,english,vietnamese,reviewed
+D001,S01,Hai người bạn rủ nhau chơi game buổi tối,Minh,casual,Are you free tonight?,Tối nay cậu rảnh không?,x
+D002,S01,Hai người bạn rủ nhau chơi game buổi tối,Lan,casual,Depends. What do you have in mind?,Còn tuỳ. Cậu định làm gì?,x
+D003,S01,Hai người bạn rủ nhau chơi game buổi tối,Minh,casual,That co-op game finally got its update.,Cái game co-op đó cuối cùng cũng có bản cập nhật rồi.,x
+D004,S01,Hai người bạn rủ nhau chơi game buổi tối,Lan,casual,No way. The one with the lighthouse?,Không thể nào. Cái game có ngọn hải đăng ấy hả?,x
+D005,S01,Hai người bạn rủ nhau chơi game buổi tối,Minh,casual,That's the one. I saved your character.,Đúng nó đấy. Mình vẫn giữ nhân vật của cậu.,x
+D006,S01,Hai người bạn rủ nhau chơi game buổi tối,Lan,casual,You're kidding. I thought you deleted it.,Cậu đùa à. Mình cứ tưởng cậu xoá rồi.,x
+D007,S01,Hai người bạn rủ nhau chơi game buổi tối,Minh,casual,I would never do that to you.,Mình không đời nào làm thế với cậu đâu.,x
+D008,S01,Hai người bạn rủ nhau chơi game buổi tối,Lan,casual,"Fine, but you owe me snacks.","Được thôi, nhưng cậu nợ mình đồ ăn vặt đấy.",x
+D009,S01,Hai người bạn rủ nhau chơi game buổi tối,Minh,casual,Deal. Don't be late this time.,Chốt. Lần này đừng có đến muộn nhé.,x
+D010,S01,Hai người bạn rủ nhau chơi game buổi tối,Lan,casual,I was late once! Once!,Mình muộn có một lần! Đúng một lần!,x
+D011,S02,Game hướng dẫn người chơi mới,Guide,neutral,Welcome to the training grounds.,Chào mừng đến với khu huấn luyện.,x
+D012,S02,Game hướng dẫn người chơi mới,Guide,neutral,Use the left stick to move.,Dùng cần trái để di chuyển.,x
+D013,S02,Game hướng dẫn người chơi mới,Guide,neutral,You can hold the button to charge your attack.,Bạn có thể giữ nút để tụ lực đòn đánh.,x
+D014,S02,Game hướng dẫn người chơi mới,Player,neutral,What happens if I run out of stamina?,Nếu tôi hết thể lực thì sao?,x
+D015,S02,Game hướng dẫn người chơi mới,Guide,neutral,You won't be able to dodge until it recovers.,Bạn sẽ không né được cho đến khi thể lực hồi lại.,x
+D016,S02,Game hướng dẫn người chơi mới,Player,neutral,Got it. Where do I go next?,Hiểu rồi. Tiếp theo tôi đi đâu?,x
+D017,S02,Game hướng dẫn người chơi mới,Guide,neutral,Follow the marker to the old bridge.,Đi theo điểm đánh dấu đến cây cầu cũ.,x
+D018,S02,Game hướng dẫn người chơi mới,Guide,neutral,Be careful. Some enemies hide in the tall grass.,Cẩn thận. Một số kẻ địch nấp trong đám cỏ cao.,x
+D019,S02,Game hướng dẫn người chơi mới,Player,neutral,I don't see anything.,Tôi chẳng thấy gì cả.,x
+D020,S02,Game hướng dẫn người chơi mới,Guide,neutral,That's usually the problem.,Vấn đề thường nằm ở chỗ đó.,x
+D021,S03,"Phiên toà, luật sư chất vấn nhân chứng",Lawyer,formal,Please state your name for the record.,Xin ông cho biết họ tên để ghi vào biên bản.,x
+D022,S03,"Phiên toà, luật sư chất vấn nhân chứng",Witness,formal,My name is Daniel Reeves.,Tôi tên là Daniel Reeves.,x
+D023,S03,"Phiên toà, luật sư chất vấn nhân chứng",Lawyer,formal,Where were you on the night of the fourth?,Đêm mùng bốn ông đã ở đâu?,x
+D024,S03,"Phiên toà, luật sư chất vấn nhân chứng",Witness,formal,I was working late at the warehouse.,Tôi làm thêm giờ ở nhà kho.,x
+D025,S03,"Phiên toà, luật sư chất vấn nhân chứng",Lawyer,formal,Can anyone confirm that?,Có ai xác nhận được điều đó không?,x
+D026,S03,"Phiên toà, luật sư chất vấn nhân chứng",Witness,formal,The security guard saw me leave around midnight.,Bảo vệ có thấy tôi ra về vào khoảng nửa đêm.,x
+D027,S03,"Phiên toà, luật sư chất vấn nhân chứng",Lawyer,formal,And yet your car was seen across town.,Thế nhưng xe của ông lại được nhìn thấy ở đầu bên kia thành phố.,x
+D028,S03,"Phiên toà, luật sư chất vấn nhân chứng",Witness,formal,I lent it to my brother that week.,Tuần đó tôi cho em trai mượn xe.,x
+D029,S03,"Phiên toà, luật sư chất vấn nhân chứng",Lawyer,formal,"Your Honor, I would like to present new evidence.","Thưa quý toà, tôi xin được trình bằng chứng mới.",x
+D030,S03,"Phiên toà, luật sư chất vấn nhân chứng",Judge,formal,"You may proceed, but be brief.","Mời luật sư tiếp tục, nhưng hãy ngắn gọn.",x
+D031,S04,Đối đầu giữa hai tay giang hồ,Vince,rough,"Well, look who decided to show up.","Chà, xem ai cuối cùng cũng chịu vác mặt đến kìa.",x
+D032,S04,Đối đầu giữa hai tay giang hồ,Ray,rough,"Where's my money, Vince?","Tiền của tao đâu, Vince?",x
+D033,S04,Đối đầu giữa hai tay giang hồ,Vince,rough,Relax. You'll get it.,Bình tĩnh. Rồi mày sẽ có.,x
+D034,S04,Đối đầu giữa hai tay giang hồ,Ray,rough,You said that last month.,Tháng trước mày cũng nói thế.,x
+D035,S04,Đối đầu giữa hai tay giang hồ,Vince,rough,Are you calling me a liar?,Mày bảo tao nói dối đấy à?,x
+D036,S04,Đối đầu giữa hai tay giang hồ,Ray,rough,I'm calling you a dead man if you don't pay.,Không trả thì mày xác định tới số với tao.,x
+D037,S04,Đối đầu giữa hai tay giang hồ,Vince,rough,Touch me and my boys will bury you.,"Đụng vào tao đi, đàn em tao chôn sống mày.",x
+D038,S04,Đối đầu giữa hai tay giang hồ,Ray,rough,What boys? They left an hour ago.,Đàn em nào? Chúng nó chuồn từ một tiếng trước rồi.,x
+D039,S04,Đối đầu giữa hai tay giang hồ,Vince,rough,"Wait, wait. Let's talk about this.","Khoan, khoan đã. Có gì từ từ nói.",x
+D040,S04,Đối đầu giữa hai tay giang hồ,Ray,rough,You've got until Friday. Don't make me come back.,Tao cho mày đến thứ Sáu. Đừng để tao phải quay lại.,x
+D041,S05,"Đôi yêu nhau, anh về muộn",Mai,younger_to_male,Do you know what time it is?,Anh biết mấy giờ rồi không?,x
+D042,S05,"Đôi yêu nhau, anh về muộn",Nam,older_male,I'm sorry. The meeting ran long.,Anh xin lỗi. Cuộc họp kéo dài quá.,x
+D043,S05,"Đôi yêu nhau, anh về muộn",Mai,younger_to_male,You could have texted me.,Anh nhắn cho em một tin cũng được mà.,x
+D044,S05,"Đôi yêu nhau, anh về muộn",Nam,older_male,My phone died. I swear.,Điện thoại anh hết pin. Anh thề.,x
+D045,S05,"Đôi yêu nhau, anh về muộn",Mai,younger_to_male,I waited with dinner until it got cold.,Em chờ cơm anh đến nguội cả rồi.,x
+D046,S05,"Đôi yêu nhau, anh về muộn",Nam,older_male,You didn't have to wait for me.,Em đâu cần phải đợi anh.,x
+D047,S05,"Đôi yêu nhau, anh về muộn",Mai,younger_to_male,Of course I did. It's our anniversary.,Sao lại không. Hôm nay là ngày kỷ niệm của mình mà.,x
+D048,S05,"Đôi yêu nhau, anh về muộn",Nam,older_male,I know. That's why I brought you this.,Anh biết. Vì thế anh mới mang cái này về cho em.,x
+D049,S05,"Đôi yêu nhau, anh về muộn",Mai,younger_to_male,Is that... the necklace from the window?,Đó là... sợi dây chuyền trong tủ kính hôm nọ hả anh?,x
+D050,S05,"Đôi yêu nhau, anh về muộn",Nam,older_male,You looked at it for a long time.,Em ngắm nó lâu lắm còn gì.,x
+D051,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,"So, another wanderer crawls to my gate.",Vậy là lại thêm một kẻ lang thang lết đến trước cổng của ta.,x
+D052,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,Turn back while your name is still your own.,Hãy quay lại khi tên của ngươi vẫn còn thuộc về ngươi.,x
+D053,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Stranger,epic,I did not cross the ash fields to turn back.,Ta đã không băng qua đồng tro để rồi quay gót.,x
+D054,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,Many have said so. Their bones line the road.,Nhiều kẻ từng nói vậy. Xương của chúng rải khắp dọc đường.,x
+D055,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Stranger,epic,"Then open the gate and add mine, if you can.","Vậy hãy mở cổng rồi thêm xương ta vào, nếu ngươi làm được.",x
+D056,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,Bold words for one who carries a broken blade.,"Khẩu khí lớn thật, với một kẻ chỉ mang lưỡi kiếm gãy.",x
+D057,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Stranger,epic,It has tasted worse than you.,Nó từng nếm máu những kẻ còn tệ hơn ngươi.,x
+D058,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,Very well. The Hollow King shall judge you.,Được thôi. Hư Vương sẽ phán xét ngươi.,x
+D059,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Warden,epic,Do not speak unless he asks. Do not look up unless he...,Người chưa hỏi thì chớ mở lời. Người chưa cho phép thì chớ ngẩng...,x
+D060,S06,"Game fantasy u tối, người gác cổng nói với lữ khách",Stranger,epic,I kneel to no king.,Ta không quỳ trước bất kỳ vị vua nào.,x
+D061,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Knight,epic,"My lord, the northern fortress has fallen.","Bẩm chúa công, pháo đài phương bắc đã thất thủ.",x
+D062,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Lord,epic,Fallen? It was built to withstand a siege for a year.,Thất thủ ư? Nó được xây để cầm cự suốt một năm vây hãm kia mà.,x
+D063,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Knight,epic,Someone opened the gates from within.,"Có kẻ đã mở cổng từ bên trong, thưa chúa công.",x
+D064,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Lord,epic,Who would dare betray me?,Kẻ nào cả gan phản bội ta?,x
+D065,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Knight,epic,"The captain of the guard, I fear.",Thần e rằng đó là đội trưởng cận vệ.,x
+D066,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Lord,epic,I raised that boy as my own son.,Ta đã nuôi nấng thằng bé ấy như con đẻ.,x
+D067,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Knight,epic,Give me three hundred riders and I will bring him back.,"Xin cho thần ba trăm kỵ binh, thần sẽ giải hắn về.",x
+D068,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Lord,epic,"No. Take fifty, and leave at dawn.","Không. Mang theo năm mươi người, lên đường lúc rạng đông.",x
+D069,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Knight,epic,And if he refuses to surrender?,Còn nếu hắn không chịu quy hàng?,x
+D070,S07,"Triều đình trung cổ, hiệp sĩ cấp báo cho lãnh chúa",Lord,epic,Then you know what must be done.,Vậy thì ngươi biết phải làm gì rồi đấy.,x
+D071,S08,"Trong lớp học, trước giờ kiểm tra",Huy,casual,Did you finish the history assignment?,Cậu làm xong bài lịch sử chưa?,x
+D072,S08,"Trong lớp học, trước giờ kiểm tra",Thu,casual,What assignment?,Bài nào cơ?,x
+D073,S08,"Trong lớp học, trước giờ kiểm tra",Huy,casual,Please tell me you're joking.,Làm ơn bảo mình là cậu đang đùa đi.,x
+D074,S08,"Trong lớp học, trước giờ kiểm tra",Thu,casual,Of course I'm joking. Look at your face!,Tất nhiên là mình đùa. Nhìn mặt cậu kìa!,x
+D075,S08,"Trong lớp học, trước giờ kiểm tra",Huy,casual,Not funny. Can I take a look at yours?,Chẳng vui gì cả. Cho mình xem bài cậu được không?,x
+D076,S08,"Trong lớp học, trước giờ kiểm tra",Thu,casual,"You can look, but don't copy it word for word.","Xem thì được, nhưng đừng chép y nguyên đấy.",x
+D077,S08,"Trong lớp học, trước giờ kiểm tra",Huy,casual,You're a lifesaver.,Cậu đúng là cứu tinh của mình.,x
+D078,S08,"Trong lớp học, trước giờ kiểm tra",Thu,casual,I know. Buy me a milk tea later.,Biết mà. Lát nữa mua trà sữa cho mình.,x
+D079,S08,"Trong lớp học, trước giờ kiểm tra",Huy,casual,With extra pearls?,Thêm trân châu nhé?,x
+D080,S08,"Trong lớp học, trước giờ kiểm tra",Thu,casual,Now you're talking.,Thế mới phải chứ.,x
+D081,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Vy,younger_to_male,Hey... are you still awake?,Anh ơi... anh còn thức không?,x
+D082,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Khoa,older_male,I am now. What's wrong?,Giờ thì thức rồi. Có chuyện gì thế em?,x
+D083,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Vy,younger_to_male,I think someone followed me home.,Em nghĩ có người đi theo em về nhà.,x
+D084,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Khoa,older_male,Lock the door. Don't open it for anyone.,Khoá cửa lại. Ai gọi cũng đừng mở.,x
+D085,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Vy,younger_to_male,I already did. I'm scared.,Em khoá rồi. Em sợ lắm.,x
+D086,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Khoa,older_male,Stay on the phone with me. I'm on my way.,Em cứ giữ máy. Anh đang qua đây.,x
+D087,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Vy,younger_to_male,You don't have to come all this way.,Anh không cần phải đi xa thế đâu.,x
+D088,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Khoa,older_male,Don't argue with me right now.,Lúc này đừng cãi anh.,x
+D089,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Vy,younger_to_male,"Wait, I can hear footsteps outside...","Khoan, em nghe tiếng bước chân ở ngoài...",x
+D090,S09,"Gọi điện lúc nửa đêm, cô gái gặp chuyện",Khoa,older_male,Turn off the lights and hide. Now!,Tắt đèn rồi trốn đi. Ngay!,x
+D091,S10,Phỏng vấn xin việc,Interviewer,formal,Thank you for coming in today.,Cảm ơn anh đã đến buổi phỏng vấn hôm nay.,x
+D092,S10,Phỏng vấn xin việc,Candidate,formal,Thank you for inviting me.,Cảm ơn chị đã mời tôi.,x
+D093,S10,Phỏng vấn xin việc,Interviewer,formal,Could you tell us a little about yourself?,Anh có thể giới thiệu đôi nét về bản thân không?,x
+D094,S10,Phỏng vấn xin việc,Candidate,formal,I have worked in logistics for six years.,Tôi đã làm trong ngành hậu cần được sáu năm.,x
+D095,S10,Phỏng vấn xin việc,Interviewer,formal,Why did you leave your previous position?,Vì sao anh nghỉ công việc trước đây?,x
+D096,S10,Phỏng vấn xin việc,Candidate,formal,The company closed its regional office.,Công ty đóng cửa văn phòng khu vực.,x
+D097,S10,Phỏng vấn xin việc,Interviewer,formal,How do you handle pressure?,Anh xử lý áp lực như thế nào?,x
+D098,S10,Phỏng vấn xin việc,Candidate,formal,I break the problem down and deal with what is urgent first.,Tôi chia nhỏ vấn đề và giải quyết việc khẩn cấp trước.,x
+D099,S10,Phỏng vấn xin việc,Interviewer,formal,We will be in touch by the end of the week.,Chúng tôi sẽ liên hệ với anh trước cuối tuần này.,x
+D100,S10,Phỏng vấn xin việc,Candidate,formal,I look forward to hearing from you.,Tôi mong nhận được tin từ quý công ty.,x
+D101,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Princess,epic,How many days of food do we have left?,Lương thực của chúng ta còn đủ mấy ngày?,x
+D102,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Knight,epic,"Twelve, Your Highness. Perhaps less.","Bẩm công chúa, mười hai ngày. Có khi còn ít hơn.",x
+D103,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Princess,epic,And my father's army?,Còn đại quân của phụ vương ta thì sao?,x
+D104,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Knight,epic,No word since the river crossing.,Từ lúc họ vượt sông đến giờ vẫn bặt vô âm tín.,x
+D105,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Princess,epic,Then we will not wait to be rescued.,Vậy thì chúng ta sẽ không ngồi chờ ai đến cứu.,x
+D106,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Knight,epic,You cannot mean to ride out yourself.,Chẳng lẽ người định đích thân xuất trận?,x
+D107,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Princess,epic,These are my people. Who else should lead them?,Họ là thần dân của ta. Ta không dẫn dắt họ thì còn ai?,x
+D108,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Knight,epic,"If you fall, the kingdom falls with you.",Người mà ngã xuống thì vương quốc cũng sụp đổ theo.,x
+D109,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Princess,epic,Then see that I do not fall.,Vậy ngươi hãy liệu sao cho ta đừng ngã xuống.,x
+D110,S11,"Công chúa trong lâu đài bị vây, bàn kế với hiệp sĩ",Knight,epic,"My sword is yours, now and always.","Thanh kiếm của thần thuộc về người, hôm nay và mãi mãi.",x
+D111,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Goddess,epic,You drank from my spring without asking.,Ngươi đã uống nước suối của ta mà chưa hề xin phép.,x
+D112,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Hero,epic,Forgive me. I had walked three days without water.,Xin người lượng thứ. Ta đã đi ba ngày ròng không một giọt nước.,x
+D113,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Goddess,epic,Thirst does not excuse theft.,Cơn khát không biện minh được cho kẻ trộm.,x
+D114,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Hero,epic,"Name your price, and I will pay it.","Người cứ ra giá, ta sẽ trả.",x
+D115,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Goddess,epic,Bring me the feather of a bird that has never flown.,Hãy mang về cho ta chiếc lông của con chim chưa từng biết bay.,x
+D116,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Hero,epic,Is this a riddle or a punishment?,Đây là câu đố hay hình phạt?,x
+D117,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Goddess,epic,"For a clever man, it is neither.",Với kẻ khôn ngoan thì chẳng phải cả hai.,x
+D118,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Hero,epic,And if I fail?,Nhỡ ta thất bại thì sao?,x
+D119,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Goddess,epic,"Then you will stand here as stone, watching others drink.","Thì ngươi sẽ hoá đá đứng đây, nhìn kẻ khác uống nước.",x
+D120,S12,Nữ thần giữ suối cổ trò chuyện với người anh hùng,Hero,epic,The gods were never generous.,Thần linh xưa nay nào có rộng lượng bao giờ.,x
+D121,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,More than half of our planet lies in permanent darkness.,Hơn một nửa hành tinh của chúng ta chìm trong bóng tối vĩnh viễn.,x
+D122,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,"Down here, sunlight is only a memory.","Ở dưới này, ánh mặt trời chỉ còn là ký ức.",x
+D123,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,Yet life has found a way.,Vậy mà sự sống vẫn tìm được lối đi.,x
+D124,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,This fish makes its own light to attract prey.,Loài cá này tự phát sáng để dụ con mồi.,x
+D125,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,It may wait for weeks between meals.,"Giữa hai bữa ăn, nó có thể phải chờ hàng tuần liền.",x
+D126,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,Scientists knew almost nothing about it until recently.,"Cho đến gần đây, giới khoa học hầu như không biết gì về nó.",x
+D127,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,Every dive reveals something new.,Lần lặn nào cũng hé lộ một điều mới.,x
+D128,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,But the deep sea is changing faster than we can study it.,Nhưng biển sâu đang thay đổi nhanh hơn tốc độ chúng ta nghiên cứu nó.,x
+D129,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,What happens here affects all of us.,Những gì diễn ra ở đây ảnh hưởng đến tất cả chúng ta.,x
+D130,S13,Lời thuyết minh phim tài liệu về biển,Narrator,neutral,And we have only just begun to look.,Và chúng ta chỉ mới bắt đầu tìm hiểu mà thôi.,x
+D131,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Pilot,neutral,"Computer, give me a status report.","Máy tính, báo cáo tình trạng.",x
+D132,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Ship AI,neutral,The left engine is running at forty percent.,Động cơ trái đang chạy ở mức bốn mươi phần trăm.,x
+D133,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Pilot,neutral,Can we still make the jump?,Chúng ta còn thực hiện được cú nhảy không?,x
+D134,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Ship AI,neutral,I would not recommend it.,Tôi không khuyến nghị điều đó.,x
+D135,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Pilot,neutral,That's not what I asked.,Tôi đâu có hỏi thế.,x
+D136,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Ship AI,neutral,"Yes, you can. You may not survive it.",Được. Nhưng bạn có thể không sống sót.,x
+D137,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Pilot,neutral,How long until they reach us?,Bao lâu nữa thì chúng đuổi kịp?,x
+D138,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Ship AI,neutral,"Six minutes, unless they speed up.","Sáu phút, nếu chúng không tăng tốc.",x
+D139,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Pilot,neutral,Divert all power to the shields.,Dồn toàn bộ năng lượng vào lá chắn.,x
+D140,S14,Phi công nói chuyện với trợ lý AI trên tàu vũ trụ,Ship AI,neutral,"Done. I have also saved your last message, just in case.","Xong. Tôi cũng đã lưu lời nhắn cuối của bạn, để phòng xa.",x
+D141,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Boss,rough,Which one of you idiots tripped the alarm?,Thằng ngu nào trong bọn mày làm chuông báo động kêu?,x
+D142,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Kit,rough,Don't look at me. I was on the door.,Đừng có nhìn tao. Tao canh cửa mà.,x
+D143,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Dex,rough,The wiring was wrong. Your map was garbage.,Dây điện đi sai hết. Cái sơ đồ của mày vứt đi được rồi.,x
+D144,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Boss,rough,My map was fine. You can't read.,Sơ đồ của tao chẳng sai gì. Tại mày không biết đọc.,x
+D145,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Kit,rough,"Guys, I hear sirens.","Tụi mày ơi, tao nghe tiếng còi hụ.",x
+D146,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Dex,rough,Leave the bags. Run!,Bỏ túi lại. Chạy!,x
+D147,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Boss,rough,Touch that door without the money and I'll break your legs.,Mày ra khỏi cửa mà không có tiền thì tao đánh gãy giò.,x
+D148,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Dex,rough,Then carry it yourself.,Thế thì mày tự đi mà vác.,x
+D149,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Kit,rough,"Shut up, both of you. There's a way out through the roof.",Hai đứa mày câm đi. Có lối thoát trên mái.,x
+D150,S15,Băng trộm cãi nhau khi phi vụ đổ bể,Boss,rough,Since when do you give orders?,Mày có quyền ra lệnh từ bao giờ thế?,x
+D151,S16,Hai anh em ruột cãi nhau vì chiếc xe,Jake,rough,"You took my bike again, didn't you?",Mày lại lấy xe tao đi nữa đúng không?,x
+D152,S16,Hai anh em ruột cãi nhau vì chiếc xe,Sam,rough,I borrowed it. There's a difference.,Tao mượn. Mượn với lấy khác nhau.,x
+D153,S16,Hai anh em ruột cãi nhau vì chiếc xe,Jake,rough,Borrowing means you ask first.,Mượn là phải hỏi trước.,x
+D154,S16,Hai anh em ruột cãi nhau vì chiếc xe,Sam,rough,You were asleep.,Lúc đấy mày đang ngủ.,x
+D155,S16,Hai anh em ruột cãi nhau vì chiếc xe,Jake,rough,So wake me up!,Thì gọi tao dậy!,x
+D156,S16,Hai anh em ruột cãi nhau vì chiếc xe,Sam,rough,"Last time I woke you up, you threw a shoe at me.","Lần trước tao gọi, mày ném giày vào mặt tao còn gì.",x
+D157,S16,Hai anh em ruột cãi nhau vì chiếc xe,Jake,rough,And why is the light broken?,Thế sao đèn xe lại vỡ?,x
+D158,S16,Hai anh em ruột cãi nhau vì chiếc xe,Sam,rough,It was like that when I found it.,Lúc tao lấy nó đã thế rồi.,x
+D159,S16,Hai anh em ruột cãi nhau vì chiếc xe,Jake,rough,You liar. I'm telling Mom.,Đồ xạo. Tao mách mẹ.,x
+D160,S16,Hai anh em ruột cãi nhau vì chiếc xe,Sam,rough,"Fine, fine. I'll pay for it. Just don't tell her.","Rồi, rồi. Tao đền. Đừng mách mẹ là được.",x
+D161,S17,Đôi yêu nhau nói chuyện chia xa,Linh,younger_to_male,Were you going to tell me about London?,Anh có định nói với em chuyện đi London không?,x
+D162,S17,Đôi yêu nhau nói chuyện chia xa,Duc,older_male,Who told you?,Ai nói với em thế?,x
+D163,S17,Đôi yêu nhau nói chuyện chia xa,Linh,younger_to_male,Does it matter? Is it true?,Ai nói thì quan trọng gì? Có đúng không anh?,x
+D164,S17,Đôi yêu nhau nói chuyện chia xa,Duc,older_male,They offered me the job last week.,Tuần trước họ mời anh sang đó làm.,x
+D165,S17,Đôi yêu nhau nói chuyện chia xa,Linh,younger_to_male,And you said nothing to me.,Thế mà anh chẳng nói với em câu nào.,x
+D166,S17,Đôi yêu nhau nói chuyện chia xa,Duc,older_male,I didn't know how.,Anh không biết phải mở lời thế nào.,x
+D167,S17,Đôi yêu nhau nói chuyện chia xa,Linh,younger_to_male,How long would you be gone?,Anh đi bao lâu?,x
+D168,S17,Đôi yêu nhau nói chuyện chia xa,Duc,older_male,Two years. Maybe three.,Hai năm. Có khi ba năm.,x
+D169,S17,Đôi yêu nhau nói chuyện chia xa,Linh,younger_to_male,Do you want me to wait for you?,Anh có muốn em đợi anh không?,x
+D170,S17,Đôi yêu nhau nói chuyện chia xa,Duc,older_male,I want you to come with me.,Anh muốn em đi cùng anh.,x
+D171,S18,Đôi yêu nhau tập nấu ăn,Trang,younger_to_male,Are you sure you know how to cook this?,Anh có chắc là biết nấu món này không đấy?,x
+D172,S18,Đôi yêu nhau tập nấu ăn,Bao,older_male,Trust me. I watched the video twice.,Cứ tin anh. Anh xem video hai lần rồi.,x
+D173,S18,Đôi yêu nhau tập nấu ăn,Trang,younger_to_male,"Twice? Wow, I'm so relieved.","Những hai lần cơ á? Ôi, em yên tâm quá.",x
+D174,S18,Đôi yêu nhau tập nấu ăn,Bao,older_male,"Hand me the salt, please.",Lấy giúp anh lọ muối.,x
+D175,S18,Đôi yêu nhau tập nấu ăn,Trang,younger_to_male,That's sugar.,Đấy là đường mà anh.,x
+D176,S18,Đôi yêu nhau tập nấu ăn,Bao,older_male,I was testing you.,Anh thử em đấy.,x
+D177,S18,Đôi yêu nhau tập nấu ăn,Trang,younger_to_male,Something is burning.,Có cái gì khét kìa anh.,x
+D178,S18,Đôi yêu nhau tập nấu ăn,Bao,older_male,It's fine. It's supposed to be crispy.,Không sao đâu. Món này phải giòn mới ngon.,x
+D179,S18,Đôi yêu nhau tập nấu ăn,Trang,younger_to_male,I'm ordering pizza.,Em gọi pizza đây.,x
+D180,S18,Đôi yêu nhau tập nấu ăn,Bao,older_male,Get the one with extra cheese.,Gọi loại thêm phô mai nhé em.,x
+D181,S19,Hội bạn đi du lịch bị lạc đường,Nhi,casual,Are you sure this is the right road?,Cậu chắc là đúng đường không đấy?,x
+D182,S19,Hội bạn đi du lịch bị lạc đường,Phong,casual,The map says so.,Bản đồ chỉ thế mà.,x
+D183,S19,Hội bạn đi du lịch bị lạc đường,Nhi,casual,The map also said there was a gas station here.,Bản đồ còn bảo chỗ này có cây xăng nữa kìa.,x
+D184,S19,Hội bạn đi du lịch bị lạc đường,Phong,casual,"Okay, maybe it's a little old.",Ừ thì chắc nó hơi cũ một tí.,x
+D185,S19,Hội bạn đi du lịch bị lạc đường,Nhi,casual,How old is a little?,Hơi cũ là cũ cỡ nào?,x
+D186,S19,Hội bạn đi du lịch bị lạc đường,Phong,casual,I found it in my grandpa's drawer.,Mình lấy trong ngăn kéo của ông nội.,x
+D187,S19,Hội bạn đi du lịch bị lạc đường,Nhi,casual,You've got to be kidding me.,Cậu đùa mình đấy à.,x
+D188,S19,Hội bạn đi du lịch bị lạc đường,Phong,casual,Look on the bright side. The view is amazing.,Nghĩ tích cực lên. Cảnh đẹp mê luôn còn gì.,x
+D189,S19,Hội bạn đi du lịch bị lạc đường,Nhi,casual,"If we sleep in the car, you're buying me breakfast.",Mà phải ngủ trong xe thì cậu bao mình bữa sáng đấy.,x
+D190,S19,Hội bạn đi du lịch bị lạc đường,Phong,casual,"Wait, is that a light over there?","Khoan, đằng kia có ánh đèn phải không?",x
+D191,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Doctor,formal,Are you a member of the family?,Chị có phải người nhà bệnh nhân không?,x
+D192,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Relative,formal,I'm her daughter. How is she?,Tôi là con gái của bà ấy. Mẹ tôi sao rồi bác sĩ?,x
+D193,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Doctor,formal,The surgery went well.,Ca phẫu thuật đã diễn ra tốt đẹp.,x
+D194,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Relative,formal,Thank goodness. Can I see her?,Ơn trời. Tôi vào thăm mẹ được không?,x
+D195,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Doctor,formal,Not yet. She needs to rest for a few hours.,Chưa thể vào ngay được. Bà cần nghỉ ngơi vài tiếng.,x
+D196,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Relative,formal,Is there anything I should watch out for?,Tôi cần lưu ý điều gì không ạ?,x
+D197,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Doctor,formal,Please keep her diet light this week.,Tuần này chị nhớ cho bà ăn nhẹ.,x
+D198,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Relative,formal,Will she be able to walk on her own?,Mẹ tôi có tự đi lại được không?,x
+D199,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Doctor,formal,"With some therapy, I believe so.",Nếu tập vật lý trị liệu thì tôi tin là được.,x
+D200,S20,Bác sĩ nói chuyện với người nhà bệnh nhân,Relative,formal,Thank you. We are truly grateful.,Cảm ơn bác sĩ. Gia đình tôi biết ơn bác sĩ nhiều lắm.,x
+D201,S21,Vợ chồng bàn chuyện tiền nong,Ha,younger_to_male,Did you pay the electricity bill?,Anh đóng tiền điện chưa?,x
+D202,S21,Vợ chồng bàn chuyện tiền nong,Son,older_male,I thought it was your turn.,Anh tưởng tháng này đến lượt em.,x
+D203,S21,Vợ chồng bàn chuyện tiền nong,Ha,younger_to_male,I paid it last month. And the month before.,Tháng trước em đóng rồi. Tháng trước nữa cũng em.,x
+D204,S21,Vợ chồng bàn chuyện tiền nong,Son,older_male,"Okay, okay. I'll do it tonight.","Rồi, rồi. Tối nay anh đóng.",x
+D205,S21,Vợ chồng bàn chuyện tiền nong,Ha,younger_to_male,We also need to talk about the car.,Mình còn phải nói chuyện cái xe nữa anh.,x
+D206,S21,Vợ chồng bàn chuyện tiền nong,Son,older_male,What's wrong with the car?,Xe làm sao hả em?,x
+D207,S21,Vợ chồng bàn chuyện tiền nong,Ha,younger_to_male,Nothing. That's why you don't need a new one.,Chẳng sao cả. Thế nên anh không cần mua xe mới.,x
+D208,S21,Vợ chồng bàn chuyện tiền nong,Son,older_male,"You saw the brochure, didn't you?",Em thấy tờ quảng cáo rồi đúng không?,x
+D209,S21,Vợ chồng bàn chuyện tiền nong,Ha,younger_to_male,You left it on my pillow.,Anh để nó ngay trên gối em còn gì.,x
+D210,S21,Vợ chồng bàn chuyện tiền nong,Son,older_male,I was hoping you'd fall in love with it.,Anh mong em nhìn thấy rồi mê luôn.,x
+D211,S22,Buổi hẹn đầu tiên,An,older_male,"Sorry, have you been waiting long?","Xin lỗi, em đợi lâu chưa?",x
+D212,S22,Buổi hẹn đầu tiên,Chi,younger_to_male,"No, I just got here.","Chưa đâu, em cũng vừa đến.",x
+D213,S22,Buổi hẹn đầu tiên,An,older_male,Your coffee looks cold.,Cốc cà phê của em trông nguội cả rồi.,x
+D214,S22,Buổi hẹn đầu tiên,Chi,younger_to_male,Fine. Maybe I've been here a while.,"Thôi được, chắc em đến cũng lâu lâu rồi.",x
+D215,S22,Buổi hẹn đầu tiên,An,older_male,"I didn't know what you liked, so I brought these.",Anh không biết em thích gì nên mang cái này đến.,x
+D216,S22,Buổi hẹn đầu tiên,Chi,younger_to_male,Sunflowers! How did you guess?,Hoa hướng dương! Sao anh đoán hay thế?,x
+D217,S22,Buổi hẹn đầu tiên,An,older_male,"Lucky guess. Also, I asked your sister.",Anh may thôi. Với cả anh có hỏi chị em.,x
+D218,S22,Buổi hẹn đầu tiên,Chi,younger_to_male,What else did she tell you?,Chị ấy còn kể gì với anh nữa?,x
+D219,S22,Buổi hẹn đầu tiên,An,older_male,That you snore.,Bảo là em ngủ ngáy.,x
+D220,S22,Buổi hẹn đầu tiên,Chi,younger_to_male,I'm going to kill her.,Em phải xử chị ấy một trận mới được.,x
+D221,S23,An ủi sau một ngày tồi tệ,Tuan,older_male,You've been quiet all evening.,Cả tối nay em chẳng nói gì.,x
+D222,S23,An ủi sau một ngày tồi tệ,My,younger_to_male,I didn't get the job.,Em trượt việc rồi anh.,x
+D223,S23,An ủi sau một ngày tồi tệ,Tuan,older_male,"Oh, honey. I'm so sorry.","Ôi, em yêu. Anh tiếc quá.",x
+D224,S23,An ủi sau một ngày tồi tệ,My,younger_to_male,I really thought this was the one.,Em cứ đinh ninh lần này là được.,x
+D225,S23,An ủi sau một ngày tồi tệ,Tuan,older_male,"It's their loss, not yours.","Họ mới là người thiệt, không phải em.",x
+D226,S23,An ủi sau một ngày tồi tệ,My,younger_to_male,You're just saying that to cheer me up.,Anh nói thế để em vui thôi.,x
+D227,S23,An ủi sau một ngày tồi tệ,Tuan,older_male,Is it working?,Thế có vui lên tí nào không?,x
+D228,S23,An ủi sau một ngày tồi tệ,My,younger_to_male,A little. Can you hold me?,Một chút. Anh ôm em được không?,x
+D229,S23,An ủi sau một ngày tồi tệ,Tuan,older_male,Come here. We'll figure it out tomorrow.,Lại đây. Chuyện đó để mai mình tính.,x
+D230,S23,An ủi sau một ngày tồi tệ,My,younger_to_male,What would I do without you?,Không có anh thì em biết làm sao.,x
+D231,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,"Stop, stop. Someone's off beat.","Dừng, dừng. Có đứa lệch nhịp.",x
+D232,S24,Ban nhạc học sinh tập trước ngày diễn,Ngoc,casual,Don't look at me.,Đừng có nhìn mình.,x
+D233,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,You're the drummer. Of course I'm looking at you.,Cậu đánh trống mà. Không nhìn cậu thì nhìn ai.,x
+D234,S24,Ban nhạc học sinh tập trước ngày diễn,Ngoc,casual,Maybe your guitar is out of tune.,Hay là đàn của cậu lệch dây thì có.,x
+D235,S24,Ban nhạc học sinh tập trước ngày diễn,Vu,casual,Can we take five? My fingers hurt.,Nghỉ năm phút được không? Mình đau tay quá.,x
+D236,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,The show is tomorrow!,Mai là diễn rồi đấy!,x
+D237,S24,Ban nhạc học sinh tập trước ngày diễn,Vu,casual,Then you don't want me bleeding on stage.,Thế thì cậu đâu muốn mình chảy máu trên sân khấu.,x
+D238,S24,Ban nhạc học sinh tập trước ngày diễn,Ngoc,casual,I brought dumplings. Anyone hungry?,Mình có mang há cảo này. Ai đói không?,x
+D239,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,You should have led with that.,Sao cậu không nói cái đó ngay từ đầu.,x
+D240,S24,Ban nhạc học sinh tập trước ngày diễn,Ngoc,casual,I was waiting for you to stop yelling.,Mình đợi cậu hét xong đã.,x
+D241,S24,Ban nhạc học sinh tập trước ngày diễn,Vu,casual,Did we ever decide on a name?,Rốt cuộc mình chốt tên nhóm chưa nhỉ?,x
+D242,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,I thought we were going with Night Bus.,Mình tưởng lấy tên Chuyến Xe Đêm rồi.,x
+D243,S24,Ban nhạc học sinh tập trước ngày diễn,Vu,casual,There are already three bands called that.,Có ba ban nhạc trùng tên đó rồi.,x
+D244,S24,Ban nhạc học sinh tập trước ngày diễn,Ngoc,casual,How about The Dumplings?,Hay là lấy tên Há Cảo đi?,x
+D245,S24,Ban nhạc học sinh tập trước ngày diễn,Kien,casual,Absolutely not. Well... maybe.,Không đời nào. Mà... cũng được đấy.,x
+D246,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,"Welcome, traveler. What can I get for you?",Chào mừng lữ khách. Bạn cần gì nào?,x
+D247,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,How much is the iron shield?,Cái khiên sắt giá bao nhiêu?,x
+D248,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,Eighty coins. Seventy if you buy two.,Tám mươi đồng. Mua hai cái thì còn bảy mươi.,x
+D249,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,Why would I need two shields?,Tôi mua hai cái khiên làm gì?,x
+D250,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,That's none of my business.,Cái đó tôi đâu có biết.,x
+D251,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,I only have sixty.,Tôi chỉ có sáu mươi đồng.,x
+D252,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,Then perhaps you can do me a favor.,Vậy có lẽ bạn giúp tôi một việc được đấy.,x
+D253,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,What kind of favor?,Việc gì?,x
+D254,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,Rats have taken over my cellar.,Chuột chiếm mất hầm nhà tôi rồi.,x
+D255,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,It's always rats.,Lúc nào cũng là chuột.,x
+D256,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,Clear them out and the shield is yours.,Dọn sạch chúng đi thì cái khiên là của bạn.,x
+D257,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,How many rats are we talking about?,Có khoảng bao nhiêu con?,x
+D258,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,I stopped counting at thirty.,Đếm đến ba mươi thì tôi thôi không đếm nữa.,x
+D259,S25,Người bán hàng và nhiệm vụ trong game,Player,neutral,I want the shield first.,Đưa khiên cho tôi trước đã.,x
+D260,S25,Người bán hàng và nhiệm vụ trong game,Merchant,neutral,New quest added to your journal.,Đã thêm nhiệm vụ mới vào nhật ký.,x
+D261,S26,Họp báo sau sự cố,Reporter,formal,"Minister, when did you first learn of the leak?","Thưa Bộ trưởng, ông biết về vụ rò rỉ từ khi nào?",x
+D262,S26,Họp báo sau sự cố,Minister,formal,I was briefed early on Monday morning.,Sáng sớm thứ Hai tôi đã được báo cáo.,x
+D263,S26,Họp báo sau sự cố,Reporter,formal,Residents say they noticed it on Friday.,Người dân cho biết họ phát hiện từ hôm thứ Sáu.,x
+D264,S26,Họp báo sau sự cố,Minister,formal,We are looking into those reports.,Chúng tôi đang xác minh những thông tin đó.,x
+D265,S26,Họp báo sau sự cố,Reporter,formal,Is the water safe to drink?,Nước hiện giờ uống được chưa ạ?,x
+D266,S26,Họp báo sau sự cố,Minister,formal,We advise everyone to use bottled water for now.,"Trước mắt, chúng tôi khuyến cáo người dân dùng nước đóng chai.",x
+D267,S26,Họp báo sau sự cố,Reporter,formal,For how long?,Phải dùng đến bao giờ ạ?,x
+D268,S26,Họp báo sau sự cố,Minister,formal,I cannot give you an exact date.,Tôi chưa thể đưa ra ngày cụ thể.,x
+D269,S26,Họp báo sau sự cố,Reporter,formal,Will anyone be held responsible?,Có ai phải chịu trách nhiệm không ạ?,x
+D270,S26,Họp báo sau sự cố,Minister,formal,A full investigation is under way.,Một cuộc điều tra toàn diện đang được tiến hành.,x
+D271,S26,Họp báo sau sự cố,Reporter,formal,Do you intend to resign?,Ông có định từ chức không?,x
+D272,S26,Họp báo sau sự cố,Minister,formal,My priority is the safety of the public.,Ưu tiên của tôi là an toàn của người dân.,x
+D273,S26,Họp báo sau sự cố,Reporter,formal,"That was not my question, sir.","Thưa ông, tôi không hỏi câu đó.",x
+D274,S26,Họp báo sau sự cố,Minister,formal,I have no further comment.,Tôi không bình luận gì thêm.,x
+D275,S26,Họp báo sau sự cố,Spokesperson,formal,"Ladies and gentlemen, this concludes our press conference.","Thưa quý vị, buổi họp báo đến đây là kết thúc.",x
+D276,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,Nice place you've got here.,Quán xá của mày cũng được đấy.,x
+D277,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,We're closed. Get out.,Đóng cửa rồi. Đi ra.,x
+D278,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,Is that how you greet an old friend?,Bạn cũ đến mà mày đón tiếp thế à?,x
+D279,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,You were never my friend.,Tao với mày bạn bè bao giờ.,x
+D280,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,Sit down. I said sit.,Ngồi xuống. Tao bảo ngồi.,x
+D281,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,I don't have it yet. Give me a week.,Tao chưa có. Cho tao một tuần.,x
+D282,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,You've had a week. You've had ten.,Mày có một tuần rồi. Mười tuần rồi ấy chứ.,x
+D283,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,"What do you want me to do, rob a bank?","Mày muốn tao làm gì, đi cướp ngân hàng chắc?",x
+D284,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,I don't care what you do.,Mày làm gì tao không quan tâm.,x
+D285,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,Leave my family out of this.,Đừng có lôi gia đình tao vào.,x
+D286,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,Then don't make me come to your house.,Thế thì đừng để tao phải mò đến nhà mày.,x
+D287,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,You son of a...,Đồ khốn...,x
+D288,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,Careful. Think about what you say next.,Coi chừng. Nghĩ cho kỹ rồi hẵng nói tiếp.,x
+D289,S27,Chủ nợ đến quán ăn gây sự,Owner,rough,Fine. Take the cash in the register.,"Được rồi. Tiền trong ngăn kéo đấy, lấy đi.",x
+D290,S27,Chủ nợ đến quán ăn gây sự,Bruno,rough,See? That wasn't so hard.,Thấy chưa? Có khó gì đâu.,x
+D291,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Smith,epic,This blade was forged from a fallen star.,Lưỡi kiếm này được rèn từ một vì sao rơi.,x
+D292,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Apprentice,epic,"Master, I am not worthy to carry it.","Thưa sư phụ, con không xứng mang nó.",x
+D293,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Smith,epic,"No one is, the first time they hold it.",Lần đầu cầm nó trên tay thì chẳng ai xứng cả.,x
+D294,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Apprentice,epic,Will you not come with me?,Người không đi cùng con sao?,x
+D295,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Smith,epic,My road ends at this forge.,Con đường của ta dừng lại ở lò rèn này.,x
+D296,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Apprentice,epic,Then how will I know what to do?,Vậy làm sao con biết phải làm gì?,x
+D297,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Smith,epic,You will not. Do it anyway.,Con sẽ không biết. Nhưng vẫn cứ phải làm.,x
+D298,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Apprentice,epic,I swear I will bring it back.,Con thề sẽ mang nó trở về.,x
+D299,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Smith,epic,Bring yourself back. Steel can be forged again.,Hãy mang chính con trở về. Thép thì còn rèn lại được.,x
+D300,S28,Ông thầy rèn kiếm dặn dò học trò trước lúc đi xa,Apprentice,epic,"Farewell, Master.",Sư phụ bảo trọng.,x
+D301,S29,Vợ chồng dọn sang nhà mới,Hung,older_male,Where do you want this box?,Cái thùng này em muốn để đâu?,x
+D302,S29,Vợ chồng dọn sang nhà mới,Yen,younger_to_male,What's in it?,Trong đó có gì thế anh?,x
+D303,S29,Vợ chồng dọn sang nhà mới,Hung,older_male,"It says kitchen, but it sounds like books.","Ngoài ghi đồ bếp, mà lắc nghe như sách.",x
+D304,S29,Vợ chồng dọn sang nhà mới,Yen,younger_to_male,Then it's yours. I labelled mine properly.,Thế thì của anh đấy. Đồ của em em ghi đàng hoàng.,x
+D305,S29,Vợ chồng dọn sang nhà mới,Hung,older_male,Have you seen the screwdriver?,Em có thấy cái tua vít đâu không?,x
+D306,S29,Vợ chồng dọn sang nhà mới,Yen,younger_to_male,You had it five minutes ago.,Năm phút trước anh còn cầm mà.,x
+D307,S29,Vợ chồng dọn sang nhà mới,Hung,older_male,I put it down somewhere safe.,Anh cất nó vào chỗ an toàn rồi.,x
+D308,S29,Vợ chồng dọn sang nhà mới,Yen,younger_to_male,So it's gone forever.,Vậy là mất luôn rồi.,x
+D309,S29,Vợ chồng dọn sang nhà mới,Hung,older_male,Sit down for a minute. You've done enough.,Em ngồi nghỉ tí đi. Làm thế đủ rồi.,x
+D310,S29,Vợ chồng dọn sang nhà mới,Yen,younger_to_male,Only if you sit with me.,Anh ngồi với em thì em mới ngồi.,x
+D311,S30,Cô gái vào viện thăm người yêu bị thương,Nhung,younger_to_male,What happened to your arm?,Tay anh bị làm sao thế này?,x
+D312,S30,Cô gái vào viện thăm người yêu bị thương,Long,older_male,It's nothing. Just a scratch.,Có gì đâu. Xước tí thôi.,x
+D313,S30,Cô gái vào viện thăm người yêu bị thương,Nhung,younger_to_male,A scratch doesn't need a cast.,Xước tí mà phải bó bột à?,x
+D314,S30,Cô gái vào viện thăm người yêu bị thương,Long,older_male,I fell off a ladder.,Anh ngã thang.,x
+D315,S30,Cô gái vào viện thăm người yêu bị thương,Nhung,younger_to_male,What were you doing on a ladder?,Anh trèo thang làm gì?,x
+D316,S30,Cô gái vào viện thăm người yêu bị thương,Long,older_male,Getting the neighbor's cat off the roof.,Bắt con mèo nhà hàng xóm trên mái xuống.,x
+D317,S30,Cô gái vào viện thăm người yêu bị thương,Nhung,younger_to_male,Did the cat at least make it down?,Thế con mèo có xuống được không?,x
+D318,S30,Cô gái vào viện thăm người yêu bị thương,Long,older_male,It jumped down by itself while I was falling.,Anh đang ngã thì nó tự nhảy xuống.,x
+D319,S30,Cô gái vào viện thăm người yêu bị thương,Nhung,younger_to_male,You idiot. You scared me to death.,Đồ ngốc. Anh làm em sợ muốn chết.,x
+D320,S30,Cô gái vào viện thăm người yêu bị thương,Long,older_male,"I'm okay. Don't cry, please.",Anh không sao. Em đừng khóc mà.,x
+D321,S31,Gặp lại người yêu cũ sau nhiều năm,Vinh,older_male,I didn't expect to see you here.,Anh không ngờ lại gặp em ở đây.,x
+D322,S31,Gặp lại người yêu cũ sau nhiều năm,Hanh,younger_to_male,It's been a long time.,Lâu lắm rồi anh nhỉ.,x
+D323,S31,Gặp lại người yêu cũ sau nhiều năm,Vinh,older_male,Seven years. You cut your hair.,Bảy năm rồi. Em cắt tóc rồi.,x
+D324,S31,Gặp lại người yêu cũ sau nhiều năm,Hanh,younger_to_male,You noticed.,Anh vẫn để ý à.,x
+D325,S31,Gặp lại người yêu cũ sau nhiều năm,Vinh,older_male,I always noticed.,Lúc nào anh chẳng để ý.,x
+D326,S31,Gặp lại người yêu cũ sau nhiều năm,Hanh,younger_to_male,Not when it mattered.,Lúc cần nhất thì anh lại không.,x
+D327,S31,Gặp lại người yêu cũ sau nhiều năm,Vinh,older_male,I deserve that.,Em nói đúng. Anh đáng bị thế.,x
+D328,S31,Gặp lại người yêu cũ sau nhiều năm,Hanh,younger_to_male,"I'm not angry anymore. I was, for a while.",Em hết giận rồi. Cũng giận một thời gian đấy.,x
+D329,S31,Gặp lại người yêu cũ sau nhiều năm,Vinh,older_male,Are you happy now?,Giờ em có hạnh phúc không?,x
+D330,S31,Gặp lại người yêu cũ sau nhiều năm,Hanh,younger_to_male,Most days. And you?,Phần lớn là có. Còn anh?,x
+D331,S32,Gọi tổng đài hỗ trợ khách hàng,Agent,neutral,Thank you for calling. How can I help you?,Cảm ơn bạn đã gọi. Tôi giúp gì được cho bạn?,x
+D332,S32,Gọi tổng đài hỗ trợ khách hàng,Customer,neutral,My internet has been down since this morning.,Mạng nhà tôi mất từ sáng đến giờ.,x
+D333,S32,Gọi tổng đài hỗ trợ khách hàng,Agent,neutral,Have you tried restarting the router?,Bạn đã thử khởi động lại router chưa?,x
+D334,S32,Gọi tổng đài hỗ trợ khách hàng,Customer,neutral,Three times.,Ba lần rồi.,x
+D335,S32,Gọi tổng đài hỗ trợ khách hàng,Agent,neutral,Is the light on the front red or green?,Đèn phía trước đang màu đỏ hay màu xanh?,x
+D336,S32,Gọi tổng đài hỗ trợ khách hàng,Customer,neutral,It's blinking orange.,Nó đang nháy màu cam.,x
+D337,S32,Gọi tổng đài hỗ trợ khách hàng,Agent,neutral,I see. There's an outage in your area.,Tôi hiểu rồi. Khu vực của bạn đang bị sự cố.,x
+D338,S32,Gọi tổng đài hỗ trợ khách hàng,Customer,neutral,You couldn't have told me that first?,Sao không nói với tôi ngay từ đầu?,x
+D339,S32,Gọi tổng đài hỗ trợ khách hàng,Agent,neutral,It should be fixed within two hours.,Dự kiến trong hai tiếng nữa sẽ khắc phục xong.,x
+D340,S32,Gọi tổng đài hỗ trợ khách hàng,Customer,neutral,I'll believe it when I see it.,Bao giờ có mạng tôi mới tin.,x
+D341,S33,Bản tin radio trong game sinh tồn,Radio,neutral,This is an automated emergency broadcast.,Đây là bản tin khẩn cấp phát tự động.,x
+D342,S33,Bản tin radio trong game sinh tồn,Radio,neutral,All roads out of the city are closed.,Mọi tuyến đường ra khỏi thành phố đã bị phong toả.,x
+D343,S33,Bản tin radio trong game sinh tồn,Radio,neutral,Stay indoors and keep your windows covered.,Hãy ở yên trong nhà và che kín cửa sổ.,x
+D344,S33,Bản tin radio trong game sinh tồn,Radio,neutral,Do not approach anyone who appears confused.,Không lại gần người có biểu hiện mất phương hướng.,x
+D345,S33,Bản tin radio trong game sinh tồn,Radio,neutral,Supplies will be dropped at the stadium at noon.,Hàng tiếp tế sẽ được thả xuống sân vận động vào buổi trưa.,x
+D346,S33,Bản tin radio trong game sinh tồn,Survivor,neutral,That message is at least a month old.,Bản tin này phát cũng phải cả tháng rồi.,x
+D347,S33,Bản tin radio trong game sinh tồn,Friend,neutral,How can you tell?,Sao bạn biết?,x
+D348,S33,Bản tin radio trong game sinh tồn,Survivor,neutral,The stadium burned down weeks ago.,Sân vận động cháy rụi từ mấy tuần trước.,x
+D349,S33,Bản tin radio trong game sinh tồn,Friend,neutral,So nobody is coming?,Vậy là sẽ không có ai đến?,x
+D350,S33,Bản tin radio trong game sinh tồn,Survivor,neutral,We have to save ourselves.,Chúng ta phải tự cứu mình thôi.,x
+D351,S34,Kỵ sĩ đối mặt với rồng cổ,Dragon,epic,I have slept for a thousand years. Why do you wake me?,Ta đã ngủ suốt ngàn năm. Cớ sao ngươi đánh thức ta?,x
+D352,S34,Kỵ sĩ đối mặt với rồng cổ,Paladin,epic,"The kingdom burns, and only your fire can stop it.","Vương quốc đang chìm trong biển lửa, chỉ có lửa của ngài mới dập được.",x
+D353,S34,Kỵ sĩ đối mặt với rồng cổ,Dragon,epic,Mortals always come when they are desperate.,Lũ phàm nhân chỉ tìm đến khi đã cùng đường.,x
+D354,S34,Kỵ sĩ đối mặt với rồng cổ,Paladin,epic,I do not deny it.,Tôi không chối điều đó.,x
+D355,S34,Kỵ sĩ đối mặt với rồng cổ,Dragon,epic,Your grandfather made me a promise. Do you know it?,Ông nội ngươi từng hứa với ta một điều. Ngươi có biết không?,x
+D356,S34,Kỵ sĩ đối mặt với rồng cổ,Paladin,epic,He never spoke of you.,Người chưa một lần nhắc đến ngài.,x
+D357,S34,Kỵ sĩ đối mặt với rồng cổ,Dragon,epic,Of course not. He broke it.,Dĩ nhiên rồi. Hắn đã nuốt lời.,x
+D358,S34,Kỵ sĩ đối mặt với rồng cổ,Paladin,epic,Then let me keep it in his place.,Vậy xin để tôi thực hiện thay ông.,x
+D359,S34,Kỵ sĩ đối mặt với rồng cổ,Dragon,epic,You would pay a debt you never owed?,Ngươi chịu trả món nợ mà ngươi không hề vay ư?,x
+D360,S34,Kỵ sĩ đối mặt với rồng cổ,Paladin,epic,"If it saves my people, gladly.","Nếu cứu được dân mình, tôi sẵn lòng.",x
+D361,S35,Hội đồng pháp sư tranh luận,Elder,epic,The seal is weakening. We all felt it last night.,Phong ấn đang yếu dần. Đêm qua tất cả chúng ta đều cảm nhận được.,x
+D362,S35,Hội đồng pháp sư tranh luận,Mage,epic,"With respect, Elder, it was only a tremor.","Mạn phép Trưởng lão, đó chỉ là một cơn địa chấn.",x
+D363,S35,Hội đồng pháp sư tranh luận,Elder,epic,A tremor does not turn the river black.,Địa chấn không làm nước sông hoá đen.,x
+D364,S35,Hội đồng pháp sư tranh luận,Mage,epic,Then what would you have us do?,"Vậy theo người, chúng ta phải làm gì?",x
+D365,S35,Hội đồng pháp sư tranh luận,Elder,epic,Summon the girl from the eastern village.,Hãy triệu cô gái ở ngôi làng phía đông đến đây.,x
+D366,S35,Hội đồng pháp sư tranh luận,Mage,epic,She is a child. She has had no training.,"Con bé còn nhỏ, chưa hề qua rèn luyện.",x
+D367,S35,Hội đồng pháp sư tranh luận,Elder,epic,Neither had the first of us.,Người đầu tiên trong chúng ta cũng vậy.,x
+D368,S35,Hội đồng pháp sư tranh luận,Mage,epic,And if she refuses?,Nếu con bé từ chối thì sao?,x
+D369,S35,Hội đồng pháp sư tranh luận,Elder,epic,Then may the old gods have mercy on us all.,Vậy thì cầu các cổ thần rủ lòng thương tất cả chúng ta.,x
+D370,S35,Hội đồng pháp sư tranh luận,Mage,epic,I will ride tonight.,Đêm nay con sẽ lên đường.,x
+D371,S36,Làm thủ tục vay vốn ở ngân hàng,Banker,formal,Please have a seat. I've reviewed your application.,Mời anh ngồi. Tôi đã xem hồ sơ của anh.,x
+D372,S36,Làm thủ tục vay vốn ở ngân hàng,Applicant,formal,I hope everything is in order.,Mong là giấy tờ đã đầy đủ.,x
+D373,S36,Làm thủ tục vay vốn ở ngân hàng,Banker,formal,There is one issue with your income statement.,Bản kê khai thu nhập còn một điểm vướng mắc.,x
+D374,S36,Làm thủ tục vay vốn ở ngân hàng,Applicant,formal,What seems to be the problem?,Cụ thể là vướng ở chỗ nào ạ?,x
+D375,S36,Làm thủ tục vay vốn ở ngân hàng,Banker,formal,It only covers the last three months.,Bản này chỉ thể hiện ba tháng gần nhất.,x
+D376,S36,Làm thủ tục vay vốn ở ngân hàng,Applicant,formal,I started my own business this year.,Năm nay tôi mới bắt đầu kinh doanh riêng.,x
+D377,S36,Làm thủ tục vay vốn ở ngân hàng,Banker,formal,"In that case, we would need a guarantor.","Trong trường hợp này, chúng tôi cần có người bảo lãnh.",x
+D378,S36,Làm thủ tục vay vốn ở ngân hàng,Applicant,formal,Would my wife be acceptable?,Vợ tôi đứng ra bảo lãnh được không?,x
+D379,S36,Làm thủ tục vay vốn ở ngân hàng,Banker,formal,"Provided she has a stable income, yes.","Được, miễn là chị nhà có thu nhập ổn định.",x
+D380,S36,Làm thủ tục vay vốn ở ngân hàng,Applicant,formal,I will bring the documents on Wednesday.,Thứ Tư tôi sẽ mang giấy tờ đến.,x
+D381,S37,Hai bạn tù cùng phòng,Moose,rough,"That's my bunk, new guy.","Giường của tao đấy, thằng mới.",x
+D382,S37,Hai bạn tù cùng phòng,Eddie,rough,I don't see your name on it.,Tao có thấy tên mày trên đó đâu.,x
+D383,S37,Hai bạn tù cùng phòng,Moose,rough,You got a big mouth for someone so small.,Người có tí mà mồm to gớm nhỉ.,x
+D384,S37,Hai bạn tù cùng phòng,Eddie,rough,So I've been told.,Nhiều người bảo tao thế rồi.,x
+D385,S37,Hai bạn tù cùng phòng,Moose,rough,What are you in for?,Mày vào đây vì tội gì?,x
+D386,S37,Hai bạn tù cùng phòng,Eddie,rough,I punched a guy who asked too many questions.,Tao đấm một thằng hỏi nhiều quá.,x
+D387,S37,Hai bạn tù cùng phòng,Moose,rough,Ha! I like you. Take the top one.,Ha! Tao khoái mày rồi đấy. Lấy giường trên đi.,x
+D388,S37,Hai bạn tù cùng phòng,Eddie,rough,"Why, what's wrong with it?","Sao thế, giường đó bị làm sao?",x
+D389,S37,Hai bạn tù cùng phòng,Moose,rough,It leaks when it rains.,Trời mưa là dột.,x
+D390,S37,Hai bạn tù cùng phòng,Eddie,rough,Figures.,Biết ngay mà.,x
+D391,S38,Trông hộ thú cưng,Hoa,casual,Thanks for watching him this weekend.,Cảm ơn cậu trông nó giúp mình cuối tuần này nhé.,x
+D392,S38,Trông hộ thú cưng,Tam,casual,No problem. He seems sweet.,Chuyện nhỏ. Trông nó hiền mà.,x
+D393,S38,Trông hộ thú cưng,Hoa,casual,"He is, until you touch his blanket.","Hiền, cho đến khi cậu đụng vào cái chăn của nó.",x
+D394,S38,Trông hộ thú cưng,Tam,casual,How often do I feed him?,Ngày cho ăn mấy bữa?,x
+D395,S38,Trông hộ thú cưng,Hoa,casual,Twice a day. No matter what he tells you.,Hai bữa thôi. Nó có làm trò gì cũng kệ.,x
+D396,S38,Trông hộ thú cưng,Tam,casual,And walks?,Còn dắt đi dạo?,x
+D397,S38,Trông hộ thú cưng,Hoa,casual,Morning and evening. He hates the mailman.,Sáng với chiều. Nó ghét ông đưa thư lắm.,x
+D398,S38,Trông hộ thú cưng,Tam,casual,Anything else I should know?,Còn gì mình cần biết nữa không?,x
+D399,S38,Trông hộ thú cưng,Hoa,casual,He might sleep on your face.,Có khi nó nằm lên mặt cậu ngủ đấy.,x
+D400,S38,Trông hộ thú cưng,Tam,casual,You left that part out on the phone.,Lúc gọi điện cậu đâu có nói vụ này.,x
+D401,S39,Đôi yêu nhau lái xe đường dài trong đêm,Thao,younger_to_male,Are you getting sleepy?,Anh buồn ngủ chưa?,x
+D402,S39,Đôi yêu nhau lái xe đường dài trong đêm,Minh,older_male,"Not yet. Talk to me, though.",Chưa. Nhưng em cứ nói chuyện với anh đi.,x
+D403,S39,Đôi yêu nhau lái xe đường dài trong đêm,Thao,younger_to_male,About what?,Nói chuyện gì bây giờ?,x
+D404,S39,Đôi yêu nhau lái xe đường dài trong đêm,Minh,older_male,Anything. What did you want to be as a kid?,Gì cũng được. Hồi bé em muốn làm gì?,x
+D405,S39,Đôi yêu nhau lái xe đường dài trong đêm,Thao,younger_to_male,An astronaut. Don't laugh.,Phi hành gia. Anh cấm được cười.,x
+D406,S39,Đôi yêu nhau lái xe đường dài trong đêm,Minh,older_male,I'm not laughing. What changed?,Anh có cười đâu. Thế sao lại đổi?,x
+D407,S39,Đôi yêu nhau lái xe đường dài trong đêm,Thao,younger_to_male,I found out I get sick on buses.,Em phát hiện ra mình say xe buýt.,x
+D408,S39,Đôi yêu nhau lái xe đường dài trong đêm,Minh,older_male,That would be a problem in space.,Lên vũ trụ mà thế thì hơi phiền.,x
+D409,S39,Đôi yêu nhau lái xe đường dài trong đêm,Thao,younger_to_male,Pull over at the next station. I want snacks.,Đến trạm sau anh tấp vào nhé. Em muốn mua đồ ăn vặt.,x
+D410,S39,Đôi yêu nhau lái xe đường dài trong đêm,Minh,older_male,We stopped twenty minutes ago.,Mình vừa dừng cách đây hai mươi phút mà.,x
+D411,S40,Vợ gọi chồng đang đi công tác,Ngan,younger_to_male,Can you hear me? The video keeps freezing.,Anh nghe được em không? Video cứ bị đứng.,x
+D412,S40,Vợ gọi chồng đang đi công tác,Phuc,older_male,I can hear you now. How's the little one?,Giờ anh nghe được rồi. Con thế nào em?,x
+D413,S40,Vợ gọi chồng đang đi công tác,Ngan,younger_to_male,She took two steps today.,Hôm nay con đi được hai bước đấy.,x
+D414,S40,Vợ gọi chồng đang đi công tác,Phuc,older_male,No way. And I missed it?,Thật á? Thế mà anh lại không được thấy.,x
+D415,S40,Vợ gọi chồng đang đi công tác,Ngan,younger_to_male,I recorded it. I'll send it to you.,Em quay lại rồi. Lát em gửi cho.,x
+D416,S40,Vợ gọi chồng đang đi công tác,Phuc,older_male,I hate being this far from you two.,Anh ghét phải xa hai mẹ con thế này.,x
+D417,S40,Vợ gọi chồng đang đi công tác,Ngan,younger_to_male,Only three more days.,Còn có ba hôm nữa thôi.,x
+D418,S40,Vợ gọi chồng đang đi công tác,Phuc,older_male,Have you been eating properly?,Em có ăn uống đàng hoàng không đấy?,x
+D419,S40,Vợ gọi chồng đang đi công tác,Ngan,younger_to_male,If instant noodles count.,Nếu mì gói cũng tính là đàng hoàng.,x
+D420,S40,Vợ gọi chồng đang đi công tác,Phuc,older_male,I'm cooking the moment I get home.,Về đến nhà là anh vào bếp ngay.,x
+D421,S41,Chàng trai tỏ tình dưới mưa,Dat,older_male,Wait! You forgot your umbrella.,Khoan đã! Em quên ô này.,x
+D422,S41,Chàng trai tỏ tình dưới mưa,Quynh,younger_to_male,You ran all the way here for that?,Anh chạy đến tận đây chỉ để đưa cái ô thôi á?,x
+D423,S41,Chàng trai tỏ tình dưới mưa,Dat,older_male,No. That was just my excuse.,Không. Cái đó chỉ là cái cớ.,x
+D424,S41,Chàng trai tỏ tình dưới mưa,Quynh,younger_to_male,Excuse for what?,Cớ để làm gì?,x
+D425,S41,Chàng trai tỏ tình dưới mưa,Dat,older_male,I've rehearsed this a hundred times and I still...,Anh tập cả trăm lần rồi mà giờ vẫn...,x
+D426,S41,Chàng trai tỏ tình dưới mưa,Quynh,younger_to_male,You're soaking wet. Come under here.,Anh ướt hết rồi. Vào đây che đi.,x
+D427,S41,Chàng trai tỏ tình dưới mưa,Dat,older_male,I like you. I have for a long time.,Anh thích em. Thích lâu lắm rồi.,x
+D428,S41,Chàng trai tỏ tình dưới mưa,Quynh,younger_to_male,I know.,Em biết.,x
+D429,S41,Chàng trai tỏ tình dưới mưa,Dat,older_male,You knew? Since when?,Em biết á? Từ bao giờ?,x
+D430,S41,Chàng trai tỏ tình dưới mưa,Quynh,younger_to_male,Since you started walking me home the long way.,Từ hồi anh bắt đầu đưa em về bằng đường vòng.,x
+D431,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,"Cover me, I'm reloading.","Yểm trợ mình với, đang thay đạn.",x
+D432,S42,Nhóm bạn chơi game online ban đêm,Na,casual,Where are you? I can't see you on the map.,Cậu ở đâu? Mình không thấy trên map.,x
+D433,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,Behind the red truck.,Sau cái xe tải đỏ.,x
+D434,S42,Nhóm bạn chơi game online ban đêm,Ti,casual,"Sorry, that was my grenade.","Xin lỗi, lựu đạn của mình đấy.",x
+D435,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,You blew up our own car!,Cậu cho nổ luôn xe của đội mình rồi!,x
+D436,S42,Nhóm bạn chơi game online ban đêm,Ti,casual,It was in the way.,Tại nó chắn đường.,x
+D437,S42,Nhóm bạn chơi game online ban đêm,Na,casual,I'm down. Somebody revive me.,Mình gục rồi. Ai cứu mình với.,x
+D438,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,On my way. Hang in there.,Đang tới đây. Cố trụ nhé.,x
+D439,S42,Nhóm bạn chơi game online ban đêm,Ti,casual,My mom says I have five more minutes.,Mẹ mình bảo chỉ được chơi năm phút nữa thôi.,x
+D440,S42,Nhóm bạn chơi game online ban đêm,Na,casual,Then let's make them count.,Thế thì chơi cho ra chơi.,x
+D441,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,There's one left. He's on the roof.,Còn một đứa. Nó ở trên nóc nhà.,x
+D442,S42,Nhóm bạn chơi game online ban đêm,Ti,casual,Got him!,Hạ được rồi!,x
+D443,S42,Nhóm bạn chơi game online ban đêm,Na,casual,"No, you got me. Again.","Không, cậu hạ mình thì có. Lần nữa.",x
+D444,S42,Nhóm bạn chơi game online ban đêm,Bin,casual,We're never winning like this.,Đánh đấm kiểu này thì đến bao giờ mới thắng.,x
+D445,S42,Nhóm bạn chơi game online ban đêm,Ti,casual,Same time tomorrow?,Mai giờ này chơi tiếp nhé?,x
+D446,S43,Hướng dẫn viên bảo tàng,Guide,neutral,This gallery holds objects from the twelfth century.,Phòng này trưng bày các hiện vật từ thế kỷ mười hai.,x
+D447,S43,Hướng dẫn viên bảo tàng,Guide,neutral,Please don't touch the glass.,Xin đừng chạm vào tủ kính.,x
+D448,S43,Hướng dẫn viên bảo tàng,Visitor,neutral,Is that sword real?,Thanh kiếm kia là đồ thật à?,x
+D449,S43,Hướng dẫn viên bảo tàng,Guide,neutral,The blade is original. The handle was replaced.,Lưỡi kiếm là nguyên bản. Phần chuôi đã được thay.,x
+D450,S43,Hướng dẫn viên bảo tàng,Visitor,neutral,How do you know how old it is?,Làm sao biết nó bao nhiêu tuổi?,x
+D451,S43,Hướng dẫn viên bảo tàng,Guide,neutral,Experts studied the metal and the markings.,Các chuyên gia đã phân tích kim loại và hoa văn khắc trên đó.,x
+D452,S43,Hướng dẫn viên bảo tàng,Visitor,neutral,Can I take photos?,Tôi chụp ảnh được không?,x
+D453,S43,Hướng dẫn viên bảo tàng,Guide,neutral,"Yes, as long as you turn off the flash.","Được, miễn là bạn tắt đèn flash.",x
+D454,S43,Hướng dẫn viên bảo tàng,Visitor,neutral,Where is the exit?,Lối ra ở đâu vậy?,x
+D455,S43,Hướng dẫn viên bảo tàng,Guide,neutral,"Through the gift shop, of course.","Đi qua quầy lưu niệm, tất nhiên rồi.",x
+D456,S44,Họp ban lãnh đạo công ty,Director,formal,Let's begin. The quarterly figures are in front of you.,Chúng ta bắt đầu nhé. Số liệu quý này ở ngay trước mặt các anh chị.,x
+D457,S44,Họp ban lãnh đạo công ty,Manager,formal,Sales dropped by eight percent.,Doanh số giảm tám phần trăm.,x
+D458,S44,Họp ban lãnh đạo công ty,Director,formal,Would you care to explain why?,Anh có thể giải thích lý do không?,x
+D459,S44,Họp ban lãnh đạo công ty,Manager,formal,Our main supplier delayed two shipments.,Nhà cung cấp chính giao trễ hai lô hàng.,x
+D460,S44,Họp ban lãnh đạo công ty,Director,formal,That explains June. What about April?,Đó là chuyện của tháng Sáu. Còn tháng Tư thì sao?,x
+D461,S44,Họp ban lãnh đạo công ty,Manager,formal,I'm afraid I don't have that data with me.,Tiếc là tôi không mang theo số liệu đó.,x
+D462,S44,Họp ban lãnh đạo công ty,Director,formal,I would like a full report on my desk by Friday.,Tôi cần một báo cáo đầy đủ trên bàn trước thứ Sáu.,x
+D463,S44,Họp ban lãnh đạo công ty,Manager,formal,Understood. It will be done.,Tôi rõ rồi. Tôi sẽ hoàn thành đúng hạn.,x
+D464,S44,Họp ban lãnh đạo công ty,Analyst,formal,"If I may, I have a suggestion.","Nếu được phép, tôi xin đề xuất một ý.",x
+D465,S44,Họp ban lãnh đạo công ty,Director,formal,Go ahead. We're listening.,Anh cứ nói. Chúng tôi đang nghe.,x
+D466,S44,Họp ban lãnh đạo công ty,Analyst,formal,We could work with a second supplier.,Chúng ta có thể hợp tác thêm với một nhà cung cấp nữa.,x
+D467,S44,Họp ban lãnh đạo công ty,Director,formal,What would that cost us?,Như vậy sẽ tốn thêm bao nhiêu?,x
+D468,S44,Họp ban lãnh đạo công ty,Analyst,formal,Roughly three percent more per unit.,Khoảng ba phần trăm trên mỗi sản phẩm.,x
+D469,S44,Họp ban lãnh đạo công ty,Director,formal,Prepare a proposal and we will discuss it next week.,"Anh chuẩn bị đề án, tuần sau chúng ta bàn tiếp.",x
+D470,S44,Họp ban lãnh đạo công ty,Manager,formal,"Thank you, everyone. Meeting adjourned.",Cảm ơn mọi người. Cuộc họp kết thúc.,x
+D471,S45,Cướp biển nổi loạn trên tàu,Captain,rough,"Back to your posts, you lazy dogs!","Về vị trí ngay, lũ chó lười!",x
+D472,S45,Cướp biển nổi loạn trên tàu,Sailor,rough,We've been eating rotten bread for a week.,Cả tuần nay bọn tao toàn ăn bánh mì mốc.,x
+D473,S45,Cướp biển nổi loạn trên tàu,Captain,rough,Then catch a fish.,Thế thì đi mà câu cá.,x
+D474,S45,Cướp biển nổi loạn trên tàu,Sailor,rough,You promised us gold.,Mày hứa cho bọn tao vàng.,x
+D475,S45,Cướp biển nổi loạn trên tàu,Captain,rough,And you'll get it when we reach the island.,Đến đảo rồi sẽ có.,x
+D476,S45,Cướp biển nổi loạn trên tàu,Sailor,rough,There is no island. You made it up.,Làm quái gì có đảo nào. Mày bịa ra.,x
+D477,S45,Cướp biển nổi loạn trên tàu,Captain,rough,Say that again. I dare you.,Mày nói lại xem. Giỏi thì nói lại.,x
+D478,S45,Cướp biển nổi loạn trên tàu,Sailor,rough,You. Made. It. Up.,Mày. Bịa. Ra. Đấy.,x
+D479,S45,Cướp biển nổi loạn trên tàu,Captain,rough,Anyone else feel like swimming home?,Còn đứa nào muốn bơi về nhà nữa không?,x
+D480,S45,Cướp biển nổi loạn trên tàu,Mate,rough,"Captain, the men have a point.","Thuyền trưởng, anh em nói cũng có lý.",x
+D481,S45,Cướp biển nổi loạn trên tàu,Captain,rough,Not you too.,Đến cả mày nữa à.,x
+D482,S45,Cướp biển nổi loạn trên tàu,Mate,rough,Show them the map or lose the ship.,"Đưa bản đồ cho chúng nó xem, không thì mất tàu.",x
+D483,S45,Cướp biển nổi loạn trên tàu,Captain,rough,You ungrateful rats.,Đúng là lũ chuột vô ơn.,x
+D484,S45,Cướp biển nổi loạn trên tàu,Sailor,rough,"Grab him, boys!","Tóm lấy lão, anh em!",x
+D485,S45,Cướp biển nổi loạn trên tàu,Captain,rough,Get your filthy hands off me!,Bỏ cái tay bẩn thỉu của chúng mày ra!,x
+D486,S46,Nhà vua già truyền ngôi cho con gái,King,epic,Come closer. My eyes are not what they were.,Lại gần đây. Mắt ta không còn được như xưa.,x
+D487,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,"I am here, Father.","Con đây, thưa phụ vương.",x
+D488,S46,Nhà vua già truyền ngôi cho con gái,King,epic,The crown is heavier than it looks.,Chiếc vương miện này nặng hơn vẻ ngoài của nó.,x
+D489,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,Do not speak so. You will recover.,Người đừng nói vậy. Người rồi sẽ khỏi.,x
+D490,S46,Nhà vua già truyền ngôi cho con gái,King,epic,We both know I will not see the spring.,Cả ta và con đều biết ta không sống được đến mùa xuân.,x
+D491,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,I am not ready to rule.,Con chưa sẵn sàng để trị vì.,x
+D492,S46,Nhà vua già truyền ngôi cho con gái,King,epic,Good. Those who think they are ready rarely are.,Vậy là tốt. Kẻ tự cho mình đã sẵn sàng thường lại chẳng phải.,x
+D493,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,What of my brother? He will not accept this.,Còn anh con thì sao? Anh ấy sẽ không chấp nhận đâu.,x
+D494,S46,Nhà vua già truyền ngôi cho con gái,King,epic,"Watch him, but do not strike first.","Hãy để mắt đến nó, nhưng chớ ra tay trước.",x
+D495,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,And if he raises an army?,Nhỡ anh ấy dấy binh thì sao?,x
+D496,S46,Nhà vua già truyền ngôi cho con gái,King,epic,Then he is no longer your brother.,Khi đó nó không còn là anh con nữa.,x
+D497,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,You ask a hard thing of me.,Phụ vương đang đòi hỏi ở con một điều quá khó.,x
+D498,S46,Nhà vua già truyền ngôi cho con gái,King,epic,I ask what the realm requires.,Ta chỉ đòi hỏi điều giang sơn cần.,x
+D499,S46,Nhà vua già truyền ngôi cho con gái,Heir,epic,Then I will not fail you.,Vậy thì con sẽ không để người thất vọng.,x
+D500,S46,Nhà vua già truyền ngôi cho con gái,King,epic,"Rule well, my daughter. Rule kindly, when you can.","Hãy trị vì cho tốt, con gái của ta. Khi nào còn có thể, hãy nhân từ.",x

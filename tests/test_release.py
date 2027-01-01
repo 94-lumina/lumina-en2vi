@@ -1,0 +1,160 @@
+import os
+import subprocess
+import zipfile
+
+import pytest
+import torch
+
+from envi import release
+
+
+def git(folder, *args):
+    identity = ["-c", "user.name=t", "-c", "user.email=t@" + "example.invalid", "-c", "core.hooksPath="]
+    subprocess.run(["git", *identity, *args], cwd=folder, check=True, capture_output=True)
+
+
+def write(folder, name, text="x\n"):
+    path = folder / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def commit(folder, message="add"):
+    git(folder, "add", "-A")
+    git(folder, "commit", "-q", "-m", message)
+
+
+@pytest.fixture
+def source(tmp_path):
+    folder = tmp_path / "work"
+    folder.mkdir()
+    git(folder, "init", "-q")
+    for name in ["README.md", "MODEL_CARD.md", "NOTICE", "LICENSE", "pyproject.toml", "src/envi/a.py",
+                 "tests/test_a.py", "testsets/t.csv", "AGENTS.md", "docs/README.md", "docs/plan/README.md",
+                 "docs/decisions.md"]:
+        write(folder, name)
+    write(folder, "docs/modules/data.md", "shared\n<!-- private -->\nsecret plan\n<!-- /private -->\nend\n")
+    write(folder, ".gitignore", "/runs/\n/dist/\n")
+    commit(folder)
+
+    run = folder / "runs" / "public" / "styles"
+    (run / "ct2" / "eval").mkdir(parents=True)
+    torch.save({"tiers": ["public"]}, run / "best.pt")
+    for name in release.MODEL_FILES:
+        write(run / "ct2", name)
+    write(run / "ct2", "eval/summary.json")
+    return folder
+
+
+@pytest.fixture
+def target(tmp_path):
+    folder = tmp_path / "public"
+    folder.mkdir()
+    git(folder, "init", "-q")
+    return folder
+
+
+def files(folder):
+    return sorted(p.relative_to(folder).as_posix() for p in folder.rglob("*") if p.is_file() and ".git" not in p.parts)
+
+
+def run(source, target, **options):
+    return release.release(source, target, source / "runs/public/styles", source / "dist", **options)
+
+
+def test_only_the_public_files_are_exported_without_private_parts(source, target):
+    run(source, target)
+    assert files(target) == [
+        ".gitignore", "LICENSE", "MODEL_CARD.md", "NOTICE", "README.md", "docs/modules/data.md",
+        "pyproject.toml", "src/envi/a.py", "tests/test_a.py", "testsets/t.csv",
+    ]
+    assert (target / "docs/modules/data.md").read_bytes() == b"shared\nend\n"
+
+
+def test_the_model_zip_holds_the_model_and_its_papers(source, target):
+    archive = run(source, target)
+    with zipfile.ZipFile(archive) as packed:
+        assert sorted(packed.namelist()) == sorted([*release.MODEL_FILES, "LICENSE", "NOTICE", "MODEL_CARD.md"])
+
+
+def test_files_gone_from_the_source_are_removed_but_the_history_stays(source, target):
+    write(target, "old.py")
+    commit(target)
+    run(source, target)
+    assert not (target / "old.py").exists()
+    assert (target / ".git").is_dir()
+
+
+def refused(source, target, message, **options):
+    before = files(target) if target.exists() else []
+    with pytest.raises(release.Refused, match=message):
+        run(source, target, **options)
+    assert (files(target) if target.exists() else []) == before
+    assert not (source / "dist" / "model.zip").exists()
+
+
+def test_a_folder_that_is_not_a_repository_is_never_emptied(source, tmp_path):
+    plain = tmp_path / "plain"
+    plain.mkdir()
+    write(plain, "keep.txt")
+    refused(source, plain, "git repository")
+
+
+def test_the_working_repository_and_folders_inside_it_are_refused(source):
+    refused(source, source, "outside")
+    inner = source / "public"
+    inner.mkdir()
+    git(inner, "init", "-q")
+    refused(source, inner, "outside")
+
+
+def test_a_clone_of_the_working_repository_is_refused(source, tmp_path):
+    clone = tmp_path / "clone"
+    git(tmp_path, "clone", "-q", str(source), str(clone))
+    refused(source, clone, "private history")
+
+
+def test_unsaved_work_in_the_public_folder_needs_force(source, target):
+    write(target, "notes.txt")
+    refused(source, target, "--force")
+    run(source, target, force=True)
+    assert "notes.txt" not in files(target)
+
+
+def test_uncommitted_work_is_not_released(source, target):
+    write(source, "src/envi/a.py", "changed\n")
+    refused(source, target, "commit")
+
+
+@pytest.mark.parametrize("text", ["C:" + "\\Users\\someone\\x", "a" + "@b.co"])
+def test_a_personal_detail_stops_the_release(source, target, text):
+    write(source, "README.md", text)
+    commit(source)
+    refused(source, target, "README.md")
+
+
+def test_an_unclosed_private_mark_stops_the_release(source, target):
+    write(source, "docs/modules/data.md", "<!-- private -->\nsecret\n")
+    commit(source)
+    refused(source, target, "private")
+
+
+def test_a_model_that_saw_personal_data_is_refused(source, target):
+    torch.save({"tiers": ["personal", "public"]}, source / "runs/public/styles/best.pt")
+    refused(source, target, "personal")
+
+
+def test_an_export_older_than_its_checkpoint_is_refused(source, target):
+    old = (source / "runs/public/styles/best.pt").stat().st_mtime - 100
+    os.utime(source / "runs/public/styles/ct2/model.bin", (old, old))
+    refused(source, target, "export")
+
+
+def test_files_git_ignores_in_the_public_folder_are_kept(source, target):
+    write(target, ".gitignore", "/model/\n")
+    write(target, "pkg/old.py")
+    commit(target)
+    write(target, "model/model.bin", "downloaded\n")
+    run(source, target)
+    assert (target / "model/model.bin").read_text(encoding="utf-8") == "downloaded\n"
+    assert not (target / "pkg").exists()

@@ -1,0 +1,101 @@
+﻿id,glossary,style,english,vietnamese,reviewed
+G001,Ashbound=Kẻ Buộc Tro,epic,"Rise, Ashbound. Your task is not yet done.","Đứng lên đi, Kẻ Buộc Tro. Sứ mệnh của ngươi vẫn chưa xong.",x
+G002,Ashbound=Kẻ Buộc Tro; Ember=Tàn Lửa,epic,Every Ashbound carries an Ember in their chest.,Mỗi Kẻ Buộc Tro đều mang một Tàn Lửa trong lồng ngực.,x
+G003,Ember=Tàn Lửa,epic,"If your Ember fades, you will not wake again.","Nếu Tàn Lửa của ngươi lụi tắt, ngươi sẽ không bao giờ tỉnh lại.",x
+G004,Hollow Throne=Ngai Rỗng,epic,No one has sat upon the Hollow Throne for an age.,Đã cả một kỷ nguyên chưa ai ngồi lên Ngai Rỗng.,x
+G005,Hollow Throne=Ngai Rỗng; Warden=Người Canh Ải,epic,The Warden still guards the Hollow Throne.,Người Canh Ải vẫn đang trấn giữ Ngai Rỗng.,x
+G006,Warden=Người Canh Ải,epic,Speak to the Warden before you cross.,Hãy thưa chuyện với Người Canh Ải trước khi vượt qua.,x
+G007,Grace=Ân Điển,epic,May the light of Grace guide your path.,Cầu cho ánh sáng Ân Điển soi đường ngươi.,x
+G008,Grace=Ân Điển; Ashbound=Kẻ Buộc Tro,epic,Grace has abandoned the Ashbound.,Ân Điển đã ruồng bỏ Kẻ Buộc Tro.,x
+G009,Mirelands=Đầm Lầy Than Khóc,epic,Few who enter the Mirelands come back whole.,"Kẻ vào Đầm Lầy Than Khóc, ít ai trở về lành lặn.",x
+G010,Mirelands=Đầm Lầy Than Khóc; Ember=Tàn Lửa,epic,I lost my Ember somewhere in the Mirelands.,Ta đã đánh mất Tàn Lửa đâu đó trong Đầm Lầy Than Khóc.,x
+G011,jump gate=cổng nhảy,neutral,The jump gate will close in ten minutes.,Cổng nhảy sẽ đóng sau mười phút nữa.,x
+G012,jump gate=cổng nhảy; Drifter=Kẻ Trôi Dạt,neutral,No Drifter is allowed through the jump gate.,Không Kẻ Trôi Dạt nào được phép đi qua cổng nhảy.,x
+G013,Drifter=Kẻ Trôi Dạt,neutral,You don't look like a Drifter to me.,Trông bạn chẳng giống Kẻ Trôi Dạt.,x
+G014,Helion=Helion,neutral,The last ship to Helion left yesterday.,Chuyến tàu cuối đến Helion đã rời đi hôm qua.,x
+G015,Helion=Helion; credits=tín dụng,neutral,A ticket to Helion costs nine hundred credits.,Vé đến Helion giá chín trăm tín dụng.,x
+G016,credits=tín dụng,rough,Hand over the credits and nobody gets hurt.,Giao tín dụng ra đây thì không đứa nào bị làm sao cả.,x
+G017,core=lõi phản ứng,neutral,The core is overheating.,Lõi phản ứng đang quá nhiệt.,x
+G018,core=lõi phản ứng; Drifter=Kẻ Trôi Dạt,neutral,A Drifter sold us a damaged core.,Một Kẻ Trôi Dạt đã bán cho chúng ta lõi phản ứng bị hỏng.,x
+G019,the Fleet=Hạm Đội,formal,You are hereby summoned by the Fleet.,Ông được Hạm Đội triệu tập theo lệnh này.,x
+G020,the Fleet=Hạm Đội; jump gate=cổng nhảy,formal,The Fleet has sealed every jump gate in this sector.,Hạm Đội đã niêm phong mọi cổng nhảy trong khu vực này.,x
+G021,spirit root=linh căn,neutral,Your spirit root is unusually pure.,Linh căn của bạn thuần khiết khác thường.,x
+G022,spirit root=linh căn; Azure Sect=Thanh Vân Tông,neutral,The Azure Sect only accepts disciples with a strong spirit root.,Thanh Vân Tông chỉ nhận đệ tử có linh căn mạnh.,x
+G023,Azure Sect=Thanh Vân Tông,epic,You dare insult the Azure Sect?,Ngươi dám sỉ nhục Thanh Vân Tông ư?,x
+G024,qi=chân khí,neutral,Focus your qi before you strike.,Hãy tụ chân khí trước khi ra đòn.,x
+G025,qi=chân khí; Foundation stage=Trúc Cơ kỳ,neutral,"At the Foundation stage, your qi doubles.","Đến Trúc Cơ kỳ, chân khí của bạn tăng gấp đôi.",x
+G026,Foundation stage=Trúc Cơ kỳ,casual,You reached the Foundation stage already?,Cậu lên Trúc Cơ kỳ rồi á?,x
+G027,Elder Mo=Mạc trưởng lão,epic,Elder Mo wishes to see you at once.,Mạc trưởng lão muốn gặp ngươi ngay lập tức.,x
+G028,Elder Mo=Mạc trưởng lão; Azure Sect=Thanh Vân Tông,neutral,Elder Mo has served the Azure Sect for three hundred years.,Mạc trưởng lão đã phụng sự Thanh Vân Tông suốt ba trăm năm.,x
+G029,Spirit Stone=linh thạch,neutral,This manual costs fifty pieces of Spirit Stone.,Bí kíp này giá năm mươi linh thạch.,x
+G030,Spirit Stone=linh thạch,rough,Where did you hide my Spirit Stone?,Mày giấu linh thạch của tao ở đâu?,x
+G031,push=đẩy lane; turret=trụ,casual,"Don't push yet, their turret is still up.","Khoan đẩy lane đã, trụ của nó còn nguyên.",x
+G032,turret=trụ,casual,"I'll defend the turret, you go farm.","Để mình thủ trụ cho, cậu đi farm đi.",x
+G033,farm=farm; jungle=rừng,casual,Stop taking my farm in the jungle.,Đừng có ăn farm trong rừng của mình nữa.,x
+G034,jungle=rừng; gank=gank,casual,Their jungle guy is coming to gank you.,Thằng đi rừng bên kia đang mò ra gank cậu đấy.,x
+G035,gank=gank,casual,That gank was perfect.,Pha gank đó đỉnh thật.,x
+G036,ult=chiêu cuối,casual,Save your ult for the next fight.,Giữ chiêu cuối cho giao tranh sau.,x
+G037,ult=chiêu cuối; buff=bùa lợi,casual,Grab the buff before you use your ult.,Ăn bùa lợi rồi hẵng tung chiêu cuối.,x
+G038,buff=bùa lợi,neutral,The buff lasts for ninety seconds.,Bùa lợi kéo dài chín mươi giây.,x
+G039,tank=đỡ đòn,casual,We need someone to tank.,Đội mình cần một đứa đỡ đòn.,x
+G040,respawn=hồi sinh,casual,Wait for me to respawn.,Đợi mình hồi sinh đã.,x
+G041,safe zone=vòng bo,casual,"The safe zone is shrinking, run!","Vòng bo đang thu lại, chạy đi!",x
+G042,safe zone=vòng bo; loot=đồ,casual,"Forget the loot, get inside the safe zone.","Bỏ đồ đấy, vào vòng bo mau.",x
+G043,loot=đồ,rough,Touch my loot and you're dead.,Đụng vào đồ của tao là mày chết.,x
+G044,medkit=hộp cứu thương,casual,Do you have a spare medkit?,Cậu còn dư hộp cứu thương nào không?,x
+G045,medkit=hộp cứu thương; sniper=lính bắn tỉa,neutral,The sniper left a medkit behind.,Lính bắn tỉa để lại một hộp cứu thương.,x
+G046,sniper=lính bắn tỉa,neutral,There's a sniper on the water tower.,Có lính bắn tỉa trên tháp nước.,x
+G047,airdrop=thùng thính,casual,The airdrop is right behind that house.,Thùng thính rơi ngay sau căn nhà kia.,x
+G048,airdrop=thùng thính; squad=tổ đội,casual,Another squad is heading for the airdrop.,Một tổ đội khác đang lao về phía thùng thính.,x
+G049,squad=tổ đội,neutral,Your squad has been eliminated.,Tổ đội của bạn đã bị loại.,x
+G050,revive=cứu,casual,"I can't revive you here, it's too open.","Mình không cứu cậu ở đây được, trống quá.",x
+G051,ammo=đạn,rough,"You wasted all the ammo, you idiot.","Mày bắn phí hết đạn rồi, thằng ngu.",x
+G052,Stardew Hollow=Thung Lũng Sao Rơi,neutral,Welcome to Stardew Hollow.,Chào mừng đến Thung Lũng Sao Rơi.,x
+G053,Stardew Hollow=Thung Lũng Sao Rơi; Harvest Fair=Hội Mùa,neutral,The Harvest Fair is the biggest day in Stardew Hollow.,Hội Mùa là ngày lớn nhất ở Thung Lũng Sao Rơi.,x
+G054,Harvest Fair=Hội Mùa,younger_to_male,Will you take me to the Harvest Fair?,Anh dẫn em đi Hội Mùa nhé?,x
+G055,moonberry=dâu trăng,neutral,A moonberry only blooms at night.,Cây dâu trăng chỉ nở hoa về đêm.,x
+G056,moonberry=dâu trăng,older_male,I picked a moonberry for you.,Anh hái cho em một quả dâu trăng này.,x
+G057,Old Bramble=ông lão Bramble,neutral,Old Bramble sells seeds by the river.,Ông lão Bramble bán hạt giống bên bờ sông.,x
+G058,Old Bramble=ông lão Bramble; friendship points=điểm thân thiết,neutral,Old Bramble gives you friendship points for every gift.,Ông lão Bramble sẽ cho bạn điểm thân thiết với mỗi món quà bạn tặng.,x
+G059,friendship points=điểm thân thiết,casual,How many friendship points do you have now?,Cậu được bao nhiêu điểm thân thiết rồi?,x
+G060,sprinkler=vòi tưới,neutral,You can craft a sprinkler at level six.,Bạn chế được vòi tưới khi đạt cấp sáu.,x
+G061,sprinkler=vòi tưới; coop=chuồng gà,neutral,Place the sprinkler next to the coop.,Đặt vòi tưới cạnh chuồng gà.,x
+G062,Captain Nova=Đại úy Nova,formal,"Captain Nova, the council is waiting for your report.","Đại úy Nova, hội đồng đang chờ báo cáo của cô.",x
+G063,Captain Nova=Đại úy Nova,younger_to_male,Did Captain Nova really save the city?,Đại úy Nova cứu cả thành phố thật hả anh?,x
+G064,the Syndicate=Nghiệp Đoàn,neutral,The Syndicate owns half of this city.,Nghiệp Đoàn nắm một nửa thành phố này.,x
+G065,the Syndicate=Nghiệp Đoàn,rough,Tell the Syndicate I'm not paying.,Về bảo Nghiệp Đoàn là tao không trả.,x
+G066,serum=huyết thanh,neutral,The serum wears off after an hour.,Huyết thanh sẽ hết tác dụng sau một giờ.,x
+G067,serum=huyết thanh; the Syndicate=Nghiệp Đoàn,neutral,Someone stole the serum from the Syndicate.,Có kẻ đã đánh cắp huyết thanh của Nghiệp Đoàn.,x
+G068,metahuman=siêu nhân biến đổi,formal,Every metahuman must register with the authorities.,Mọi siêu nhân biến đổi đều phải đăng ký với chính quyền.,x
+G069,metahuman=siêu nhân biến đổi,older_male,I'm a metahuman. I should have told you.,Anh là siêu nhân biến đổi. Lẽ ra anh phải nói với em.,x
+G070,Ironclad=Thiết Giáp,neutral,Ironclad was last seen near the harbor.,Thiết Giáp được nhìn thấy lần cuối gần bến cảng.,x
+G071,Ironclad=Thiết Giáp,casual,"You're a huge Ironclad fan, aren't you?",Cậu mê Thiết Giáp lắm đúng không?,x
+G072,cold case=án treo,neutral,They reopened the cold case last week.,Tuần trước họ đã mở lại vụ án treo.,x
+G073,cold case=án treo; Inspector Hale=Thanh tra Hale,neutral,Inspector Hale has worked this cold case for years.,Thanh tra Hale theo vụ án treo này nhiều năm rồi.,x
+G074,Inspector Hale=Thanh tra Hale,formal,"Inspector Hale, may I have a word?","Thanh tra Hale, tôi có thể nói chuyện với ông một lát không?",x
+G075,alibi=bằng chứng ngoại phạm,formal,Do you have an alibi for that evening?,Anh có bằng chứng ngoại phạm cho tối hôm đó không?,x
+G076,alibi=bằng chứng ngoại phạm,rough,Your alibi is garbage and you know it.,"Bằng chứng ngoại phạm của mày vứt đi, mày biết thừa.",x
+G077,the Ledger=Cuốn Sổ Cái,neutral,Everything is written in the Ledger.,Mọi thứ đều ghi trong Cuốn Sổ Cái.,x
+G078,the Ledger=Cuốn Sổ Cái,younger_to_male,Please burn the Ledger before they find it.,Anh đốt Cuốn Sổ Cái trước khi họ tìm thấy đi.,x
+G079,informant=chỉ điểm,rough,Which one of you is the informant?,Đứa nào trong bọn mày là chỉ điểm?,x
+G080,informant=chỉ điểm; the docks=bến tàu,neutral,Our informant will meet us at the docks.,Chúng ta sẽ gặp chỉ điểm ở bến tàu.,x
+G081,the docks=bến tàu,neutral,Nobody goes to the docks after midnight.,Sau nửa đêm không ai ra bến tàu.,x
+G082,warrant=lệnh khám xét,formal,We cannot enter without a warrant.,Không có lệnh khám xét thì chúng tôi không thể vào.,x
+G083,student council=hội học sinh,casual,The student council cancelled the festival.,Hội học sinh huỷ lễ hội rồi.,x
+G084,student council=hội học sinh; Ren=Ren,casual,Ren is running for student council president.,Ren đang tranh cử chủ tịch hội học sinh.,x
+G085,Ren=Ren,younger_to_male,"Ren, you promised to walk me home.","Anh Ren, anh hứa đưa em về mà.",x
+G086,cram school=lớp học thêm,casual,I have cram school until nine.,Mình học ở lớp học thêm đến chín giờ.,x
+G087,senpai=tiền bối,younger_to_male,"Senpai, can you teach me that shot?","Tiền bối, anh dạy em cú ném đó được không?",x
+G088,senpai=tiền bối; kendo club=câu lạc bộ kiếm đạo,neutral,My senpai left the kendo club last spring.,Tiền bối của tôi đã rời câu lạc bộ kiếm đạo từ mùa xuân năm ngoái.,x
+G089,kendo club=câu lạc bộ kiếm đạo,casual,Why don't you join the kendo club?,Sao cậu không vào câu lạc bộ kiếm đạo?,x
+G090,Ms. Aoki=cô Aoki,formal,"Ms. Aoki, I would like to discuss my grades.","Thưa cô Aoki, em xin phép trao đổi về điểm số của em.",x
+G091,Ms. Aoki=cô Aoki,casual,Ms. Aoki is going to kill us.,Cô Aoki xử đẹp tụi mình mất.,x
+G092,the old gym=nhà thể chất cũ,casual,Meet me behind the old gym.,Ra sau nhà thể chất cũ gặp mình nhé.,x
+G093,the old gym=nhà thể chất cũ; Ren=Ren,younger_to_male,I saw Ren crying in the old gym.,Em thấy Ren khóc trong nhà thể chất cũ anh ạ.,x
+G094,Grace=Ân Điển; Warden=Người Canh Ải,epic,Even the Warden once knelt before Grace.,Đến Người Canh Ải cũng từng quỳ trước Ân Điển.,x
+G095,core=lõi phản ứng,older_male,"Get behind me, the core is going to blow.","Em nấp sau anh, lõi phản ứng sắp nổ.",x
+G096,qi=chân khí,older_male,"Don't move, I'm sending you my qi.","Em đừng cử động, anh đang truyền chân khí cho em.",x
+G097,respawn=hồi sinh; turret=trụ,neutral,The turret will not respawn once destroyed.,Trụ bị phá rồi thì không hồi sinh lại.,x
+G098,serum=huyết thanh,younger_to_male,"Don't drink that serum, I'm begging you.","Anh đừng uống huyết thanh đó, em xin anh.",x
+G099,sprinkler=vòi tưới,rough,Who broke my sprinkler?,Đứa nào làm hỏng vòi tưới của tao?,x
+G100,warrant=lệnh khám xét,rough,Come back when you have a warrant.,Có lệnh khám xét rồi hẵng quay lại.,x

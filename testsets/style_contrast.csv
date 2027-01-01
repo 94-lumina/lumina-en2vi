@@ -1,0 +1,701 @@
+﻿id,source,style,english,vietnamese,reviewed
+C001,L001,neutral,You lied to me.,Bạn đã nói dối tôi.,x
+C002,L001,casual,You lied to me.,Cậu nói dối mình.,x
+C003,L001,formal,You lied to me.,Ông đã nói dối tôi.,x
+C004,L001,rough,You lied to me.,Mày dám lừa tao.,x
+C005,L001,epic,You lied to me.,Ngươi đã lừa dối ta.,x
+C006,L001,older_male,You lied to me.,Em đã nói dối anh.,x
+C007,L001,younger_to_male,You lied to me.,Anh nói dối em.,x
+C008,L002,neutral,Where have you been?,Bạn đã ở đâu vậy?,x
+C009,L002,casual,Where have you been?,Cậu đi đâu nãy giờ thế?,x
+C010,L002,formal,Where have you been?,Ông đã ở đâu vậy?,x
+C011,L002,rough,Where have you been?,Mày chui ở đâu ra đấy?,x
+C012,L002,epic,Where have you been?,Bấy lâu nay ngươi đã ở nơi nào?,x
+C013,L002,older_male,Where have you been?,Em đi đâu nãy giờ thế?,x
+C014,L002,younger_to_male,Where have you been?,Anh đi đâu nãy giờ vậy?,x
+C015,L003,neutral,I can't do this without you.,Tôi không thể làm việc này nếu không có bạn.,x
+C016,L003,casual,I can't do this without you.,Không có cậu thì mình chịu.,x
+C017,L003,formal,I can't do this without you.,"Không có ông, tôi không thể làm được việc này.",x
+C018,L003,rough,I can't do this without you.,Không có mày thì tao chịu chết.,x
+C019,L003,epic,I can't do this without you.,"Không có ngươi, ta không thể làm nên việc này.",x
+C020,L003,older_male,I can't do this without you.,Không có em thì anh không làm nổi.,x
+C021,L003,younger_to_male,I can't do this without you.,Không có anh thì em làm không nổi.,x
+C022,L004,neutral,Do you trust me?,Bạn có tin tôi không?,x
+C023,L004,casual,Do you trust me?,Cậu có tin mình không?,x
+C024,L004,formal,Do you trust me?,Ông có tin tôi không?,x
+C025,L004,rough,Do you trust me?,Mày có tin tao không?,x
+C026,L004,epic,Do you trust me?,Ngươi có tin ta không?,x
+C027,L004,older_male,Do you trust me?,Em có tin anh không?,x
+C028,L004,younger_to_male,Do you trust me?,Anh có tin em không?,x
+C029,L005,neutral,I'll wait for you here.,Tôi sẽ đợi bạn ở đây.,x
+C030,L005,casual,I'll wait for you here.,Mình đợi cậu ở đây nhé.,x
+C031,L005,formal,I'll wait for you here.,Tôi sẽ đợi ông ở đây.,x
+C032,L005,rough,I'll wait for you here.,Tao đợi mày ở đây.,x
+C033,L005,epic,I'll wait for you here.,Ta sẽ đợi ngươi tại đây.,x
+C034,L005,older_male,I'll wait for you here.,Anh đợi em ở đây nhé.,x
+C035,L005,younger_to_male,I'll wait for you here.,Em đợi anh ở đây nhé.,x
+C036,L006,neutral,You should get some rest.,Bạn nên nghỉ ngơi một chút.,x
+C037,L006,casual,You should get some rest.,Cậu nghỉ một lát đi.,x
+C038,L006,formal,You should get some rest.,Ông nên nghỉ ngơi một chút.,x
+C039,L006,rough,You should get some rest.,Mày đi nghỉ đi.,x
+C040,L006,epic,You should get some rest.,Ngươi nên nghỉ ngơi đi.,x
+C041,L006,older_male,You should get some rest.,Em nghỉ một lát đi.,x
+C042,L006,younger_to_male,You should get some rest.,Anh nghỉ một lát đi.,x
+C043,L007,neutral,Why didn't you tell me the truth?,Sao bạn không nói sự thật với tôi?,x
+C044,L007,casual,Why didn't you tell me the truth?,Sao cậu không nói thật với mình?,x
+C045,L007,formal,Why didn't you tell me the truth?,Tại sao ông không nói sự thật với tôi?,x
+C046,L007,rough,Why didn't you tell me the truth?,Sao mày không nói thật với tao?,x
+C047,L007,epic,Why didn't you tell me the truth?,Cớ sao ngươi không nói cho ta biết sự thật?,x
+C048,L007,older_male,Why didn't you tell me the truth?,Sao em không nói thật với anh?,x
+C049,L007,younger_to_male,Why didn't you tell me the truth?,Sao anh không nói thật với em?,x
+C050,L008,neutral,I'm sorry. I didn't mean to hurt you.,Tôi xin lỗi. Tôi không cố ý làm bạn tổn thương.,x
+C051,L008,casual,I'm sorry. I didn't mean to hurt you.,Mình xin lỗi. Mình không cố ý làm cậu buồn đâu.,x
+C052,L008,formal,I'm sorry. I didn't mean to hurt you.,Tôi xin lỗi. Tôi không hề có ý làm ông tổn thương.,x
+C053,L008,rough,I'm sorry. I didn't mean to hurt you.,Tao xin lỗi. Tao không cố ý làm mày đau.,x
+C054,L008,epic,I'm sorry. I didn't mean to hurt you.,Hãy thứ lỗi cho ta. Ta không hề có ý làm ngươi tổn thương.,x
+C055,L008,older_male,I'm sorry. I didn't mean to hurt you.,Anh xin lỗi. Anh không cố ý làm em buồn.,x
+C056,L008,younger_to_male,I'm sorry. I didn't mean to hurt you.,Em xin lỗi. Em không cố ý làm anh buồn.,x
+C057,L009,neutral,Can you help me with this?,Bạn giúp tôi việc này được không?,x
+C058,L009,casual,Can you help me with this?,Cậu giúp mình cái này được không?,x
+C059,L009,formal,Can you help me with this?,Ông có thể giúp tôi việc này được không?,x
+C060,L009,rough,Can you help me with this?,Giúp tao cái này coi.,x
+C061,L009,epic,Can you help me with this?,Liệu ngươi có thể giúp ta việc này chăng?,x
+C062,L009,older_male,Can you help me with this?,Em giúp anh cái này được không?,x
+C063,L009,younger_to_male,Can you help me with this?,Anh giúp em cái này được không?,x
+C064,L010,neutral,You have to leave now.,Bạn phải đi ngay bây giờ.,x
+C065,L010,casual,You have to leave now.,Cậu phải đi ngay thôi.,x
+C066,L010,formal,You have to leave now.,Ông phải rời đi ngay bây giờ.,x
+C067,L010,rough,You have to leave now.,Mày phải biến ngay.,x
+C068,L010,epic,You have to leave now.,Ngươi phải rời khỏi đây ngay lập tức.,x
+C069,L010,older_male,You have to leave now.,Em phải đi ngay.,x
+C070,L010,younger_to_male,You have to leave now.,Anh phải đi ngay.,x
+C071,L011,neutral,I knew you would come.,Tôi biết là bạn sẽ đến.,x
+C072,L011,casual,I knew you would come.,Mình biết thế nào cậu cũng đến mà.,x
+C073,L011,formal,I knew you would come.,Tôi đã biết là ông sẽ đến.,x
+C074,L011,rough,I knew you would come.,Tao biết thế nào mày cũng mò đến.,x
+C075,L011,epic,I knew you would come.,Ta biết ngươi rồi sẽ đến.,x
+C076,L011,older_male,I knew you would come.,Anh biết thế nào em cũng đến mà.,x
+C077,L011,younger_to_male,I knew you would come.,Em biết thế nào anh cũng đến mà.,x
+C078,L012,neutral,What do you want from me?,Bạn muốn gì ở tôi?,x
+C079,L012,casual,What do you want from me?,Cậu muốn gì ở mình?,x
+C080,L012,formal,What do you want from me?,Ông muốn gì ở tôi?,x
+C081,L012,rough,What do you want from me?,Mày muốn gì ở tao?,x
+C082,L012,epic,What do you want from me?,Ngươi muốn gì ở ta?,x
+C083,L012,older_male,What do you want from me?,Em muốn gì ở anh?,x
+C084,L012,younger_to_male,What do you want from me?,Anh muốn gì ở em?,x
+C085,L013,neutral,I don't remember saying that to you.,Tôi không nhớ là đã nói thế với bạn.,x
+C086,L013,casual,I don't remember saying that to you.,Mình không nhớ là có nói thế với cậu.,x
+C087,L013,formal,I don't remember saying that to you.,Tôi không nhớ mình đã nói điều đó với ông.,x
+C088,L013,rough,I don't remember saying that to you.,Tao nói thế với mày hồi nào?,x
+C089,L013,epic,I don't remember saying that to you.,Ta không nhớ đã từng nói với ngươi điều đó.,x
+C090,L013,older_male,I don't remember saying that to you.,Anh không nhớ là có nói thế với em.,x
+C091,L013,younger_to_male,I don't remember saying that to you.,Em không nhớ là có nói thế với anh.,x
+C092,L014,neutral,Are you feeling better today?,Hôm nay bạn thấy đỡ hơn chưa?,x
+C093,L014,casual,Are you feeling better today?,Hôm nay cậu đỡ hơn chưa?,x
+C094,L014,formal,Are you feeling better today?,Hôm nay ông đã thấy khá hơn chưa?,x
+C095,L014,rough,Are you feeling better today?,Hôm nay mày đỡ chưa?,x
+C096,L014,epic,Are you feeling better today?,Hôm nay ngươi đã thấy khá hơn chưa?,x
+C097,L014,older_male,Are you feeling better today?,Hôm nay em đỡ hơn chưa?,x
+C098,L014,younger_to_male,Are you feeling better today?,Hôm nay anh đỡ hơn chưa?,x
+C099,L015,neutral,Give me your hand.,Đưa tay cho tôi.,x
+C100,L015,casual,Give me your hand.,Đưa tay cho mình nào.,x
+C101,L015,formal,Give me your hand.,Xin ông đưa tay cho tôi.,x
+C102,L015,rough,Give me your hand.,Đưa tay đây cho tao.,x
+C103,L015,epic,Give me your hand.,Đưa tay cho ta.,x
+C104,L015,older_male,Give me your hand.,Đưa tay cho anh nào.,x
+C105,L015,younger_to_male,Give me your hand.,Anh đưa tay cho em đi.,x
+C106,L016,neutral,I will never forget what you did for me.,Tôi sẽ không bao giờ quên những gì bạn đã làm cho tôi.,x
+C107,L016,casual,I will never forget what you did for me.,Mình sẽ không bao giờ quên những gì cậu làm cho mình.,x
+C108,L016,formal,I will never forget what you did for me.,Tôi sẽ không bao giờ quên những gì ông đã làm cho tôi.,x
+C109,L016,rough,I will never forget what you did for me.,"Những gì mày làm cho tao, tao không bao giờ quên.",x
+C110,L016,epic,I will never forget what you did for me.,"Những gì ngươi đã làm cho ta, ta sẽ khắc cốt ghi tâm.",x
+C111,L016,older_male,I will never forget what you did for me.,Anh sẽ không bao giờ quên những gì em đã làm cho anh.,x
+C112,L016,younger_to_male,I will never forget what you did for me.,Em sẽ không bao giờ quên những gì anh đã làm cho em.,x
+C113,L017,neutral,You're not listening to me.,Bạn không nghe tôi nói.,x
+C114,L017,casual,You're not listening to me.,Cậu chẳng nghe mình nói gì cả.,x
+C115,L017,formal,You're not listening to me.,Ông đang không nghe tôi nói.,x
+C116,L017,rough,You're not listening to me.,Mày có nghe tao nói không đấy?,x
+C117,L017,epic,You're not listening to me.,Ngươi không hề lắng nghe ta.,x
+C118,L017,older_male,You're not listening to me.,Em không nghe anh nói gì cả.,x
+C119,L017,younger_to_male,You're not listening to me.,Anh chẳng nghe em nói gì cả.,x
+C120,L018,neutral,I'm proud of you.,Tôi tự hào về bạn.,x
+C121,L018,casual,I'm proud of you.,Mình tự hào về cậu lắm.,x
+C122,L018,formal,I'm proud of you.,Tôi rất tự hào về ông.,x
+C123,L018,rough,I'm proud of you.,Tao tự hào về mày đấy.,x
+C124,L018,epic,I'm proud of you.,Ta lấy làm tự hào về ngươi.,x
+C125,L018,older_male,I'm proud of you.,Anh tự hào về em.,x
+C126,L018,younger_to_male,I'm proud of you.,Em tự hào về anh.,x
+C127,L019,neutral,Did you eat anything yet?,Bạn đã ăn gì chưa?,x
+C128,L019,casual,Did you eat anything yet?,Cậu ăn gì chưa?,x
+C129,L019,formal,Did you eat anything yet?,Ông đã dùng bữa chưa?,x
+C130,L019,rough,Did you eat anything yet?,Mày ăn gì chưa?,x
+C131,L019,epic,Did you eat anything yet?,Ngươi đã lót dạ gì chưa?,x
+C132,L019,older_male,Did you eat anything yet?,Em ăn gì chưa?,x
+C133,L019,younger_to_male,Did you eat anything yet?,Anh ăn gì chưa?,x
+C134,L020,neutral,"If you go, I'm going with you.","Nếu bạn đi, tôi sẽ đi cùng bạn.",x
+C135,L020,casual,"If you go, I'm going with you.",Cậu đi thì mình đi cùng.,x
+C136,L020,formal,"If you go, I'm going with you.","Nếu ông đi, tôi sẽ đi cùng ông.",x
+C137,L020,rough,"If you go, I'm going with you.",Mày đi thì tao đi với.,x
+C138,L020,epic,"If you go, I'm going with you.","Nếu ngươi đi, ta sẽ đồng hành cùng ngươi.",x
+C139,L020,older_male,"If you go, I'm going with you.",Em đi thì anh đi cùng.,x
+C140,L020,younger_to_male,"If you go, I'm going with you.",Anh đi thì em đi cùng.,x
+C141,L021,neutral,I miss you.,Tôi nhớ bạn.,x
+C142,L021,casual,I miss you.,Mình nhớ cậu ghê.,x
+C143,L021,formal,I miss you.,Tôi rất nhớ ông.,x
+C144,L021,rough,I miss you.,Tao nhớ mày.,x
+C145,L021,epic,I miss you.,Ta nhớ ngươi.,x
+C146,L021,older_male,I miss you.,Anh nhớ em.,x
+C147,L021,younger_to_male,I miss you.,Em nhớ anh.,x
+C148,L022,neutral,Are you out of your mind?,Bạn mất trí rồi sao?,x
+C149,L022,casual,Are you out of your mind?,Cậu điên rồi à?,x
+C150,L022,formal,Are you out of your mind?,Ông có còn tỉnh táo không vậy?,x
+C151,L022,rough,Are you out of your mind?,Mày điên à?,x
+C152,L022,epic,Are you out of your mind?,Ngươi mất trí rồi sao?,x
+C153,L022,older_male,Are you out of your mind?,Em điên rồi à?,x
+C154,L022,younger_to_male,Are you out of your mind?,Anh điên rồi à?,x
+C155,L023,neutral,I promise you won't regret it.,Tôi hứa bạn sẽ không hối hận đâu.,x
+C156,L023,casual,I promise you won't regret it.,Mình hứa là cậu sẽ không hối hận đâu.,x
+C157,L023,formal,I promise you won't regret it.,Tôi xin hứa ông sẽ không phải hối tiếc.,x
+C158,L023,rough,I promise you won't regret it.,Tao đảm bảo mày không hối hận đâu.,x
+C159,L023,epic,I promise you won't regret it.,Ta thề ngươi sẽ không phải hối tiếc.,x
+C160,L023,older_male,I promise you won't regret it.,Anh hứa em sẽ không hối hận đâu.,x
+C161,L023,younger_to_male,I promise you won't regret it.,Em hứa anh sẽ không hối hận đâu.,x
+C162,L024,neutral,What are you doing here?,Bạn đang làm gì ở đây?,x
+C163,L024,casual,What are you doing here?,Cậu làm gì ở đây thế?,x
+C164,L024,formal,What are you doing here?,Ông đang làm gì ở đây vậy?,x
+C165,L024,rough,What are you doing here?,Mày làm cái gì ở đây?,x
+C166,L024,epic,What are you doing here?,Ngươi đang làm gì ở chốn này?,x
+C167,L024,older_male,What are you doing here?,Em làm gì ở đây thế?,x
+C168,L024,younger_to_male,What are you doing here?,Anh làm gì ở đây thế?,x
+C169,L025,neutral,Let me take care of it for you.,Để tôi lo việc đó cho bạn.,x
+C170,L025,casual,Let me take care of it for you.,Để mình lo cho cậu.,x
+C171,L025,formal,Let me take care of it for you.,Xin để tôi thay ông lo liệu việc này.,x
+C172,L025,rough,Let me take care of it for you.,Để đấy tao lo cho.,x
+C173,L025,epic,Let me take care of it for you.,Cứ để ta lo liệu việc ấy cho ngươi.,x
+C174,L025,older_male,Let me take care of it for you.,Để anh lo cho em.,x
+C175,L025,younger_to_male,Let me take care of it for you.,Để em lo cho anh.,x
+C176,L026,neutral,You don't have to pretend with me.,Bạn không cần phải giả vờ với tôi.,x
+C177,L026,casual,You don't have to pretend with me.,Với mình thì cậu khỏi cần giả bộ.,x
+C178,L026,formal,You don't have to pretend with me.,Ông không cần phải giữ kẽ với tôi.,x
+C179,L026,rough,You don't have to pretend with me.,Khỏi diễn với tao.,x
+C180,L026,epic,You don't have to pretend with me.,"Trước mặt ta, ngươi không cần phải giả dối.",x
+C181,L026,older_male,You don't have to pretend with me.,Với anh thì em không cần phải giả vờ.,x
+C182,L026,younger_to_male,You don't have to pretend with me.,Với em thì anh không cần phải giả vờ.,x
+C183,L027,neutral,I've heard a lot about you.,Tôi đã nghe nhiều về bạn.,x
+C184,L027,casual,I've heard a lot about you.,Mình nghe kể về cậu nhiều lắm.,x
+C185,L027,formal,I've heard a lot about you.,Tôi đã được nghe rất nhiều về ông.,x
+C186,L027,rough,I've heard a lot about you.,Tao nghe tiếng mày lâu rồi.,x
+C187,L027,epic,I've heard a lot about you.,Ta đã nghe danh ngươi từ lâu.,x
+C188,L027,older_male,I've heard a lot about you.,Anh nghe kể về em nhiều lắm.,x
+C189,L027,younger_to_male,I've heard a lot about you.,Em nghe kể về anh nhiều lắm.,x
+C190,L028,neutral,Please don't leave me alone.,Xin đừng để tôi một mình.,x
+C191,L028,casual,Please don't leave me alone.,Đừng bỏ mình lại một mình nha.,x
+C192,L028,formal,Please don't leave me alone.,Xin ông đừng để tôi lại một mình.,x
+C193,L028,rough,Please don't leave me alone.,Đừng có bỏ tao lại một mình.,x
+C194,L028,epic,Please don't leave me alone.,Xin đừng bỏ ta lại đơn độc.,x
+C195,L028,older_male,Please don't leave me alone.,Em đừng để anh một mình.,x
+C196,L028,younger_to_male,Please don't leave me alone.,Anh đừng bỏ em một mình mà.,x
+C197,L029,neutral,Did I say something wrong?,Tôi nói gì sai sao?,x
+C198,L029,casual,Did I say something wrong?,Mình nói gì sai hả?,x
+C199,L029,formal,Did I say something wrong?,Tôi đã nói điều gì không phải sao?,x
+C200,L029,rough,Did I say something wrong?,Tao nói gì sai à?,x
+C201,L029,epic,Did I say something wrong?,Ta đã nói điều chi không phải sao?,x
+C202,L029,older_male,Did I say something wrong?,Anh nói gì sai à?,x
+C203,L029,younger_to_male,Did I say something wrong?,Em nói gì sai hả anh?,x
+C204,L030,neutral,You look tired.,Trông bạn có vẻ mệt.,x
+C205,L030,casual,You look tired.,Trông cậu mệt thế.,x
+C206,L030,formal,You look tired.,Trông ông có vẻ mệt mỏi.,x
+C207,L030,rough,You look tired.,Trông mày bơ phờ thế.,x
+C208,L030,epic,You look tired.,Trông ngươi có vẻ rã rời.,x
+C209,L030,older_male,You look tired.,Trông em mệt thế.,x
+C210,L030,younger_to_male,You look tired.,Trông anh mệt thế.,x
+C211,L031,neutral,I'll call you when I get there.,Đến nơi tôi sẽ gọi cho bạn.,x
+C212,L031,casual,I'll call you when I get there.,Tới nơi mình gọi cậu nhé.,x
+C213,L031,formal,I'll call you when I get there.,"Khi đến nơi, tôi sẽ gọi cho ông.",x
+C214,L031,rough,I'll call you when I get there.,Tới nơi tao gọi mày.,x
+C215,L031,epic,I'll call you when I get there.,"Khi đến nơi, ta sẽ báo tin cho ngươi.",x
+C216,L031,older_male,I'll call you when I get there.,Đến nơi anh gọi cho em nhé.,x
+C217,L031,younger_to_male,I'll call you when I get there.,Đến nơi em gọi cho anh nha.,x
+C218,L032,neutral,Why are you looking at me like that?,Sao bạn nhìn tôi như thế?,x
+C219,L032,casual,Why are you looking at me like that?,Sao cậu nhìn mình ghê thế?,x
+C220,L032,formal,Why are you looking at me like that?,Sao ông lại nhìn tôi như vậy?,x
+C221,L032,rough,Why are you looking at me like that?,Mày nhìn tao kiểu gì đấy?,x
+C222,L032,epic,Why are you looking at me like that?,Cớ sao ngươi nhìn ta như vậy?,x
+C223,L032,older_male,Why are you looking at me like that?,Sao em nhìn anh thế?,x
+C224,L032,younger_to_male,Why are you looking at me like that?,Sao anh nhìn em thế?,x
+C225,L033,neutral,I swear I didn't know.,Tôi thề là tôi không biết.,x
+C226,L033,casual,I swear I didn't know.,Mình thề là mình không biết thật mà.,x
+C227,L033,formal,I swear I didn't know.,Tôi xin thề là tôi không hề hay biết.,x
+C228,L033,rough,I swear I didn't know.,Tao thề là tao đếch biết.,x
+C229,L033,epic,I swear I didn't know.,"Ta xin thề, ta quả thực không hay biết.",x
+C230,L033,older_male,I swear I didn't know.,Anh thề là anh không biết.,x
+C231,L033,younger_to_male,I swear I didn't know.,Em thề là em không biết mà.,x
+C232,L034,neutral,Can you forgive me?,Bạn có thể tha thứ cho tôi không?,x
+C233,L034,casual,Can you forgive me?,Cậu tha lỗi cho mình nhé?,x
+C234,L034,formal,Can you forgive me?,Ông có thể tha thứ cho tôi không?,x
+C235,L034,rough,Can you forgive me?,Mày bỏ qua cho tao được không?,x
+C236,L034,epic,Can you forgive me?,Ngươi có thể thứ tha cho ta chăng?,x
+C237,L034,older_male,Can you forgive me?,Em tha lỗi cho anh được không?,x
+C238,L034,younger_to_male,Can you forgive me?,Anh tha lỗi cho em nhé?,x
+C239,L035,neutral,You saved my life.,Bạn đã cứu mạng tôi.,x
+C240,L035,casual,You saved my life.,Cậu cứu mạng mình đấy.,x
+C241,L035,formal,You saved my life.,Ông đã cứu mạng tôi.,x
+C242,L035,rough,You saved my life.,Mày cứu mạng tao đấy.,x
+C243,L035,epic,You saved my life.,Ngươi đã cứu mạng ta.,x
+C244,L035,older_male,You saved my life.,Em đã cứu mạng anh.,x
+C245,L035,younger_to_male,You saved my life.,Anh đã cứu mạng em.,x
+C246,L036,neutral,I'm not going to lie to you.,Tôi sẽ không nói dối bạn đâu.,x
+C247,L036,casual,I'm not going to lie to you.,Mình không nói dối cậu đâu.,x
+C248,L036,formal,I'm not going to lie to you.,Tôi sẽ không nói dối ông.,x
+C249,L036,rough,I'm not going to lie to you.,Tao không xạo mày đâu.,x
+C250,L036,epic,I'm not going to lie to you.,Ta sẽ không dối gạt ngươi.,x
+C251,L036,older_male,I'm not going to lie to you.,Anh không nói dối em đâu.,x
+C252,L036,younger_to_male,I'm not going to lie to you.,Em không nói dối anh đâu.,x
+C253,L037,neutral,Tell me what happened.,Kể cho tôi nghe chuyện gì đã xảy ra.,x
+C254,L037,casual,Tell me what happened.,Kể mình nghe có chuyện gì nào.,x
+C255,L037,formal,Tell me what happened.,Xin ông cho tôi biết đã xảy ra chuyện gì.,x
+C256,L037,rough,Tell me what happened.,Kể tao nghe xem có chuyện gì.,x
+C257,L037,epic,Tell me what happened.,Hãy thuật lại cho ta nghe chuyện đã xảy ra.,x
+C258,L037,older_male,Tell me what happened.,Kể anh nghe có chuyện gì nào.,x
+C259,L037,younger_to_male,Tell me what happened.,Anh kể em nghe có chuyện gì đi.,x
+C260,L038,neutral,I thought you were dead.,Tôi tưởng bạn đã chết rồi.,x
+C261,L038,casual,I thought you were dead.,Mình tưởng cậu chết rồi chứ.,x
+C262,L038,formal,I thought you were dead.,Tôi cứ ngỡ ông đã qua đời.,x
+C263,L038,rough,I thought you were dead.,Tao tưởng mày ngỏm rồi.,x
+C264,L038,epic,I thought you were dead.,Ta cứ ngỡ ngươi đã bỏ mạng.,x
+C265,L038,older_male,I thought you were dead.,Anh tưởng em chết rồi.,x
+C266,L038,younger_to_male,I thought you were dead.,Em cứ tưởng anh chết rồi.,x
+C267,L039,neutral,Stay close to me.,Đi sát theo tôi.,x
+C268,L039,casual,Stay close to me.,Đi sát mình nhé.,x
+C269,L039,formal,Stay close to me.,Xin ông đi sát theo tôi.,x
+C270,L039,rough,Stay close to me.,Bám sát tao.,x
+C271,L039,epic,Stay close to me.,Hãy theo sát ta.,x
+C272,L039,older_male,Stay close to me.,Đi sát bên anh nhé.,x
+C273,L039,younger_to_male,Stay close to me.,Anh đi sát bên em nhé.,x
+C274,L040,neutral,You're the only one I have left.,Bạn là người duy nhất tôi còn lại.,x
+C275,L040,casual,You're the only one I have left.,Mình chỉ còn mỗi cậu thôi.,x
+C276,L040,formal,You're the only one I have left.,Ông là người duy nhất tôi còn lại.,x
+C277,L040,rough,You're the only one I have left.,Tao chỉ còn mỗi mày thôi.,x
+C278,L040,epic,You're the only one I have left.,Ta chỉ còn lại mình ngươi mà thôi.,x
+C279,L040,older_male,You're the only one I have left.,Anh chỉ còn mỗi em thôi.,x
+C280,L040,younger_to_male,You're the only one I have left.,Em chỉ còn mỗi anh thôi.,x
+C281,L041,neutral,I'll show you around.,Tôi sẽ dẫn bạn đi tham quan.,x
+C282,L041,casual,I'll show you around.,Để mình dẫn cậu đi một vòng.,x
+C283,L041,formal,I'll show you around.,Tôi xin phép đưa ông đi tham quan.,x
+C284,L041,rough,I'll show you around.,"Đi, tao dẫn mày đi một vòng.",x
+C285,L041,epic,I'll show you around.,Để ta đưa ngươi đi xem khắp nơi.,x
+C286,L041,older_male,I'll show you around.,Để anh dẫn em đi một vòng.,x
+C287,L041,younger_to_male,I'll show you around.,Để em dẫn anh đi một vòng.,x
+C288,L042,neutral,Do you have any idea what time it is?,Bạn có biết bây giờ là mấy giờ không?,x
+C289,L042,casual,Do you have any idea what time it is?,Cậu biết mấy giờ rồi không đấy?,x
+C290,L042,formal,Do you have any idea what time it is?,Ông có biết bây giờ là mấy giờ không?,x
+C291,L042,rough,Do you have any idea what time it is?,Mày biết mấy giờ rồi không hả?,x
+C292,L042,epic,Do you have any idea what time it is?,Ngươi có biết giờ này là canh mấy rồi không?,x
+C293,L042,older_male,Do you have any idea what time it is?,Em biết mấy giờ rồi không?,x
+C294,L042,younger_to_male,Do you have any idea what time it is?,Anh biết mấy giờ rồi không?,x
+C295,L043,neutral,I can explain everything to you.,Tôi có thể giải thích mọi chuyện cho bạn.,x
+C296,L043,casual,I can explain everything to you.,Mình giải thích hết cho cậu nghe được mà.,x
+C297,L043,formal,I can explain everything to you.,Tôi có thể giải trình toàn bộ sự việc với ông.,x
+C298,L043,rough,I can explain everything to you.,Để tao nói rõ hết cho mày nghe.,x
+C299,L043,epic,I can explain everything to you.,Ta có thể giãi bày mọi sự cho ngươi tường.,x
+C300,L043,older_male,I can explain everything to you.,Anh giải thích hết cho em nghe được mà.,x
+C301,L043,younger_to_male,I can explain everything to you.,Em giải thích hết cho anh nghe được mà.,x
+C302,L044,neutral,You were right and I was wrong.,"Bạn đúng, còn tôi sai.",x
+C303,L044,casual,You were right and I was wrong.,"Cậu đúng, mình sai rồi.",x
+C304,L044,formal,You were right and I was wrong.,"Ông đã đúng, còn tôi đã sai.",x
+C305,L044,rough,You were right and I was wrong.,"Mày đúng, tao sai.",x
+C306,L044,epic,You were right and I was wrong.,"Ngươi đã đúng, còn ta đã lầm.",x
+C307,L044,older_male,You were right and I was wrong.,"Em đúng, anh sai rồi.",x
+C308,L044,younger_to_male,You were right and I was wrong.,"Anh đúng, em sai rồi.",x
+C309,L045,neutral,I'm worried about you.,Tôi lo cho bạn.,x
+C310,L045,casual,I'm worried about you.,Mình lo cho cậu lắm.,x
+C311,L045,formal,I'm worried about you.,Tôi thực sự lo lắng cho ông.,x
+C312,L045,rough,I'm worried about you.,Tao lo cho mày đấy.,x
+C313,L045,epic,I'm worried about you.,Ta lấy làm lo cho ngươi.,x
+C314,L045,older_male,I'm worried about you.,Anh lo cho em lắm.,x
+C315,L045,younger_to_male,I'm worried about you.,Em lo cho anh lắm.,x
+C316,L046,neutral,Would you like to sit with me?,Bạn có muốn ngồi cùng tôi không?,x
+C317,L046,casual,Would you like to sit with me?,Cậu ngồi với mình không?,x
+C318,L046,formal,Would you like to sit with me?,Mời ông ngồi cùng tôi.,x
+C319,L046,rough,Would you like to sit with me?,Ngồi đây với tao không?,x
+C320,L046,epic,Would you like to sit with me?,Liệu ngươi có muốn ngồi cùng ta chăng?,x
+C321,L046,older_male,Would you like to sit with me?,Em ngồi với anh không?,x
+C322,L046,younger_to_male,Would you like to sit with me?,Anh ngồi với em nhé?,x
+C323,L047,neutral,I never wanted you to find out this way.,Tôi không hề muốn bạn biết chuyện theo cách này.,x
+C324,L047,casual,I never wanted you to find out this way.,Mình không hề muốn cậu biết chuyện kiểu này.,x
+C325,L047,formal,I never wanted you to find out this way.,Tôi không hề mong ông biết chuyện theo cách này.,x
+C326,L047,rough,I never wanted you to find out this way.,Tao đâu có muốn mày biết kiểu này.,x
+C327,L047,epic,I never wanted you to find out this way.,Ta chưa từng muốn ngươi phải hay chuyện theo cách này.,x
+C328,L047,older_male,I never wanted you to find out this way.,Anh không hề muốn em biết chuyện theo cách này.,x
+C329,L047,younger_to_male,I never wanted you to find out this way.,Em không hề muốn anh biết chuyện theo cách này.,x
+C330,L048,neutral,"Watch your back, I can't protect you there.","Cẩn thận sau lưng, ở đó tôi không bảo vệ được bạn.",x
+C331,L048,casual,"Watch your back, I can't protect you there.","Nhớ cẩn thận, ở đó mình không che cho cậu được đâu.",x
+C332,L048,formal,"Watch your back, I can't protect you there.","Xin ông hãy đề phòng, ở đó tôi không thể bảo vệ ông.",x
+C333,L048,rough,"Watch your back, I can't protect you there.","Liệu hồn, ở đó tao không đỡ cho mày được đâu.",x
+C334,L048,epic,"Watch your back, I can't protect you there.","Hãy cẩn trọng, tại nơi ấy ta không thể che chở cho ngươi.",x
+C335,L048,older_male,"Watch your back, I can't protect you there.","Em cẩn thận, ở đó anh không che chở cho em được.",x
+C336,L048,younger_to_male,"Watch your back, I can't protect you there.","Anh cẩn thận nhé, ở đó em không giúp anh được đâu.",x
+C337,L049,neutral,I'm glad you're here.,Tôi mừng vì bạn ở đây.,x
+C338,L049,casual,I'm glad you're here.,"May quá, có cậu ở đây.",x
+C339,L049,formal,I'm glad you're here.,Tôi rất vui vì ông đã có mặt.,x
+C340,L049,rough,I'm glad you're here.,Có mày ở đây là tốt rồi.,x
+C341,L049,epic,I'm glad you're here.,Ta lấy làm mừng vì ngươi đã ở đây.,x
+C342,L049,older_male,I'm glad you're here.,Anh mừng vì có em ở đây.,x
+C343,L049,younger_to_male,I'm glad you're here.,Em mừng vì có anh ở đây.,x
+C344,L050,neutral,I won't let anyone hurt you.,Tôi sẽ không để ai làm hại bạn.,x
+C345,L050,casual,I won't let anyone hurt you.,Mình không để ai đụng đến cậu đâu.,x
+C346,L050,formal,I won't let anyone hurt you.,Tôi sẽ không cho phép bất kỳ ai làm hại ông.,x
+C347,L050,rough,I won't let anyone hurt you.,Đứa nào đụng đến mày là biết tay tao.,x
+C348,L050,epic,I won't let anyone hurt you.,Ta quyết không để kẻ nào tổn hại đến ngươi.,x
+C349,L050,older_male,I won't let anyone hurt you.,Anh không để ai làm hại em đâu.,x
+C350,L050,younger_to_male,I won't let anyone hurt you.,Em không để ai làm hại anh đâu.,x
+C351,L051,neutral,How long have you known?,Bạn biết chuyện này bao lâu rồi?,x
+C352,L051,casual,How long have you known?,Cậu biết từ bao giờ thế?,x
+C353,L051,formal,How long have you known?,Ông đã biết chuyện này bao lâu rồi?,x
+C354,L051,rough,How long have you known?,Mày biết từ hồi nào?,x
+C355,L051,epic,How long have you known?,Ngươi đã biết chuyện này tự bao giờ?,x
+C356,L051,older_male,How long have you known?,Em biết từ bao giờ thế?,x
+C357,L051,younger_to_male,How long have you known?,Anh biết từ bao giờ vậy?,x
+C358,L052,neutral,I didn't come here to fight with you.,Tôi đến đây không phải để đánh nhau với bạn.,x
+C359,L052,casual,I didn't come here to fight with you.,Mình không đến đây để cãi nhau với cậu.,x
+C360,L052,formal,I didn't come here to fight with you.,Tôi đến đây không phải để tranh cãi với ông.,x
+C361,L052,rough,I didn't come here to fight with you.,Tao không đến đây để gây sự với mày.,x
+C362,L052,epic,I didn't come here to fight with you.,Ta đến đây không phải để giao chiến với ngươi.,x
+C363,L052,older_male,I didn't come here to fight with you.,Anh không đến đây để cãi nhau với em.,x
+C364,L052,younger_to_male,I didn't come here to fight with you.,Em không đến đây để cãi nhau với anh.,x
+C365,L053,neutral,You should have asked me first.,Lẽ ra bạn nên hỏi tôi trước.,x
+C366,L053,casual,You should have asked me first.,Cậu phải hỏi mình trước chứ.,x
+C367,L053,formal,You should have asked me first.,Đáng lẽ ông nên hỏi ý kiến tôi trước.,x
+C368,L053,rough,You should have asked me first.,Mày phải hỏi tao trước chứ.,x
+C369,L053,epic,You should have asked me first.,Lẽ ra ngươi phải thỉnh ý ta trước.,x
+C370,L053,older_male,You should have asked me first.,Em phải hỏi anh trước chứ.,x
+C371,L053,younger_to_male,You should have asked me first.,Anh phải hỏi em trước chứ.,x
+C372,L054,neutral,I'm on your side.,Tôi đứng về phía bạn.,x
+C373,L054,casual,I'm on your side.,Mình về phe cậu mà.,x
+C374,L054,formal,I'm on your side.,Tôi đứng về phía ông.,x
+C375,L054,rough,I'm on your side.,Tao theo phe mày.,x
+C376,L054,epic,I'm on your side.,Ta đứng về phía ngươi.,x
+C377,L054,older_male,I'm on your side.,Anh đứng về phía em.,x
+C378,L054,younger_to_male,I'm on your side.,Em đứng về phía anh mà.,x
+C379,L055,neutral,Could you say that again?,Bạn nói lại được không?,x
+C380,L055,casual,Could you say that again?,Cậu nói lại được không?,x
+C381,L055,formal,Could you say that again?,Xin ông vui lòng nhắc lại.,x
+C382,L055,rough,Could you say that again?,Mày nói lại coi.,x
+C383,L055,epic,Could you say that again?,Liệu ngươi có thể nhắc lại điều đó chăng?,x
+C384,L055,older_male,Could you say that again?,Em nói lại được không?,x
+C385,L055,younger_to_male,Could you say that again?,Anh nói lại được không ạ?,x
+C386,L056,neutral,I've been looking for you everywhere.,Tôi đã tìm bạn khắp nơi.,x
+C387,L056,casual,I've been looking for you everywhere.,Mình tìm cậu khắp nơi nãy giờ.,x
+C388,L056,formal,I've been looking for you everywhere.,Tôi đã tìm ông khắp nơi.,x
+C389,L056,rough,I've been looking for you everywhere.,Tao kiếm mày muốn chết.,x
+C390,L056,epic,I've been looking for you everywhere.,Ta đã tìm ngươi khắp chốn.,x
+C391,L056,older_male,I've been looking for you everywhere.,Anh tìm em khắp nơi.,x
+C392,L056,younger_to_male,I've been looking for you everywhere.,Em tìm anh khắp nơi.,x
+C393,L057,neutral,Don't you dare lie to me.,Đừng có nói dối tôi.,x
+C394,L057,casual,Don't you dare lie to me.,Cậu đừng hòng nói dối mình.,x
+C395,L057,formal,Don't you dare lie to me.,Tôi đề nghị ông đừng nói dối tôi.,x
+C396,L057,rough,Don't you dare lie to me.,Mày dám xạo tao thử xem.,x
+C397,L057,epic,Don't you dare lie to me.,Ngươi chớ có cả gan lừa dối ta.,x
+C398,L057,older_male,Don't you dare lie to me.,Em đừng có mà nói dối anh.,x
+C399,L057,younger_to_male,Don't you dare lie to me.,Anh đừng có mà nói dối em.,x
+C400,L058,neutral,"I'll pay you back, I promise.",Tôi hứa sẽ trả lại cho bạn.,x
+C401,L058,casual,"I'll pay you back, I promise.","Mình sẽ trả lại cậu, hứa đấy.",x
+C402,L058,formal,"I'll pay you back, I promise.",Tôi xin hứa sẽ hoàn trả lại cho ông.,x
+C403,L058,rough,"I'll pay you back, I promise.","Tao sẽ trả mày, hứa luôn.",x
+C404,L058,epic,"I'll pay you back, I promise.",Ta thề sẽ đền đáp ngươi.,x
+C405,L058,older_male,"I'll pay you back, I promise.","Anh sẽ trả lại em, anh hứa.",x
+C406,L058,younger_to_male,"I'll pay you back, I promise.","Em sẽ trả lại anh, em hứa.",x
+C407,L059,neutral,What would you do if you were me?,"Nếu là tôi, bạn sẽ làm gì?",x
+C408,L059,casual,What would you do if you were me?,Cậu mà là mình thì cậu làm gì?,x
+C409,L059,formal,What would you do if you were me?,"Nếu ở vào vị trí của tôi, ông sẽ làm gì?",x
+C410,L059,rough,What would you do if you were me?,Mày mà là tao thì mày làm gì?,x
+C411,L059,epic,What would you do if you were me?,"Nếu ở địa vị của ta, ngươi sẽ làm gì?",x
+C412,L059,older_male,What would you do if you were me?,Nếu là anh thì em sẽ làm gì?,x
+C413,L059,younger_to_male,What would you do if you were me?,Nếu là em thì anh sẽ làm gì?,x
+C414,L060,neutral,You make me laugh.,Bạn làm tôi buồn cười.,x
+C415,L060,casual,You make me laugh.,Cậu làm mình cười mất.,x
+C416,L060,formal,You make me laugh.,Ông làm tôi bật cười đấy.,x
+C417,L060,rough,You make me laugh.,Mày làm tao mắc cười.,x
+C418,L060,epic,You make me laugh.,Ngươi khiến ta bật cười.,x
+C419,L060,older_male,You make me laugh.,Em làm anh buồn cười quá.,x
+C420,L060,younger_to_male,You make me laugh.,Anh làm em buồn cười quá.,x
+C421,L061,neutral,I need you to focus.,Tôi cần bạn tập trung.,x
+C422,L061,casual,I need you to focus.,Cậu tập trung giúp mình cái.,x
+C423,L061,formal,I need you to focus.,Tôi cần ông hết sức tập trung.,x
+C424,L061,rough,I need you to focus.,Mày tập trung cho tao.,x
+C425,L061,epic,I need you to focus.,Ta cần ngươi dốc lòng chú tâm.,x
+C426,L061,older_male,I need you to focus.,Anh cần em tập trung.,x
+C427,L061,younger_to_male,I need you to focus.,Em cần anh tập trung.,x
+C428,L062,neutral,Have you lost your way?,Bạn bị lạc đường à?,x
+C429,L062,casual,Have you lost your way?,Cậu bị lạc hả?,x
+C430,L062,formal,Have you lost your way?,Ông bị lạc đường phải không?,x
+C431,L062,rough,Have you lost your way?,Mày lạc đường hả?,x
+C432,L062,epic,Have you lost your way?,Phải chăng ngươi đã lạc lối?,x
+C433,L062,older_male,Have you lost your way?,Em bị lạc đường à?,x
+C434,L062,younger_to_male,Have you lost your way?,Anh bị lạc đường à?,x
+C435,L063,neutral,I wish you had stayed.,Giá mà bạn đã ở lại.,x
+C436,L063,casual,I wish you had stayed.,Giá mà cậu ở lại với mình.,x
+C437,L063,formal,I wish you had stayed.,Tôi ước gì ông đã ở lại.,x
+C438,L063,rough,I wish you had stayed.,Phải chi mày ở lại.,x
+C439,L063,epic,I wish you had stayed.,Giá như ngươi đã chịu ở lại cùng ta.,x
+C440,L063,older_male,I wish you had stayed.,Giá mà em ở lại với anh.,x
+C441,L063,younger_to_male,I wish you had stayed.,Giá mà anh ở lại với em.,x
+C442,L064,neutral,"Here, I got you something.","Đây, tôi có cái này cho bạn.",x
+C443,L064,casual,"Here, I got you something.","Này, mình có quà cho cậu.",x
+C444,L064,formal,"Here, I got you something.",Đây là chút quà tôi gửi ông.,x
+C445,L064,rough,"Here, I got you something.","Này, tao mua cho mày cái này.",x
+C446,L064,epic,"Here, I got you something.","Cầm lấy, ta có vật này ban cho ngươi.",x
+C447,L064,older_male,"Here, I got you something.","Này, anh có cái này cho em.",x
+C448,L064,younger_to_male,"Here, I got you something.","Đây, em có cái này tặng anh.",x
+C449,L065,neutral,Why do you keep avoiding me?,Sao bạn cứ tránh mặt tôi?,x
+C450,L065,casual,Why do you keep avoiding me?,Sao cậu cứ tránh mình thế?,x
+C451,L065,formal,Why do you keep avoiding me?,Vì sao ông cứ lảng tránh tôi?,x
+C452,L065,rough,Why do you keep avoiding me?,Sao mày cứ né tao hoài vậy?,x
+C453,L065,epic,Why do you keep avoiding me?,Cớ sao ngươi cứ lánh mặt ta?,x
+C454,L065,older_male,Why do you keep avoiding me?,Sao em cứ tránh mặt anh thế?,x
+C455,L065,younger_to_male,Why do you keep avoiding me?,Sao anh cứ tránh mặt em thế?,x
+C456,L066,neutral,I can't promise you anything.,Tôi không thể hứa gì với bạn.,x
+C457,L066,casual,I can't promise you anything.,Mình không hứa trước với cậu được đâu.,x
+C458,L066,formal,I can't promise you anything.,Tôi không thể hứa hẹn điều gì với ông.,x
+C459,L066,rough,I can't promise you anything.,Tao không hứa gì với mày đâu.,x
+C460,L066,epic,I can't promise you anything.,Ta không thể hứa với ngươi bất cứ điều gì.,x
+C461,L066,older_male,I can't promise you anything.,Anh không hứa trước với em được.,x
+C462,L066,younger_to_male,I can't promise you anything.,Em không hứa trước với anh được.,x
+C463,L067,neutral,"You've changed, and I don't like it.","Bạn đã thay đổi, và tôi không thích điều đó.",x
+C464,L067,casual,"You've changed, and I don't like it.","Cậu khác rồi, mình không thích thế.",x
+C465,L067,formal,"You've changed, and I don't like it.","Ông đã thay đổi, và tôi không lấy làm vui.",x
+C466,L067,rough,"You've changed, and I don't like it.","Mày khác rồi, tao đếch ưa.",x
+C467,L067,epic,"You've changed, and I don't like it.","Ngươi đã đổi khác, và ta không ưa điều đó.",x
+C468,L067,older_male,"You've changed, and I don't like it.","Em thay đổi rồi, anh không thích thế.",x
+C469,L067,younger_to_male,"You've changed, and I don't like it.","Anh thay đổi rồi, em không thích thế đâu.",x
+C470,L068,neutral,Let me know if you need anything.,Cần gì cứ báo cho tôi.,x
+C471,L068,casual,Let me know if you need anything.,Cần gì cậu cứ bảo mình nhé.,x
+C472,L068,formal,Let me know if you need anything.,"Nếu cần gì, xin ông cứ cho tôi biết.",x
+C473,L068,rough,Let me know if you need anything.,Cần gì thì ới tao.,x
+C474,L068,epic,Let me know if you need anything.,"Cần điều chi, ngươi cứ bẩm với ta.",x
+C475,L068,older_male,Let me know if you need anything.,Cần gì em cứ bảo anh nhé.,x
+C476,L068,younger_to_male,Let me know if you need anything.,Cần gì anh cứ bảo em nha.,x
+C477,L069,neutral,I saw you with him yesterday.,Hôm qua tôi thấy bạn đi với anh ta.,x
+C478,L069,casual,I saw you with him yesterday.,Hôm qua mình thấy cậu đi với hắn.,x
+C479,L069,formal,I saw you with him yesterday.,Hôm qua tôi có thấy ông đi cùng anh ấy.,x
+C480,L069,rough,I saw you with him yesterday.,Hôm qua tao thấy mày đi với thằng đó.,x
+C481,L069,epic,I saw you with him yesterday.,Hôm qua ta đã thấy ngươi đi cùng hắn.,x
+C482,L069,older_male,I saw you with him yesterday.,Hôm qua anh thấy em đi với anh ta.,x
+C483,L069,younger_to_male,I saw you with him yesterday.,Hôm qua em thấy anh đi với anh ta.,x
+C484,L070,neutral,You owe me an explanation.,Bạn nợ tôi một lời giải thích.,x
+C485,L070,casual,You owe me an explanation.,Cậu nợ mình một lời giải thích đấy.,x
+C486,L070,formal,You owe me an explanation.,Ông nợ tôi một lời giải thích.,x
+C487,L070,rough,You owe me an explanation.,Mày phải nói rõ cho tao.,x
+C488,L070,epic,You owe me an explanation.,Ngươi còn nợ ta một lời giải thích.,x
+C489,L070,older_male,You owe me an explanation.,Em nợ anh một lời giải thích đấy.,x
+C490,L070,younger_to_male,You owe me an explanation.,Anh nợ em một lời giải thích đấy.,x
+C491,L071,neutral,I'd do anything for you.,Tôi sẽ làm bất cứ điều gì vì bạn.,x
+C492,L071,casual,I'd do anything for you.,Vì cậu thì mình làm gì cũng được.,x
+C493,L071,formal,I'd do anything for you.,Tôi sẵn sàng làm bất cứ điều gì vì ông.,x
+C494,L071,rough,I'd do anything for you.,"Vì mày, việc gì tao cũng làm.",x
+C495,L071,epic,I'd do anything for you.,"Vì ngươi, ta nguyện làm bất cứ điều gì.",x
+C496,L071,older_male,I'd do anything for you.,"Vì em, anh làm gì cũng được.",x
+C497,L071,younger_to_male,I'd do anything for you.,"Vì anh, em làm gì cũng được.",x
+C498,L072,neutral,Are you sure you want to do this?,Bạn chắc là muốn làm việc này chứ?,x
+C499,L072,casual,Are you sure you want to do this?,Cậu chắc là muốn làm thế không?,x
+C500,L072,formal,Are you sure you want to do this?,Ông có chắc là muốn làm việc này không?,x
+C501,L072,rough,Are you sure you want to do this?,Mày chắc muốn làm vụ này không?,x
+C502,L072,epic,Are you sure you want to do this?,Ngươi có chắc muốn dấn thân vào việc này?,x
+C503,L072,older_male,Are you sure you want to do this?,Em chắc là muốn làm thế chứ?,x
+C504,L072,younger_to_male,Are you sure you want to do this?,Anh chắc là muốn làm thế chứ?,x
+C505,L073,neutral,I didn't recognize you at first.,Lúc đầu tôi không nhận ra bạn.,x
+C506,L073,casual,I didn't recognize you at first.,Lúc đầu mình nhìn không ra cậu luôn.,x
+C507,L073,formal,I didn't recognize you at first.,Thoạt đầu tôi không nhận ra ông.,x
+C508,L073,rough,I didn't recognize you at first.,Mới nhìn tao không nhận ra mày.,x
+C509,L073,epic,I didn't recognize you at first.,Thoạt tiên ta đã không nhận ra ngươi.,x
+C510,L073,older_male,I didn't recognize you at first.,Lúc đầu anh không nhận ra em.,x
+C511,L073,younger_to_male,I didn't recognize you at first.,Lúc đầu em không nhận ra anh.,x
+C512,L074,neutral,"You go first, I'll follow.","Bạn đi trước đi, tôi theo sau.",x
+C513,L074,casual,"You go first, I'll follow.","Cậu đi trước đi, mình theo sau.",x
+C514,L074,formal,"You go first, I'll follow.","Mời ông đi trước, tôi sẽ theo sau.",x
+C515,L074,rough,"You go first, I'll follow.","Mày đi trước đi, tao theo sau.",x
+C516,L074,epic,"You go first, I'll follow.","Ngươi hãy đi trước, ta sẽ theo sau.",x
+C517,L074,older_male,"You go first, I'll follow.","Em đi trước đi, anh theo sau.",x
+C518,L074,younger_to_male,"You go first, I'll follow.","Anh đi trước đi, em theo sau.",x
+C519,L075,neutral,I'm tired of waiting for you.,Tôi mệt mỏi vì phải chờ bạn rồi.,x
+C520,L075,casual,I'm tired of waiting for you.,Mình chờ cậu mỏi cả người rồi.,x
+C521,L075,formal,I'm tired of waiting for you.,Tôi đã chờ ông quá lâu rồi.,x
+C522,L075,rough,I'm tired of waiting for you.,Tao chán phải đợi mày rồi.,x
+C523,L075,epic,I'm tired of waiting for you.,Ta đã mỏi mòn vì chờ đợi ngươi.,x
+C524,L075,older_male,I'm tired of waiting for you.,Anh chờ em mệt lắm rồi.,x
+C525,L075,younger_to_male,I'm tired of waiting for you.,Em chờ anh mệt lắm rồi.,x
+C526,L076,neutral,Did you do this on your own?,Bạn tự làm cái này à?,x
+C527,L076,casual,Did you do this on your own?,Cậu tự làm cái này á?,x
+C528,L076,formal,Did you do this on your own?,Ông tự mình làm việc này sao?,x
+C529,L076,rough,Did you do this on your own?,Mày tự làm cái này hả?,x
+C530,L076,epic,Did you do this on your own?,Ngươi đã một mình làm nên việc này ư?,x
+C531,L076,older_male,Did you do this on your own?,Em tự làm cái này à?,x
+C532,L076,younger_to_male,Did you do this on your own?,Anh tự làm cái này á?,x
+C533,L077,neutral,I'll never let you go.,Tôi sẽ không bao giờ để bạn đi.,x
+C534,L077,casual,I'll never let you go.,Mình không để cậu đi đâu.,x
+C535,L077,formal,I'll never let you go.,Tôi sẽ không bao giờ để ông rời đi.,x
+C536,L077,rough,I'll never let you go.,Đời nào tao thả mày đi.,x
+C537,L077,epic,I'll never let you go.,Ta sẽ không bao giờ buông tha cho ngươi.,x
+C538,L077,older_male,I'll never let you go.,Anh sẽ không bao giờ để em đi.,x
+C539,L077,younger_to_male,I'll never let you go.,Em sẽ không bao giờ để anh đi đâu.,x
+C540,L078,neutral,Can I ask you a question?,Tôi hỏi bạn một câu được không?,x
+C541,L078,casual,Can I ask you a question?,Cho mình hỏi cậu một câu nhé?,x
+C542,L078,formal,Can I ask you a question?,Tôi xin phép hỏi ông một câu được chứ?,x
+C543,L078,rough,Can I ask you a question?,Tao hỏi mày câu này.,x
+C544,L078,epic,Can I ask you a question?,Liệu ta có thể hỏi ngươi một điều chăng?,x
+C545,L078,older_male,Can I ask you a question?,Anh hỏi em một câu được không?,x
+C546,L078,younger_to_male,Can I ask you a question?,Em hỏi anh một câu được không?,x
+C547,L079,neutral,Your secret is safe with me.,Bí mật của bạn tôi sẽ giữ kín.,x
+C548,L079,casual,Your secret is safe with me.,Bí mật của cậu mình giữ kín cho.,x
+C549,L079,formal,Your secret is safe with me.,"Bí mật của ông, tôi sẽ tuyệt đối giữ kín.",x
+C550,L079,rough,Your secret is safe with me.,Chuyện của mày tao không hé răng đâu.,x
+C551,L079,epic,Your secret is safe with me.,"Bí mật của ngươi, ta sẽ chôn chặt trong lòng.",x
+C552,L079,older_male,Your secret is safe with me.,"Bí mật của em, anh sẽ giữ kín.",x
+C553,L079,younger_to_male,Your secret is safe with me.,"Bí mật của anh, em sẽ giữ kín.",x
+C554,L080,neutral,I can't stop thinking about you.,Tôi không thể ngừng nghĩ về bạn.,x
+C555,L080,casual,I can't stop thinking about you.,Mình cứ nghĩ về cậu suốt.,x
+C556,L080,formal,I can't stop thinking about you.,Tôi không sao ngừng nghĩ về ông.,x
+C557,L080,rough,I can't stop thinking about you.,Tao cứ nghĩ về mày hoài.,x
+C558,L080,epic,I can't stop thinking about you.,Ta không sao thôi nghĩ về ngươi.,x
+C559,L080,older_male,I can't stop thinking about you.,Anh cứ nghĩ về em mãi.,x
+C560,L080,younger_to_male,I can't stop thinking about you.,Em cứ nghĩ về anh mãi.,x
+C561,L081,neutral,You have no idea what I've been through.,Bạn không biết tôi đã trải qua những gì đâu.,x
+C562,L081,casual,You have no idea what I've been through.,Cậu không biết mình đã phải chịu những gì đâu.,x
+C563,L081,formal,You have no idea what I've been through.,Ông không thể hình dung tôi đã phải trải qua những gì.,x
+C564,L081,rough,You have no idea what I've been through.,Mày đếch biết tao đã phải chịu những gì.,x
+C565,L081,epic,You have no idea what I've been through.,Ngươi đâu thấu những gì ta đã nếm trải.,x
+C566,L081,older_male,You have no idea what I've been through.,Em không biết anh đã trải qua những gì đâu.,x
+C567,L081,younger_to_male,You have no idea what I've been through.,Anh không biết em đã trải qua những gì đâu.,x
+C568,L082,neutral,Take me with you.,Cho tôi đi với.,x
+C569,L082,casual,Take me with you.,Cho mình đi cùng với.,x
+C570,L082,formal,Take me with you.,Xin ông cho tôi đi cùng.,x
+C571,L082,rough,Take me with you.,Cho tao theo với.,x
+C572,L082,epic,Take me with you.,Hãy đưa ta đi cùng ngươi.,x
+C573,L082,older_male,Take me with you.,Cho anh đi cùng em.,x
+C574,L082,younger_to_male,Take me with you.,Cho em đi cùng anh với.,x
+C575,L083,neutral,I believe you.,Tôi tin bạn.,x
+C576,L083,casual,I believe you.,Mình tin cậu mà.,x
+C577,L083,formal,I believe you.,Tôi tin lời ông.,x
+C578,L083,rough,I believe you.,Tao tin mày.,x
+C579,L083,epic,I believe you.,Ta tin ngươi.,x
+C580,L083,older_male,I believe you.,Anh tin em.,x
+C581,L083,younger_to_male,I believe you.,Em tin anh.,x
+C582,L084,neutral,How could you do this to me?,Sao bạn có thể làm thế với tôi?,x
+C583,L084,casual,How could you do this to me?,Sao cậu nỡ làm thế với mình?,x
+C584,L084,formal,How could you do this to me?,Sao ông có thể đối xử với tôi như vậy?,x
+C585,L084,rough,How could you do this to me?,Sao mày dám làm thế với tao?,x
+C586,L084,epic,How could you do this to me?,Sao ngươi nỡ đối xử với ta như vậy?,x
+C587,L084,older_male,How could you do this to me?,Sao em nỡ làm thế với anh?,x
+C588,L084,younger_to_male,How could you do this to me?,Sao anh nỡ làm thế với em?,x
+C589,L085,neutral,I'll think about what you said.,Tôi sẽ suy nghĩ về những gì bạn nói.,x
+C590,L085,casual,I'll think about what you said.,Mình sẽ nghĩ lại lời cậu nói.,x
+C591,L085,formal,I'll think about what you said.,Tôi sẽ cân nhắc những điều ông vừa nói.,x
+C592,L085,rough,I'll think about what you said.,Để tao nghĩ lại lời mày.,x
+C593,L085,epic,I'll think about what you said.,Ta sẽ suy ngẫm lời ngươi.,x
+C594,L085,older_male,I'll think about what you said.,Anh sẽ nghĩ lại lời em nói.,x
+C595,L085,younger_to_male,I'll think about what you said.,Em sẽ nghĩ lại lời anh nói.,x
+C596,L086,neutral,You were amazing out there.,Lúc nãy bạn làm tuyệt lắm.,x
+C597,L086,casual,You were amazing out there.,Lúc nãy cậu đỉnh thật đấy.,x
+C598,L086,formal,You were amazing out there.,Ông đã thể hiện vô cùng xuất sắc.,x
+C599,L086,rough,You were amazing out there.,Lúc nãy mày chất vãi.,x
+C600,L086,epic,You were amazing out there.,Ngươi đã chiến đấu thật phi thường.,x
+C601,L086,older_male,You were amazing out there.,Lúc nãy em tuyệt lắm.,x
+C602,L086,younger_to_male,You were amazing out there.,Lúc nãy anh tuyệt lắm luôn.,x
+C603,L087,neutral,I forgot to thank you.,Tôi quên chưa cảm ơn bạn.,x
+C604,L087,casual,I forgot to thank you.,Mình quên chưa cảm ơn cậu.,x
+C605,L087,formal,I forgot to thank you.,Tôi đã quên chưa cảm ơn ông.,x
+C606,L087,rough,I forgot to thank you.,Tao quên chưa cảm ơn mày.,x
+C607,L087,epic,I forgot to thank you.,Ta đã quên chưa tạ ơn ngươi.,x
+C608,L087,older_male,I forgot to thank you.,Anh quên chưa cảm ơn em.,x
+C609,L087,younger_to_male,I forgot to thank you.,Em quên chưa cảm ơn anh.,x
+C610,L088,neutral,Is there something you're not telling me?,Có chuyện gì bạn đang giấu tôi không?,x
+C611,L088,casual,Is there something you're not telling me?,Cậu đang giấu mình chuyện gì đúng không?,x
+C612,L088,formal,Is there something you're not telling me?,Có điều gì ông chưa nói với tôi phải không?,x
+C613,L088,rough,Is there something you're not telling me?,Mày đang giấu tao cái gì hả?,x
+C614,L088,epic,Is there something you're not telling me?,Phải chăng ngươi đang che giấu ta điều gì?,x
+C615,L088,older_male,Is there something you're not telling me?,Em đang giấu anh chuyện gì phải không?,x
+C616,L088,younger_to_male,Is there something you're not telling me?,Anh đang giấu em chuyện gì phải không?,x
+C617,L089,neutral,I'm counting on you.,Tôi trông cậy vào bạn.,x
+C618,L089,casual,I'm counting on you.,Mình trông vào cậu đấy.,x
+C619,L089,formal,I'm counting on you.,Tôi rất trông cậy vào ông.,x
+C620,L089,rough,I'm counting on you.,Tao trông vào mày đấy.,x
+C621,L089,epic,I'm counting on you.,Ta đặt trọn niềm tin nơi ngươi.,x
+C622,L089,older_male,I'm counting on you.,Anh trông vào em đấy.,x
+C623,L089,younger_to_male,I'm counting on you.,Em trông cả vào anh đấy.,x
+C624,L090,neutral,"Don't look at me, look at the road.","Đừng nhìn tôi, nhìn đường đi.",x
+C625,L090,casual,"Don't look at me, look at the road.","Đừng nhìn mình, nhìn đường kìa.",x
+C626,L090,formal,"Don't look at me, look at the road.","Xin ông đừng nhìn tôi, hãy nhìn đường.",x
+C627,L090,rough,"Don't look at me, look at the road.","Nhìn tao làm gì, nhìn đường đi.",x
+C628,L090,epic,"Don't look at me, look at the road.","Đừng nhìn ta, hãy nhìn con đường phía trước.",x
+C629,L090,older_male,"Don't look at me, look at the road.","Đừng nhìn anh, em nhìn đường đi.",x
+C630,L090,younger_to_male,"Don't look at me, look at the road.","Đừng nhìn em, anh nhìn đường đi.",x
+C631,L091,neutral,I knew I could count on you.,Tôi biết tôi có thể trông cậy vào bạn.,x
+C632,L091,casual,I knew I could count on you.,Mình biết là trông vào cậu được mà.,x
+C633,L091,formal,I knew I could count on you.,Tôi biết mình có thể tin cậy ở ông.,x
+C634,L091,rough,I knew I could count on you.,Tao biết mày không làm tao thất vọng mà.,x
+C635,L091,epic,I knew I could count on you.,Ta biết ta có thể trông cậy nơi ngươi.,x
+C636,L091,older_male,I knew I could count on you.,Anh biết là trông vào em được mà.,x
+C637,L091,younger_to_male,I knew I could count on you.,Em biết là trông vào anh được mà.,x
+C638,L092,neutral,You scared me.,Bạn làm tôi sợ đấy.,x
+C639,L092,casual,You scared me.,Cậu làm mình giật cả mình.,x
+C640,L092,formal,You scared me.,Ông làm tôi hoảng quá.,x
+C641,L092,rough,You scared me.,Mày làm tao hết hồn.,x
+C642,L092,epic,You scared me.,Ngươi làm ta kinh hãi.,x
+C643,L092,older_male,You scared me.,Em làm anh sợ đấy.,x
+C644,L092,younger_to_male,You scared me.,Anh làm em sợ chết đi được.,x
+C645,L093,neutral,I have something to give you before you leave.,"Trước khi bạn đi, tôi có thứ này muốn đưa.",x
+C646,L093,casual,I have something to give you before you leave.,"Trước lúc cậu đi, mình có cái này đưa cậu.",x
+C647,L093,formal,I have something to give you before you leave.,"Trước khi ông đi, tôi có một món đồ muốn trao.",x
+C648,L093,rough,I have something to give you before you leave.,"Trước khi mày đi, tao đưa mày cái này.",x
+C649,L093,epic,I have something to give you before you leave.,"Trước lúc ngươi lên đường, ta có vật này trao cho ngươi.",x
+C650,L093,older_male,I have something to give you before you leave.,"Trước khi em đi, anh có cái này đưa em.",x
+C651,L093,younger_to_male,I have something to give you before you leave.,"Trước khi anh đi, em có cái này đưa anh.",x
+C652,L094,neutral,Do you still love me?,Bạn còn yêu tôi không?,x
+C653,L094,casual,Do you still love me?,Cậu còn thương mình không?,x
+C654,L094,formal,Do you still love me?,Ông còn yêu tôi không?,x
+C655,L094,rough,Do you still love me?,Mày còn thương tao không?,x
+C656,L094,epic,Do you still love me?,Ngươi còn yêu ta chăng?,x
+C657,L094,older_male,Do you still love me?,Em còn yêu anh không?,x
+C658,L094,younger_to_male,Do you still love me?,Anh còn yêu em không?,x
+C659,L095,neutral,"I'll handle it, you just stay put.","Để tôi lo, bạn cứ ở yên đó.",x
+C660,L095,casual,"I'll handle it, you just stay put.","Để mình lo, cậu cứ ngồi yên đấy.",x
+C661,L095,formal,"I'll handle it, you just stay put.","Để tôi xử lý, ông cứ ở yên tại chỗ.",x
+C662,L095,rough,"I'll handle it, you just stay put.","Để tao lo, mày ngồi im đó.",x
+C663,L095,epic,"I'll handle it, you just stay put.","Việc này để ta, ngươi cứ ở yên đó.",x
+C664,L095,older_male,"I'll handle it, you just stay put.","Để anh lo, em cứ ở yên đấy.",x
+C665,L095,younger_to_male,"I'll handle it, you just stay put.","Để em lo, anh cứ ngồi yên đó.",x
+C666,L096,neutral,We're done when I say you're done.,Khi nào tôi bảo xong thì bạn mới được xong.,x
+C667,L096,casual,We're done when I say you're done.,Bao giờ mình bảo xong thì cậu mới được nghỉ.,x
+C668,L096,formal,We're done when I say you're done.,Khi nào tôi nói xong thì ông mới được coi là xong.,x
+C669,L096,rough,We're done when I say you're done.,Bao giờ tao bảo xong thì mày mới được xong.,x
+C670,L096,epic,We're done when I say you're done.,Khi nào ta phán là xong thì ngươi mới được lui.,x
+C671,L096,older_male,We're done when I say you're done.,Bao giờ anh bảo xong thì em mới được nghỉ.,x
+C672,L096,younger_to_male,We're done when I say you're done.,Bao giờ em bảo xong thì anh mới được nghỉ.,x
+C673,L097,neutral,I didn't expect this from you.,Tôi không ngờ bạn lại làm vậy.,x
+C674,L097,casual,I didn't expect this from you.,Mình không ngờ cậu lại thế đấy.,x
+C675,L097,formal,I didn't expect this from you.,Tôi không ngờ ông lại hành xử như vậy.,x
+C676,L097,rough,I didn't expect this from you.,Tao không ngờ mày chơi kiểu đó.,x
+C677,L097,epic,I didn't expect this from you.,Ta không ngờ ngươi lại làm đến mức này.,x
+C678,L097,older_male,I didn't expect this from you.,Anh không ngờ em lại thế đấy.,x
+C679,L097,younger_to_male,I didn't expect this from you.,Em không ngờ anh lại như vậy.,x
+C680,L098,neutral,Will you come back for me?,Bạn sẽ quay lại đón tôi chứ?,x
+C681,L098,casual,Will you come back for me?,Cậu sẽ quay lại đón mình chứ?,x
+C682,L098,formal,Will you come back for me?,Ông sẽ quay lại đón tôi chứ?,x
+C683,L098,rough,Will you come back for me?,Mày có quay lại đón tao không?,x
+C684,L098,epic,Will you come back for me?,Ngươi sẽ quay về đón ta chứ?,x
+C685,L098,older_male,Will you come back for me?,Em sẽ quay lại đón anh chứ?,x
+C686,L098,younger_to_male,Will you come back for me?,Anh sẽ quay lại đón em chứ?,x
+C687,L099,neutral,I've got a surprise for you.,Tôi có một bất ngờ cho bạn.,x
+C688,L099,casual,I've got a surprise for you.,Mình có cái này bất ngờ cho cậu nè.,x
+C689,L099,formal,I've got a surprise for you.,Tôi có một điều bất ngờ dành cho ông.,x
+C690,L099,rough,I've got a surprise for you.,Tao có trò này hay cho mày.,x
+C691,L099,epic,I've got a surprise for you.,Ta có một điều bất ngờ dành cho ngươi.,x
+C692,L099,older_male,I've got a surprise for you.,Anh có bất ngờ cho em đây.,x
+C693,L099,younger_to_male,I've got a surprise for you.,Em có bất ngờ cho anh này.,x
+C694,L100,neutral,You can tell me anything.,Bạn có thể kể với tôi mọi chuyện.,x
+C695,L100,casual,You can tell me anything.,Có gì cậu cứ kể mình nghe.,x
+C696,L100,formal,You can tell me anything.,Ông có thể thẳng thắn chia sẻ với tôi mọi điều.,x
+C697,L100,rough,You can tell me anything.,Có gì cứ nói toẹt với tao.,x
+C698,L100,epic,You can tell me anything.,Có điều chi ngươi cứ giãi bày cùng ta.,x
+C699,L100,older_male,You can tell me anything.,Có gì em cứ kể anh nghe.,x
+C700,L100,younger_to_male,You can tell me anything.,Có gì anh cứ kể em nghe.,x

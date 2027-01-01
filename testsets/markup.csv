@@ -1,0 +1,101 @@
+﻿id,kind,style,english,vietnamese,reviewed
+M001,markup,neutral,You found {0} gold coins.,Bạn tìm được {0} đồng vàng.,x
+M002,markup,neutral,{0} has joined the party.,{0} đã vào tổ đội.,x
+M003,markup,neutral,Press [E] to open the door.,Nhấn [E] để mở cửa.,x
+M004,markup,neutral,Hold [SHIFT] to sprint.,Giữ [SHIFT] để chạy nhanh.,x
+M005,markup,neutral,You need %d more wood to build this.,Bạn cần thêm %d gỗ để dựng cái này.,x
+M006,markup,neutral,%s is now your friend.,%s giờ đã là bạn của bạn.,x
+M007,markup,neutral,<i>Three years later</i>,<i>Ba năm sau</i>,x
+M008,markup,neutral,Your level is now {level}.,Cấp của bạn hiện là {level}.,x
+M009,markup,neutral,<color=#ff0000>Warning:</color> your health is low.,<color=#ff0000>Cảnh báo:</color> máu của bạn đang thấp.,x
+M010,markup,neutral,Quest complete: {quest_name},Hoàn thành nhiệm vụ: {quest_name},x
+M011,markup,neutral,{player} defeated {enemy}.,{player} đã hạ gục {enemy}.,x
+M012,markup,neutral,You have %1$s of %2$s keys.,Bạn đang có %1$s trên %2$s chìa khoá.,x
+M013,markup,neutral,Save your progress?\nUnsaved data will be lost.,Lưu tiến trình?\nDữ liệu chưa lưu sẽ bị mất.,x
+M014,markup,neutral,{\an8}Previously on the show,{\an8}Tóm tắt tập trước,x
+M015,markup,neutral,Press <b>[Q]</b> to use your skill.,Nhấn <b>[Q]</b> để dùng kỹ năng.,x
+M016,markup,neutral,New item: <item>Rusty Key</item>,Vật phẩm mới: <item>Rusty Key</item>,x
+M017,markup,neutral,Download failed. Error code: {0},Tải xuống thất bại. Mã lỗi: {0},x
+M018,markup,neutral,You can carry up to {max} items.,Bạn mang được tối đa {max} vật phẩm.,x
+M019,markup,neutral,The store opens in {0} hours and {1} minutes.,Cửa hàng mở sau {0} giờ {1} phút.,x
+M020,markup,neutral,<size=20>Chapter One</size>,<size=20>Chương Một</size>,x
+M021,markup,casual,"Hey {name}, are you coming?","Này {name}, cậu có đi không?",x
+M022,markup,casual,I saved you a seat next to %s.,Mình giữ cho cậu một chỗ cạnh %s đấy.,x
+M023,markup,casual,<i>Seriously?</i> You forgot again?,<i>Thật luôn?</i> Cậu lại quên à?,x
+M024,markup,casual,Text me when you get to {place}.,Đến {place} thì nhắn mình nhé.,x
+M025,markup,casual,"You've got {0} new messages, you know.",Cậu có {0} tin nhắn mới kìa.,x
+M026,markup,formal,"Dear {name}, your request has been approved.","Kính gửi {name}, yêu cầu của quý vị đã được phê duyệt.",x
+M027,markup,formal,Please present document %s at the front desk.,Vui lòng xuất trình giấy tờ %s tại quầy lễ tân.,x
+M028,markup,formal,The hearing will begin at {time}.,Phiên điều trần sẽ bắt đầu lúc {time}.,x
+M029,markup,formal,<i>All rise.</i>,<i>Mời mọi người đứng dậy.</i>,x
+M030,markup,formal,Your account ends in {digits}.,Tài khoản của quý khách có số đuôi là {digits}.,x
+M031,markup,rough,"Give me the {item}, or else.","Đưa {item} đây, không thì đừng trách.",x
+M032,markup,rough,"You owe me %d dollars, pal.","Mày nợ tao %d đô đấy, anh bạn.",x
+M033,markup,rough,<b>Get out!</b> Now!,<b>Cút ra!</b> Ngay!,x
+M034,markup,rough,"I know where you live, {name}.","Tao biết nhà mày ở đâu đấy, {name}.",x
+M035,markup,rough,{0}? You call that a punch?,{0}? Đấm thế mà cũng gọi là đấm à?,x
+M036,markup,epic,"Rise, {player_name}. The realm has need of you.","Hãy đứng lên, {player_name}. Giang sơn đang cần đến ngươi.",x
+M037,markup,epic,You have slain <boss>{boss_name}</boss>.,Ngươi đã hạ được <boss>{boss_name}</boss>.,x
+M038,markup,epic,<i>The old gods are watching.</i>,<i>Các cổ thần đang dõi theo.</i>,x
+M039,markup,epic,"Bring me %d wolf pelts, traveler.","Hãy mang cho ta %d tấm da sói, hỡi lữ khách.",x
+M040,markup,epic,Speak the word [R] and the gate shall open.,Hãy niệm chú [R] và cánh cổng sẽ mở.,x
+M041,markup,epic,The {artifact} is yours now. Guard it well.,Từ nay {artifact} thuộc về ngươi. Hãy giữ gìn cẩn thận.,x
+M042,markup,older_male,I bought you {item}. Do you like it?,Anh mua {item} cho em này. Em thích không?,x
+M043,markup,older_male,<i>I'll always be here.</i>,<i>Anh sẽ luôn ở đây.</i>,x
+M044,markup,older_male,"Wait for me at {place}, okay?",Đợi anh ở {place} nhé?,x
+M045,markup,older_male,"{name}, look at me.","{name}, nhìn anh này.",x
+M046,markup,older_male,I'll be home in %d minutes.,%d phút nữa anh về đến nhà.,x
+M047,markup,younger_to_male,Did you see what {name} sent me?,Anh xem {name} gửi gì cho em chưa?,x
+M048,markup,younger_to_male,<i>Don't forget me.</i>,<i>Đừng quên em nhé.</i>,x
+M049,markup,younger_to_male,I made {dish} for you.,Em nấu {dish} cho anh đấy.,x
+M050,markup,younger_to_male,You're %d minutes late!,Anh đến muộn %d phút đấy!,x
+M051,markup,neutral,"Speed +{0}%, defense -{1}%","Tốc độ +{0}%, phòng thủ -{1}%",x
+M052,markup,neutral,{\an8}Somewhere over the Pacific,{\an8}Đâu đó trên Thái Bình Dương,x
+M053,markup,neutral,Talk to <npc>Old Marta</npc> in the village.,Hãy nói chuyện với <npc>Old Marta</npc> ở trong làng.,x
+M054,markup,neutral,{count} enemies remaining,Còn {count} kẻ địch,x
+M055,markup,neutral,Press [ESC] to skip the cutscene.,Nhấn [ESC] để bỏ qua đoạn phim.,x
+M056,markup,neutral,Your {pet} is hungry.,{pet} của bạn đang đói.,x
+M057,markup,neutral,<i>Phone ringing</i>,<i>Tiếng chuông điện thoại</i>,x
+M058,markup,neutral,"Season %d, Episode %d","Mùa %d, Tập %d",x
+M059,markup,neutral,This door requires the <key>{key_name}</key>.,Cửa này cần có <key>{key_name}</key>.,x
+M060,markup,neutral,Reward: {gold} gold\nExperience: {xp},Phần thưởng: {gold} vàng\nKinh nghiệm: {xp},x
+M061,cutoff,neutral,I was going to say that...,Tôi định nói là...,x
+M062,cutoff,neutral,The reason we are here today is,Lý do chúng ta có mặt hôm nay là,x
+M063,cutoff,neutral,If you look closely at the,Nếu bạn nhìn kỹ vào,x
+M064,cutoff,neutral,So what happens next is that,Vậy chuyện xảy ra tiếp theo là,x
+M065,cutoff,neutral,"Before we start, I want to","Trước khi bắt đầu, tôi muốn",x
+M066,cutoff,neutral,And that brings us to the,Và điều đó đưa chúng ta đến,x
+M067,cutoff,neutral,"Wait, the signal is breaking up, I can't...","Khoan, tín hiệu chập chờn quá, tôi không...",x
+M068,cutoff,neutral,"In order to unlock this area, you","Để mở khoá khu vực này, bạn",x
+M069,cutoff,neutral,The thing about volcanoes is that they,Điều đáng nói về núi lửa là chúng,x
+M070,cutoff,neutral,"Over the last ten years, scientists have","Trong mười năm qua, các nhà khoa học đã",x
+M071,cutoff,casual,You know that guy who always,Cậu biết cái tên lúc nào cũng,x
+M072,cutoff,casual,"No way, did you just-","Không thể nào, cậu vừa-",x
+M073,cutoff,casual,I was thinking maybe we could...,Mình đang nghĩ hay là tụi mình...,x
+M074,cutoff,casual,"Okay so hear me out, what if we","Rồi, nghe mình nói đã, nếu tụi mình",x
+M075,cutoff,casual,The other day I was walking home and,Hôm nọ mình đang đi bộ về thì,x
+M076,cutoff,formal,"Your Honor, with all due respect, I-","Thưa quý toà, với tất cả sự tôn trọng, tôi-",x
+M077,cutoff,formal,"On behalf of the entire company, I would like to","Thay mặt toàn thể công ty, tôi xin",x
+M078,cutoff,formal,We regret to inform you that,Chúng tôi rất tiếc phải thông báo rằng,x
+M079,cutoff,formal,"If there are no further questions, we will","Nếu không còn câu hỏi nào nữa, chúng ta sẽ",x
+M080,cutoff,formal,The evidence clearly shows that the defendant,Bằng chứng cho thấy rõ ràng bị cáo,x
+M081,cutoff,rough,You think you can just walk in here and-,Mày tưởng cứ thế xông vào đây rồi-,x
+M082,cutoff,rough,One more word and I swear I'll...,Nói thêm câu nữa là tao thề tao...,x
+M083,cutoff,rough,"Listen here, you little...","Nghe đây, cái thằng ranh...",x
+M084,cutoff,rough,If my money isn't on this table by,Nếu tiền của tao không nằm trên bàn này trước,x
+M085,cutoff,rough,Who the hell do you think you-,Mày nghĩ mày là cái thá-,x
+M086,cutoff,epic,"In the beginning, before the first kings","Thuở khai thiên, trước khi những vị vua đầu tiên",x
+M087,cutoff,epic,"My lord, the dragon has...","Bẩm chúa công, con rồng đã...",x
+M088,cutoff,epic,"Heed my words, for if the seal breaks","Hãy nghe lời ta, bởi nếu phong ấn vỡ",x
+M089,cutoff,epic,"I, keeper of the last flame, hereby","Ta, người giữ ngọn lửa cuối cùng, nay",x
+M090,cutoff,epic,The prophecy says that one born of,Lời tiên tri nói rằng kẻ sinh ra từ,x
+M091,cutoff,older_male,I've been meaning to tell you that I...,Anh định nói với em từ lâu là anh...,x
+M092,cutoff,older_male,"Sweetheart, if anything happens to me,","Em yêu, nếu anh có mệnh hệ gì,",x
+M093,cutoff,older_male,"Don't cry, I'm not leaving, I just","Đừng khóc, anh có đi đâu đâu, anh chỉ",x
+M094,cutoff,older_male,Remember the first time we,Em còn nhớ lần đầu tiên mình,x
+M095,cutoff,older_male,You know I would never-,Em biết anh không đời nào-,x
+M096,cutoff,younger_to_male,"Honey, I think we need to...","Anh yêu, em nghĩ mình cần...",x
+M097,cutoff,younger_to_male,"When you said you loved me, did you","Khi anh nói yêu em, anh có",x
+M098,cutoff,younger_to_male,"I wasn't angry, I was only","Em đâu có giận, em chỉ",x
+M099,cutoff,younger_to_male,"Please, just stay until the","Xin anh, cứ ở lại đến khi",x
+M100,cutoff,younger_to_male,"If I had known you were coming, I would have-",Nếu biết anh đến thì em đã-,x

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duyệt dữ liệu</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, "Segoe UI", sans-serif; font-size: 15px; }
+  body { margin: 0 auto; max-width: 1200px; padding: 12px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; position: sticky; top: 0;
+        background: Canvas; padding: 8px 0; border-bottom: 1px solid #8886; }
+  button, input { font: inherit; padding: 4px 12px; }
+  input[type=number] { width: 6em; padding: 4px; }
+  textarea { width: 100%; box-sizing: border-box; height: 220px; font-family: Consolas, monospace; font-size: 13px;
+             white-space: pre; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  td, th { border-bottom: 1px solid #8884; padding: 4px 6px; text-align: left; vertical-align: top; }
+  .small { font-size: 12px; opacity: .7; white-space: nowrap; }
+  .flag { color: #d97706; }
+  .scene td { padding-top: 18px; background: #8881; font-size: 13px; }
+  .done { color: #16a34a; font-weight: 600; }
+  .error { color: #dc2626; white-space: pre-wrap; }
+  del { color: #dc2626; } ins { color: #16a34a; text-decoration: none; }
+</style>
+</head>
+<body>
+<nav>
+  <button id="previous">← Trang trước</button>
+  <span>Trang <input id="number" type="number" min="1"> / <span id="pages"></span></span>
+  <button id="next">Trang sau →</button>
+  <button id="unreviewed">Trang chưa duyệt kế tiếp</button>
+  <button id="mark"></button>
+  <span id="status"></span>
+</nav>
+
+<h3>1. Sao chép trang này</h3>
+<textarea id="source" readonly></textarea>
+<button id="copy">Sao chép</button>
+<span class="small">Mỗi dòng: mã ||| phong cách ||| người nói ||| tiếng Anh ||| tiếng Việt. Chỉ sửa tiếng Anh, tiếng Việt, và người nói (đổi sang nhân vật khác trong cùng cảnh). Dòng # là bối cảnh của cảnh, khi dán lại sẽ được bỏ qua.</span>
+
+<h3>2. Dán bản đã chỉnh</h3>
+<textarea id="pasted" placeholder="Dán cả trang, hoặc chỉ những dòng đã sửa"></textarea>
+<button id="preview">Xem trước thay đổi</button>
+<button id="save" disabled>Lưu vào file</button>
+<div id="result"></div>
+
+<h3>Nội dung trang</h3>
+<table>
+  <thead><tr><th>Mã</th><th>Phong cách</th><th>Người nói</th><th>Tiếng Anh</th><th>Tiếng Việt</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+
+<script>
+const $ = id => document.getElementById(id);
+let page = null;
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+async function call(url, body) {
+  const options = body === undefined ? {} :
+    { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
+  let response;
+  try { response = await fetch(url, options); }
+  catch { throw new Error("Không kết nối được. Chương trình duyệt còn đang chạy không?"); }
+  const value = await response.json();
+  if (!response.ok) throw new Error(value.errors.join("\n"));
+  return value;
+}
+
+function show(message, isError) {
+  $("result").replaceChildren(element("p", message, isError ? "error" : "done"));
+}
+
+async function load(number, keepPasted) {
+  try { page = await call("/api/page?number=" + number); }
+  catch (error) { show(error.message, true); return; }
+  location.hash = page.number;
+  $("number").value = page.number;
+  $("number").max = page.pages;
+  $("pages").textContent = page.pages;
+  $("previous").disabled = page.number <= 1;
+  $("next").disabled = page.number >= page.pages;
+  $("mark").textContent = page.reviewed ? "Bỏ đánh dấu đã duyệt" : "Đánh dấu đã duyệt";
+  $("status").textContent = (page.reviewed ? "✓ Đã duyệt · " : "Chưa duyệt · ") +
+    `tổng ${page.reviewed_pages.length}/${page.pages} trang đã duyệt`;
+  $("status").className = page.reviewed ? "done" : "";
+  $("source").value = page.text;
+  if (!keepPasted) { $("pasted").value = ""; $("result").replaceChildren(); $("save").disabled = true; }
+  let scene = null;
+  $("rows").replaceChildren(...page.lines.flatMap(line => {
+    const rows = [];
+    if (line.scene !== scene) {
+      scene = line.scene;
+      const header = element("tr", undefined, "scene");
+      const cell = element("td", [scene, page.notes[scene]].filter(Boolean).join(" · "));
+      cell.colSpan = 5;
+      header.append(cell);
+      rows.push(header);
+    }
+    const row = element("tr");
+    const id = element("td", line.id, "small");
+    if (line.flags.length) id.append(element("div", line.flags.join(" "), "flag"));
+    row.append(id, element("td", line.style, "small"), element("td", line.speaker, "small"),
+               element("td", line.en), element("td", line.vi));
+    rows.push(row);
+    return rows;
+  }));
+}
+
+function list(changes, title) {
+  const box = element("div");
+  box.append(element("p", title, "done"));
+  for (const change of changes) {
+    const item = element("p");
+    item.append(element("span", `${change.id} (${change.field}) `, "small"),
+                element("del", change.old), " → ", element("ins", change.new));
+    box.append(item);
+  }
+  $("result").replaceChildren(box);
+}
+
+$("preview").onclick = async () => {
+  try {
+    const { changes } = await call("/api/preview", { text: $("pasted").value });
+    $("save").disabled = !changes.length;
+    if (changes.length) list(changes, `${changes.length} thay đổi, chưa lưu:`);
+    else show("Không có gì khác so với file.");
+  } catch (error) { $("save").disabled = true; show(error.message, true); }
+};
+
+$("pasted").oninput = () => { $("save").disabled = true; };
+
+$("save").onclick = async () => {
+  $("save").disabled = true;
+  try {
+    const { changes } = await call("/api/save", { text: $("pasted").value });
+    await load(page.number, true);
+    $("pasted").value = "";
+    list(changes, `Đã lưu ${changes.length} thay đổi.`);
+  } catch (error) { show(error.message, true); }
+};
+
+$("mark").onclick = async () => {
+  try {
+    await call("/api/reviewed", { number: page.number, reviewed: !page.reviewed });
+    await load(page.number, true);
+  } catch (error) { show(error.message, true); }
+};
+
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText($("source").value); $("copy").textContent = "Đã sao chép"; }
+  catch { $("source").select(); document.execCommand("copy"); }
+  setTimeout(() => $("copy").textContent = "Sao chép", 1500);
+};
+
+function go(number) {
+  if ($("pasted").value.trim() && !confirm("Phần đã dán chưa lưu sẽ mất. Chuyển trang?")) {
+    $("number").value = page.number;
+    return;
+  }
+  load(number);
+}
+
+$("previous").onclick = () => go(page.number - 1);
+$("next").onclick = () => go(page.number + 1);
+$("number").onchange = () => go(Number($("number").value));
+$("unreviewed").onclick = () => {
+  const done = new Set(page.reviewed_pages);
+  for (let step = 1; step <= page.pages; step++) {
+    const number = (page.number - 1 + step) % page.pages + 1;
+    if (!done.has(number)) return go(number);
+  }
+  show("Tất cả các trang đã được duyệt.");
+};
+
+load(Number(location.hash.slice(1)) || 1);
+</script>
+</body>
+</html>

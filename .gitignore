@@ -1,0 +1,19 @@
+/data/
+/runs/
+/model/
+/dist/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model and tokenizer artifacts
+*.bin
+*.pt
+*.safetensors
+*.model
+
+# Machine-specific files
+local.*
+*.local.md
+.env*

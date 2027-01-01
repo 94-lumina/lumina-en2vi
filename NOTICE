@@ -1,0 +1,19 @@
+lumina-en2vi: English to Vietnamese translation
+Copyright 2026 Nguyen Hai Quang
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Training data attribution
+-------------------------
+- FineTranslations (https://huggingface.co/datasets/HuggingFaceFW/finetranslations), by
+  Hugging Face, made available under the Open Data Commons Attribution License (ODC-By) 1.0:
+  https://opendatacommons.org/licenses/by/1-0/
+  Its text comes from CommonCrawl; the CommonCrawl terms of use also apply. Web pairs were
+  split into sentences, aligned, filtered and reversed for this project.
+- Synthetic dialogue generated with DeepSeek V4.1 Flash. This data is AI-generated.
+- Story scenes written and reviewed with DeepSeek and Gemma 4 31B (Google, Apache-2.0).
+  This data is AI-generated.
+
+Tools used to prepare the data
+------------------------------
+- LaBSE (Apache-2.0), for sentence alignment.
