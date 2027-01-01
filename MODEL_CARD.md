@@ -1,6 +1,6 @@
-# Model card: lumina-en2vi 0.1.1
+# Model card: lumina-en2vi 0.1.2
 
-Status: 0.1.1
+Status: 0.1.2
 
 ## Model
 - Task: English to Vietnamese, one line at a time, with a style tag and up to two previous
@@ -8,10 +8,13 @@ Status: 0.1.1
 - Architecture: MarianMT encoder-decoder, 8 / 4 layers, width 640, about 87 million parameters,
   trained from random weights.
 - Tokenizer: SentencePiece, 32,000 pieces.
-- Release format: CTranslate2 int8, about 85 MB, CPU.
+- Release formats: CTranslate2 int8, about 85 MB (`model.zip`), and ONNX int8, about 130 MB
+  (`model.onnx.zip`); CPU. ONNX scores within 0.6 chrF of the table below on every set and is
+  about 1.5 times slower.
 - License: Apache-2.0.
 
-0.1.1 has the same weights as 0.1.0; `model.zip` now also holds `standalone.py` and `cases.json`.
+0.1.1 and 0.1.2 have the same weights as 0.1.0. 0.1.1 added `standalone.py` and `cases.json` to
+`model.zip`; 0.1.2 added `model.onnx.zip`.
 
 ## Intended use
 Game and film subtitles and near real-time captions. Not for legal, medical, or other text where

@@ -7,6 +7,7 @@ Usage: python -m envi train NAME [...]   a training run (see envi.train.run)
        python -m envi review [...]       the page for checking synthetic lines
        python -m envi translate [...]    translate a sentence or an SRT file
        python -m envi release [...]      the public files and the model archive
+       python -m envi onnx [...]         model.onnx.zip, for apps that run ONNX
        python -m envi backup [...]       zip the data and models that git does not hold
 """
 
@@ -27,6 +28,7 @@ COMMANDS = {
     "translate": [("envi.translate_cli", None)],
     "release": [("envi.release", None)],
     "backup": [("envi.backup", None)],
+    "onnx": [("envi.onnx_model", None)],
 }
 
 

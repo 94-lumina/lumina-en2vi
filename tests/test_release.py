@@ -18,6 +18,20 @@ def no_real_scoring(monkeypatch):
     monkeypatch.setattr(release, "_score", lambda source, export: SCORES)
 
 
+@pytest.fixture(autouse=True)
+def no_real_onnx(monkeypatch):
+    """Stands in for the export: writes an archive and returns its scores."""
+
+    def build(source, run_dir, work):
+        archive = work / "model.onnx.zip"
+        with zipfile.ZipFile(archive, "w") as packed:
+            packed.writestr("encoder_model.onnx", "x")
+            packed.writestr("cases.json", "{}")
+        return archive, {"dialogue": 39.5}
+
+    monkeypatch.setattr(release, "_build_onnx", build)
+
+
 def scores_file(source):
     return source / "docs/ops/scores.json"
 
@@ -114,6 +128,7 @@ def refused(source, target, message, **options):
         run(source, target, **options)
     assert (files(target) if target.exists() else []) == before
     assert not (source / "dist" / "model.zip").exists()
+    assert not (source / "dist" / "model.onnx.zip").exists()
 
 
 def test_a_folder_that_is_not_a_repository_is_never_emptied(source, tmp_path):
@@ -214,3 +229,19 @@ def test_a_version_without_notes_is_refused(source, target):
     write(source, "docs/ops/changes.md", "# Changes\n")
     commit(source)
     refused(source, target, "1.2.3")
+
+
+def test_the_onnx_archive_is_released_beside_the_model(source, target):
+    run(source, target)
+    assert (source / "dist/model.onnx.zip").is_file()
+    written = (source / "dist/release-notes.md").read_text(encoding="utf-8")
+    assert "## model.onnx.zip\n`encoder_model.onnx`, `cases.json`" in written
+    assert "dialogue 39.5" in written
+
+
+def test_a_failed_onnx_build_releases_nothing(source, target, monkeypatch):
+    def fail(*args):
+        raise release.Refused("the export failed")
+
+    monkeypatch.setattr(release, "_build_onnx", fail)
+    refused(source, target, "export failed")

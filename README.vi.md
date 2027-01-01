@@ -1,6 +1,6 @@
 # lumina-en2vi: model nhỏ dịch tiếng Anh sang tiếng Việt
 
-Status: 0.1.1
+Status: 0.1.2
 
 [English](README.md)
 
@@ -65,6 +65,10 @@ model và câu dịch cuối. `pieces` phải khớp từng mảnh; câu dịch 
 viện ghi trong file.
 
 Trong `model.zip` có sẵn `standalone.py` và `cases.json` đúng phiên bản của model đó.
+
+## Dành cho phần mềm chạy ONNX
+Trang release có thêm `model.onnx.zip`: encoder và decoder ONNX (int8), `spm.model`, `config.json`
+và `cases.json`. Cách dùng xem mục "For apps that run ONNX" trong [README.md](README.md).
 
 ## Giấy phép
 Code và model: Apache-2.0, xem [LICENSE](LICENSE). Nguồn dữ liệu: [NOTICE](NOTICE). Một phần dữ

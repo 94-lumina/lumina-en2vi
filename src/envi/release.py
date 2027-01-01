@@ -1,5 +1,7 @@
 """Put the public files into a clone of the public repository and pack the model.
 
+Writes dist/model.zip, dist/model.onnx.zip and the release notes.
+
 Usage: python -m envi release --repo FOLDER [--run runs/public/styles] [--force]
 
 Nothing is committed or pushed. All checks run before anything is written.
@@ -10,6 +12,7 @@ import hashlib
 import importlib.util
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -127,7 +130,18 @@ def _score(source: Path, export: Path) -> dict[str, float]:
     return {name: round(result["chrf"], 1) for name, result in summary["sets"].items()}
 
 
-def _release_notes(source: Path, export: Path) -> str:
+def _build_onnx(source: Path, run: Path, work: Path) -> tuple[Path, dict[str, float]]:
+    """model.onnx.zip from the same checkpoint, and its chrF."""
+    from envi import onnx_model
+
+    try:
+        archive = onnx_model.build(source, run, work)
+    except onnx_model.Failed as error:
+        raise Refused(str(error)) from error
+    return archive, onnx_model.score(source, work / "int8")
+
+
+def _release_notes(source: Path, export: Path, onnx: tuple[list[str], dict[str, float]]) -> str:
     version = _version(source)
     changes, scores = source / CHANGES, source / SCORES
     try:
@@ -143,7 +157,7 @@ def _release_notes(source: Path, export: Path) -> str:
         scores.parent.mkdir(parents=True, exist_ok=True)
         scores.write_text(json.dumps(records, indent=1) + "\n", encoding="utf-8", newline="\n")
         raise Refused(f"wrote the scores of {version} to {SCORES}; check them, commit and run again")
-    return release_notes.render(version, written, records, [*MODEL_FILES, *EXTRAS.values()])
+    return release_notes.render(version, written, records, [*MODEL_FILES, *EXTRAS.values()], onnx)
 
 
 def _check_cases(source: Path, export: Path) -> None:
@@ -195,13 +209,20 @@ def release(source: Path, target: Path, run: Path, dist: Path, force: bool = Fal
     files = _public_files(source)
     export = _check_model(run)
     _check_cases(source, export)
-    description = _release_notes(source, export)
-    going_out = {"config.json": (export / "config.json").read_bytes(), "release-notes.md": description.encode()}
-    _check_personal_details(source, files | going_out)
+    with tempfile.TemporaryDirectory() as work:
+        onnx_archive, onnx_scores = _build_onnx(source, run, Path(work))
+        with zipfile.ZipFile(onnx_archive) as packed:
+            onnx_files = packed.namelist()
+            onnx_cases = packed.read("cases.json")
+        description = _release_notes(source, export, (onnx_files, onnx_scores))
+        going_out = {"config.json": (export / "config.json").read_bytes(), "onnx/cases.json": onnx_cases,
+                     "release-notes.md": description.encode()}
+        _check_personal_details(source, files | going_out)
 
-    dist.mkdir(parents=True, exist_ok=True)
+        dist.mkdir(parents=True, exist_ok=True)
+        (dist / "release-notes.md").write_text(description, encoding="utf-8", newline="\n")
+        shutil.copyfile(onnx_archive, dist / onnx_archive.name)
     archive = dist / "model.zip"
-    (dist / "release-notes.md").write_text(description, encoding="utf-8", newline="\n")
     with zipfile.ZipFile(archive, "w", zipfile.ZIP_DEFLATED) as packed:
         for name in MODEL_FILES:
             packed.write(export / name, name)

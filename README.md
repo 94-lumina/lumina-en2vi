@@ -1,6 +1,6 @@
 # lumina-en2vi: small English to Vietnamese translation
 
-Status: 0.1.1
+Status: 0.1.2
 
 [Tiếng Việt](README.vi.md)
 
@@ -86,6 +86,18 @@ libraries with third-party bindings. Port `standalone.py`, then run your code ov
 [examples/cases.json](examples/cases.json). Each case has the input (`text`, `style`,
 `previous`), the `pieces` the model must be given (`null`: do not call it) and the final `output`.
 The pieces must match exactly; the output matches with the versions named in the file.
+
+## For apps that run ONNX
+`model.onnx.zip` on the same release page holds `encoder_model.onnx` and
+`decoder_model_merged.onnx` (int8, with a key/value cache), `spm.model`, `config.json` with the
+start, end and pad ids, and `cases.json` made with these files. The app prepares its input as
+above. Two things to get right in the decoding loop:
+
+- The pad id is also the decoder's first id and is not in `spm.model`: never decode it.
+- The cross-attention cache (`present.N.encoder.*`) comes out of the first step only. Keep that
+  one; from the second step on these outputs are empty.
+
+`envi.onnx_model.Net` is a working loop to follow.
 
 ## Training
 `uv sync --extra train --group data`, then see [data](docs/modules/data.md) and

@@ -73,3 +73,10 @@ def test_unchanged_weights_name_the_version_they_came_with():
 def test_a_missing_or_unfinished_section_is_refused(text):
     with pytest.raises(ValueError, match="0.3.0"):
         notes.section(text, "0.3.0")
+
+
+def test_an_onnx_archive_gets_its_own_part_before_the_upgrade_note():
+    onnx = (["encoder_model.onnx", "cases.json"], {"style_contrast": 53.2, "dialogue": 44.5})
+    text = notes.render("0.1.0", notes.section(CHANGES, "0.1.0"), {"0.1.0": record("a", 44.9)}, [], onnx)
+    assert ("## model.onnx.zip\n`encoder_model.onnx`, `cases.json`\n\n"
+            "int8 ONNX, chrF: dialogue 44.5, style contrast 53.2.\n\n## Upgrade") in text

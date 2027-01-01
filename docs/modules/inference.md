@@ -4,7 +4,8 @@ Status: approved 2026-12-27
 
 ## Export
 CTranslate2 with int8 weights. Release: model, tokenizer, model card, license, attribution.
-`.\envi release --repo FOLDER` fills a clone of the public repository and writes `dist/model.zip`;
+`.\envi release --repo FOLDER` fills a clone of the public repository and writes `dist/model.zip`
+and `dist/model.onnx.zip`;
 it commits nothing (steps: docs/ops/release.md). It refuses a checkpoint trained on anything but public data, an export older
 than its checkpoint, a model that does not reproduce `examples/cases.json`, uncommitted work, personal details, and a folder that is not the public
 repository. Blocks marked private in the documents are left out.
@@ -17,6 +18,11 @@ glossary and VTT files are not written yet.
 `uv sync` installs what translating needs (CTranslate2 and SentencePiece, no PyTorch).
 
 A line written all in capitals is put in sentence case first; the model reads capitals as noise.
+
+`python -m envi onnx` writes `dist/model.onnx.zip` (`envi.onnx_model`): fp32 graphs from optimum
+in a temporary environment with pinned versions, the output layer folded into a constant so the
+quantizer can reach it, int8 for MatMul and Gather, then cases made with the packed files.
+2027-01-01, dialogue / glossary / markup / style chrF: 44.5 / 47.5 / 61.1 / 53.2.
 
 ## API
 ```
