@@ -15,6 +15,12 @@ Checkpoints are resumable. Seeds and data versions are recorded per run.
 4. **Optional distillation.** If targets prove noisy, have the teacher re-translate part of the
    web English and train on that.
 
+## Backup
+`.\envi backup` zips into `backup/` what git does not hold and would be lost or costly to remake:
+synthetic data, tokenizer, web domain lists, baseline outputs, and the base and style models.
+Unpack at the repository root to restore. `--full` adds the checkpoints needed to resume a run,
+`--with-secrets` the local notes. Web files and datasets come back with `.\envi prepare`.
+
 ## Running
 Install with `uv sync --extra train --group data` (add `--group teacher` for the local teacher).
 A plain `uv sync` installs the translation runtime only and removes PyTorch again.

@@ -2,6 +2,7 @@
 /runs/
 /model/
 /dist/
+/backup/
 .venv/
 __pycache__/
 *.py[cod]

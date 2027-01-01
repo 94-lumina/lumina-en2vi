@@ -7,6 +7,7 @@ Usage: python -m envi train NAME [...]   a training run (see envi.train.run)
        python -m envi review [...]       the page for checking synthetic lines
        python -m envi translate [...]    translate a sentence or an SRT file
        python -m envi release [...]      the public files and the model archive
+       python -m envi backup [...]       zip the data and models that git does not hold
 """
 
 import importlib
@@ -25,6 +26,7 @@ COMMANDS = {
     "review": [("envi.review.__main__", None)],
     "translate": [("envi.translate_cli", None)],
     "release": [("envi.release", None)],
+    "backup": [("envi.backup", None)],
 }
 
 

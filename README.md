@@ -2,6 +2,8 @@
 
 Status: 0.1.0
 
+[Tiếng Việt](README.vi.md)
+
 A translation model trained from random weights, made for subtitles: games, films, and speech
 already turned into English text. It runs on the CPU, takes a speaking style, keeps placeholders
 and tags unchanged, and translates SRT files.
@@ -15,8 +17,9 @@ You need [uv](https://docs.astral.sh/uv/). It fetches Python 3.12 itself.
 
 1. `git clone https://github.com/94-lumina/lumina-en2vi`
 2. In its folder, run `uv sync`. This installs CTranslate2 and SentencePiece; no PyTorch, no GPU.
-3. Download `model.zip` from the Releases page and unpack it into a folder named `model`, so that
-   `model/model.bin` exists.
+3. Download [model.zip](https://github.com/94-lumina/lumina-en2vi/releases/latest/download/model.zip) (all versions:
+   [Releases](https://github.com/94-lumina/lumina-en2vi/releases)) and unpack it into a folder named `model` inside the repository, so
+   that `model/model.bin` exists.
 
 ## Translate
 Windows:
@@ -50,15 +53,30 @@ and the source is never overwritten.
 | `younger_to_male` | em / anh | a younger person to an older man |
 
 ## From Python
+Save this as `script.py` in the repository folder and run `uv run python script.py`:
 ```python
 from pathlib import Path
 
 from envi.translate import Translator
 
 translator = Translator(Path("model"))
-translator.translate_batch(["Press [E] to open the door."], ["neutral"])
+print(translator.translate_batch(["Press [E] to open the door."], ["neutral"]))
 ```
 A third argument gives each line up to two previous English lines as context.
+
+## Use the model without this code
+[examples/standalone.py](examples/standalone.py) is one file that needs only `model.zip` and
+`pip install ctranslate2 sentencepiece`. Run `python standalone.py model`, or copy it into your own
+program. Passing a plain sentence to the model does not work; the input must be:
+
+1. **Normalized:** Unicode NFC, straight quotes, `...`, long dashes as ` - `, single spaces. A line
+   all in capitals is put in sentence case.
+2. **Markup masked:** `{0}`, `%s`, `<i>`, `[E]` become `[1]`, `[2]`, ... and are put back after.
+3. **Pieces in this order**, at most 256, from `spm.model`:
+   `<style> earlier_line <sep> earlier_line <sep> current_line </s>`.
+   The style tag is always there; the two earlier English lines are optional.
+
+Decode the first hypothesis with the same `spm.model`.
 
 ## Training
 `uv sync --extra train --group data`, then see [data](docs/modules/data.md) and
