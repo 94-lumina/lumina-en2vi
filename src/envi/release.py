@@ -2,7 +2,7 @@
 
 Writes dist/model.zip, dist/model.onnx.zip and the release notes.
 
-Usage: python -m envi release --repo FOLDER [--run runs/public/styles4] [--force]
+Usage: python -m envi release --repo FOLDER [--run runs/public/styles5] [--force]
 
 Nothing is committed or pushed. All checks run before anything is written.
 """
@@ -117,13 +117,13 @@ def _version(source: Path) -> str:
 def _score(source: Path, export: Path) -> dict[str, float]:
     """chrF of this export on each test set, with the style of every line given."""
     from envi.eval import runner
-    from envi.eval.prompts import contexts
+    from envi.eval.exported import translate_rows
     from envi.translate import Translator
 
     translator = Translator(export, threads=4)
 
     def translate_set(rows):
-        return translator.translate_batch([r["english"] for r in rows], [r["style"] for r in rows], contexts(rows))
+        return translate_rows(translator, rows)
 
     with tempfile.TemporaryDirectory() as out:
         summary = runner.evaluate(translate_set, source / "testsets", Path(out))
@@ -237,7 +237,7 @@ def main(argv: list[str] | None = None) -> None:
         prog="envi release", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     parser.add_argument("--repo", type=Path, required=True, help="a clone of the public repository")
-    parser.add_argument("--run", type=Path, default=Path("runs/public/styles4"), help="the training run to release")
+    parser.add_argument("--run", type=Path, default=Path("runs/public/styles5"), help="the training run to release")
     parser.add_argument("--force", action="store_true", help="discard uncommitted changes in the public folder")
     args = parser.parse_args(argv)
     try:

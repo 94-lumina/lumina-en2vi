@@ -1,12 +1,12 @@
 # lumina-en2vi: small English to Vietnamese translation
 
-Status: 0.2.0
+Status: 0.3.0
 
 [Tiếng Việt](README.vi.md)
 
 A translation model trained from random weights, made for subtitles: games, films, and speech
-already turned into English text. It runs on the CPU, takes a speaking style, keeps placeholders
-and tags unchanged, and translates SRT files.
+already turned into English text. It runs on the CPU, takes a speaking style and a glossary, keeps
+placeholders and tags unchanged, and translates SRT files.
 
 The Python package and the command are called `envi`.
 
@@ -36,10 +36,23 @@ and the source is never overwritten.
 | Option | Meaning |
 |---|---|
 | `--style NAME` | speaking style, `neutral` by default; one style for a whole file |
+| `--glossary FILE` | terms to follow, see below |
 | `--beam N` | above 1: slower, often a bit better |
 | `--output PATH` | where to write the subtitle file |
 | `--model FOLDER` | another model folder |
 | `--threads N` | CPU threads |
+
+## Glossary
+A text file with one `English = Vietnamese` entry a line; lines starting with `#` are skipped.
+```
+Warden = Giám Ngục
+Iron Gate = Cổng Sắt
+```
+```
+.\envi translate movie.en.srt --style epic --glossary terms.txt
+```
+An entry matches whole words in any case, also with a final `s`, `es` or `'s`. The model usually
+follows it, not always: a warning names each term missing from a translation.
 
 ## Styles
 | Style | Vietnamese self / addressee | For |
@@ -62,7 +75,8 @@ from envi.translate import Translator
 translator = Translator(Path("model"))
 print(translator.translate_batch(["Press [E] to open the door."], ["neutral"]))
 ```
-A third argument gives each line up to two previous English lines as context.
+A third argument gives each line up to two previous English lines as context, and
+`glossary=[("Warden", "Giám Ngục")]` gives the terms to follow.
 
 ## Use the model without this code
 [examples/standalone.py](examples/standalone.py) is one file that needs only `model.zip` and
@@ -73,8 +87,9 @@ program. Passing a plain sentence to the model does not work; the input must be:
    all in capitals is put in sentence case.
 2. **Markup masked:** `{0}`, `%s`, `<i>`, `[E]` become `[1]`, `[2]`, ... and are put back after.
 3. **Pieces in this order**, at most 256, from `spm.model`:
-   `<style> earlier_line <sep> earlier_line <sep> current_line </s>`.
-   The style tag is always there; the two earlier English lines are optional.
+   `<style> <term> English = Vietnamese ... earlier_line <sep> earlier_line <sep> current_line </s>`.
+   The style tag is always there; the terms found in the current line (at most 128 pieces) and the
+   two earlier English lines are optional.
 
 Decode the first hypothesis with the same `spm.model`.
 
@@ -84,7 +99,7 @@ model.
 **Writing this in another language** (Rust, C#, C++, ...): CTranslate2 and SentencePiece are C++
 libraries with third-party bindings. Port `standalone.py`, then run your code over
 [examples/cases.json](examples/cases.json). Each case has the input (`text`, `style`,
-`previous`), the `pieces` the model must be given (`null`: do not call it) and the final `output`.
+`previous`, sometimes `glossary`), the `pieces` the model must be given (`null`: do not call it) and the final `output`.
 The pieces must match exactly; the output matches with the versions named in the file.
 
 ## For apps that run ONNX

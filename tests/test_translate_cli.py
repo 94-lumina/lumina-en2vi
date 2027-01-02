@@ -10,8 +10,9 @@ class FakeTranslator:
     def __init__(self, folder, threads=0):
         self.folder, self.threads = folder, threads
 
-    def translate_batch(self, texts, styles=None, previous=None, beam_size=1):
-        return [f"{(styles or ['neutral'])[0]}/{beam_size}: {text}" for text in texts]
+    def translate_batch(self, texts, styles=None, previous=None, beam_size=1, glossary=()):
+        terms = "".join(f" [{source}={target}]" for source, target in glossary)
+        return [f"{(styles or ['neutral'])[0]}/{beam_size}: {text}{terms}" for text in texts]
 
 
 @pytest.fixture(autouse=True)
@@ -85,8 +86,8 @@ def test_the_entry_point_knows_the_command(monkeypatch):
 @pytest.mark.parametrize(
     "folders, expected",
     [
-        (["model", "runs/public/styles4/ct2"], "model"),
-        (["runs/public/styles4/ct2"], "runs/public/styles4/ct2"),
+        (["model", "runs/public/styles5/ct2"], "model"),
+        (["runs/public/styles5/ct2"], "runs/public/styles5/ct2"),
         ([], "model"),
     ],
 )
@@ -95,3 +96,18 @@ def test_the_downloaded_model_folder_comes_before_a_local_run(tmp_path, folders,
     for folder in folders:
         (tmp_path / folder).mkdir(parents=True)
     assert translate_cli.default_model().as_posix() == expected
+
+
+def test_the_glossary_file_reaches_the_translator(tmp_path, capsys):
+    (tmp_path / "terms.txt").write_text("Warden = Người Canh Ải\n", encoding="utf-8")
+    main("Hi.", "--glossary", "terms.txt")
+    assert capsys.readouterr().out == "neutral/1: Hi. [Warden=Người Canh Ải]\n"
+
+
+@pytest.mark.parametrize("content", [None, "Warden\n"])
+def test_a_missing_or_bad_glossary_is_reported(tmp_path, capsys, content):
+    if content:
+        (tmp_path / "terms.txt").write_text(content, encoding="utf-8")
+    with pytest.raises(SystemExit):
+        main("Hi.", "--glossary", "terms.txt")
+    assert "terms.txt" in capsys.readouterr().err

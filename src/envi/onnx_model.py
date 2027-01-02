@@ -1,6 +1,6 @@
 """Build model.onnx.zip: int8 encoder and decoder, for apps that run ONNX.
 
-Usage: python -m envi onnx [--run runs/public/styles4]
+Usage: python -m envi onnx [--run runs/public/styles5]
 
 Writes dist/model.onnx.zip. The cases in it are made with the packed files themselves.
 """
@@ -19,6 +19,7 @@ from pathlib import Path
 import numpy as np
 import sentencepiece as spm
 
+from envi import glossary as glossaries
 from envi import inputs
 from envi.translate import Translator, soften_capitals
 
@@ -149,11 +150,14 @@ class OnnxTranslator(Translator):
         self._net = Net.load(folder)
         self._sp = spm.SentencePieceProcessor(model_file=str(folder / inputs.TOKENIZER_FILE))
 
-    def _run_model(self, texts, styles, previous, beam_size):
-        return [
-            self._sp.decode(self._net.generate(inputs.encode_source(self._sp, soften_capitals(text), style, before)))
+    def _run_model(self, texts, styles, previous, beam_size, glossary):
+        sources = [
+            inputs.encode_source(
+                self._sp, soften_capitals(text), style, before, glossary=glossaries.match(text, glossary)
+            )
             for text, style, before in zip(texts, styles, previous)
         ]
+        return [self._sp.decode(self._net.generate(source)) for source in sources]
 
 
 def make_cases(source: Path, folder: Path) -> dict:
@@ -167,8 +171,10 @@ def make_cases(source: Path, folder: Path) -> dict:
             self._net = Net.load(folder)
             self._sp = spm.SentencePieceProcessor(model_file=str(folder / inputs.TOKENIZER_FILE))
 
-        def _run(self, text, style, previous):
-            pieces = standalone.source_pieces(self._sp, standalone.soften_capitals(text), style, previous)
+        def _run(self, text, style, previous, glossary):
+            pieces = standalone.source_pieces(
+                self._sp, standalone.soften_capitals(text), style, previous, glossary
+            )
             ids = [self._sp.piece_to_id(piece) for piece in pieces]
             result = self._net.generate(ids)
             self.seen = {"pieces": pieces, "input_ids": ids, "output_ids": result}
@@ -178,8 +184,9 @@ def make_cases(source: Path, folder: Path) -> dict:
     model, cases = Model(), []
     for case in wanted["cases"]:
         model.seen = {"pieces": None, "input_ids": None, "output_ids": None}
-        output = model.translate(case["text"], case["style"], case["previous"])
-        cases.append({key: case[key] for key in ("text", "style", "previous")} | model.seen | {"output": output})
+        output = model.translate(case["text"], case["style"], case["previous"], case.get("glossary", ()))
+        given = {key: case[key] for key in ("text", "style", "previous", "glossary") if key in case}
+        cases.append(given | model.seen | {"output": output})
     return {
         "about": "Made with these ONNX files. 'pieces' and 'input_ids' must match exactly (null: do not "
                  "call the model). 'output_ids' are without the start and end ids, greedy decoding.",
@@ -200,12 +207,12 @@ def pack(source: Path, folder: Path, archive: Path) -> None:
 def score(source: Path, folder: Path) -> dict[str, float]:
     """chrF on each test set, with the style of every line given."""
     from envi.eval import runner
-    from envi.eval.prompts import contexts
+    from envi.eval.exported import translate_rows
 
     translator = OnnxTranslator(folder)
 
     def translate_set(rows):
-        return translator.translate_batch([r["english"] for r in rows], [r["style"] for r in rows], contexts(rows))
+        return translate_rows(translator, rows)
 
     with tempfile.TemporaryDirectory() as out:
         summary = runner.evaluate(translate_set, source / "testsets", Path(out))
@@ -244,7 +251,7 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
         prog="envi onnx", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("--run", type=Path, default=Path("runs/public/styles4"), help="the training run to export")
+    parser.add_argument("--run", type=Path, default=Path("runs/public/styles5"), help="the training run to export")
     args = parser.parse_args(argv)
     source, dist = Path.cwd(), Path.cwd() / "dist"
     with tempfile.TemporaryDirectory() as work:

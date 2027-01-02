@@ -3,7 +3,8 @@
     python make_cases.py FOLDER_OF_THE_UNPACKED_MODEL
 
 Only needed after a new model or a change to standalone.py. To add a case, give it "text",
-"style" and "previous", then run this.
+"style", "previous" and
+if wanted "glossary", then run this.
 """
 
 import json
@@ -32,9 +33,9 @@ def run(folder, cases):
         filled = []
         for case in cases:
             sent.clear()
-            output = model.translate(case["text"], case["style"], case["previous"])
+            output = model.translate(case["text"], case["style"], case["previous"], case.get("glossary", ()))
             filled.append(
-                {key: case[key] for key in ("text", "style", "previous")}
+                {key: case[key] for key in ("text", "style", "previous", "glossary") if key in case}
                 | {"pieces": sent[0] if sent else None, "output": output}
             )
         return filled

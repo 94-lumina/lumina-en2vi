@@ -1,9 +1,10 @@
 """The training set of the dialogue and style stage.
 
-Usage: python -I -m envi.data.styles [--repeat 4] [--web-ratio 1] [--augment 0.2]
+Usage: python -I -m envi.data.styles [--repeat 4] [--web-ratio 1] [--augment 0.2] [--hints 0.05]
 Takes every synthetic and translated line several times and a random share of the web lines of the public
 dataset, and writes data/dataset/public-styles/. The base dataset is only read.
-A share of the training lines is written with other casing or without the final period.
+A share of the training lines is written with other casing or without the final period, and a
+share carries term hints (see hints.py).
 """
 
 import argparse
@@ -13,6 +14,7 @@ from collections import Counter
 from pathlib import Path
 
 from envi.data import build as corpus
+from envi.data import hints
 from envi.data.web import test_set_keys
 
 WEB_SOURCE = "finetranslations"
@@ -61,6 +63,7 @@ def build_styles(
     synthetic: list[list[Path]], base_dir: Path, out_dir: Path, tier: str, exclude: set[str],
     repeat: int = 4, web_ratio: float = 1.0, valid_pairs: int = corpus.VALID_PAIRS, seed: int = 1,
     workers: int = 1, augment_share: float = 0.0, extra: list[Path] = (),
+    hint_share: float = 0.0, held_terms: set[str] = frozenset(),
 ) -> dict:
     """Write the fine-tuning set.
 
@@ -73,11 +76,13 @@ def build_styles(
     lines = (own / "train.jsonl").read_text(encoding="utf-8").splitlines()
     held = [json.loads(line) for line in (own / "valid.jsonl").read_text(encoding="utf-8").splitlines()]
     held_keys = {corpus._pair_key(record) for record in held}
+    translated: list[str] = []
     if extra:
         # Lines collected one by one to fill gaps: a validation share would take them all.
         added = out_dir / "extra"
         corpus.build([list(extra)], added, tier, exclude, 0, workers)
-        lines += (added / "train.jsonl").read_text(encoding="utf-8").splitlines()
+        translated = (added / "train.jsonl").read_text(encoding="utf-8").splitlines()
+        lines += translated
 
     sources, styles = Counter(), Counter()
 
@@ -94,12 +99,25 @@ def build_styles(
             record = augment(record, rng)
         handle.write(json.dumps(record, ensure_ascii=False) + "\n")
 
+    pool, hint_chance, hinted = None, 0.0, 0
+    hint_rng = random.Random(seed + 1)
+    if hint_share:
+        pool = hints.Pool.build(map(json.loads, translated), map(json.loads, lines), held_terms)
+        candidates = sum(bool(hints.slots(json.loads(line), pool)) for line in lines)
+        # Only synthetic lines are hinted; the share counts the web lines beside them too.
+        wanted = hint_share * len(lines) * (1 + web_ratio)
+        hint_chance = min(wanted / candidates, 1.0) if candidates else 0.0
+
     temporary = out_dir / "train.tmp"
     with temporary.open("w", encoding="utf-8", newline="\n") as handle:
         for line in lines:
             record = json.loads(line)
             for _ in range(repeat):
-                write(handle, record)
+                made = None
+                if hint_rng.random() < hint_chance:
+                    made = hints.add(record, pool, hint_rng)
+                hinted += made is not None
+                write(handle, made or record)
             count(record, repeat)
         for record in _web(base_dir / "train.jsonl", share, held_keys, seed):
             write(handle, record)
@@ -112,6 +130,7 @@ def build_styles(
     )
     stats = {
         "tier": tier, "train": sum(sources.values()), "valid": len(held), "repeat": repeat, "web_ratio": web_ratio, "augment": augment_share,
+        "hinted": hinted,
         "train_source": dict(sources), "train_style": dict(styles),
         "valid_source": dict(Counter(record["source"] for record in held)),
     }
@@ -124,6 +143,7 @@ def main() -> None:
     parser.add_argument("--repeat", type=int, default=4, help="times each synthetic line is used")
     parser.add_argument("--web-ratio", type=float, default=1.0, help="web lines per synthetic line used")
     parser.add_argument("--augment", type=float, default=0.2, help="share of training lines written another way")
+    parser.add_argument("--hints", type=float, default=0.05, help="share of training lines with term hints")
     args = parser.parse_args()
 
     base = Path("data/dataset/public")
@@ -134,6 +154,7 @@ def main() -> None:
         [[path] for path in SYNTHETIC], base, Path("data/dataset/public-styles"), "public",
         test_set_keys(Path("testsets")), args.repeat, args.web_ratio, workers=len(SYNTHETIC),
         augment_share=args.augment, extra=extra,
+        hint_share=args.hints, held_terms=hints.held_terms(Path("testsets")),
     )
     print(json.dumps(stats, ensure_ascii=False, indent=1))
 

@@ -118,3 +118,21 @@ def test_translated_lines_are_all_trained_on_and_none_held_out(tmp_path):
     train, valid, stats = build(tmp_path, extra=[extra])
     assert stats["train_source"]["tatoeba"] == 18
     assert not [r for r in valid if r["source"] == "tatoeba"]
+
+
+def test_a_share_of_lines_carries_term_hints(tmp_path):
+    names = write(tmp_path / "named.jsonl", [
+        record(f"n{i}", 0, f"I asked Victor {i}.", f"Tôi đã hỏi Victor {i}.", "rough", "named") for i in range(40)
+    ])
+    words = write(tmp_path / "words.jsonl", [record("w", 0, "Sword", "Thanh kiếm", source="words")])
+    styles.build_styles(
+        [[names]], base_dataset(tmp_path), tmp_path / "out", "public", set(), repeat=2, valid_pairs=2,
+        extra=[words], hint_share=0.25,
+    )
+    train = read(tmp_path / "out" / "train.jsonl")
+    hinted = [r for r in train if "terms" in r]
+    assert 0.1 < len(hinted) / len(train) < 0.4
+    assert all(en in r["en"] and vi.lower() in r["vi"].lower() for r in hinted for en, vi in r["terms"])
+    assert read(tmp_path / "out" / "valid.jsonl") and not any("terms" in r for r in read(tmp_path / "out" / "valid.jsonl"))
+    stats = json.loads((tmp_path / "out" / "stats.json").read_text(encoding="utf-8"))
+    assert stats["hinted"] == len(hinted)

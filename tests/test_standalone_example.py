@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from envi import inputs
+from envi import glossary, inputs
 from envi.data.normalize import normalize
 from envi.translate import soften_capitals
 
@@ -39,6 +39,24 @@ def test_the_model_gets_the_same_pieces(sp, text, style, previous):
     assert standalone.source_pieces(sp, text, style, previous) == expected
 
 
+@pytest.mark.parametrize(
+    "text",
+    ["The Wardens guard the Iron Gate.", "gate, GATE and the king's sword.", "Nothing here.", "The iron\u2019s hot."],
+)
+def test_the_model_gets_the_same_hints(sp, text):
+    terms = [("gate", "cổng"), ("Iron Gate", "Cổng Sắt"), ("warden", "cai ngục"), ("king", "vua"), ("iron", "sắt")]
+    matched = glossary.match(text, terms)
+    expected = [sp.id_to_piece(i) for i in inputs.encode_source(sp, text, "epic", ["We."], glossary=matched)]
+    assert standalone.source_pieces(sp, text, "epic", ["We."], terms) == expected
+
+
+def test_hints_stop_at_their_limit(sp):
+    terms = [(word, "cổng " * 30) for word in ("gate", "king", "sword", "water")]
+    text = "gate king sword water " * 30
+    expected = inputs.encode_source(sp, text, "neutral", ["We."], glossary=glossary.match(text, terms))
+    assert standalone.source_pieces(sp, text, "neutral", ["We."], terms) == [sp.id_to_piece(i) for i in expected]
+
+
 def test_tokens_are_hidden_from_the_model_and_put_back():
     masked, tokens = standalone.mask(r"Press <b>[Q]</b> to get {0}.")
     assert masked == "Press [1][2][3] to get [4]."
@@ -50,7 +68,7 @@ class FakeModel(standalone.Model):
     def __init__(self, reply):
         self.reply, self.sent = reply, []
 
-    def _run(self, text, style, previous):
+    def _run(self, text, style, previous, glossary):
         self.sent.append((text, list(previous)))
         return self.reply
 

@@ -30,7 +30,7 @@ A plain `uv sync` installs the translation runtime only and removes PyTorch agai
 settings saved in `run.json`; an argument given again replaces the saved one. `envi.cmd` is the
 Windows shortcut for `python -m envi`, which also has `prepare` (web files, dataset and tokens for
 the public build) and `review`. Do not prepare while a run is unfinished: it replaces the dataset
-the run reads. Term hints are not trained yet.
+the run reads. Term hints are in the style dataset since 2027-01-02 (data.md).
 - `--neutral-styles` reads every line as neutral; use it for the base stage. Without it the base run
   learned from web lines tagged `formal` that any other tag means sales boilerplate, and lines with a
   style tag came out as that text. Styles are taught in stage 3.

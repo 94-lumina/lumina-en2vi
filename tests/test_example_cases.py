@@ -28,6 +28,7 @@ def test_the_cases_reach_every_rule():
     assert any(case["text"].isupper() for case in CASES)
     assert any(len(case["previous"]) > 2 for case in CASES)
     assert any(case["pieces"] is None for case in CASES)
+    assert any(case["pieces"] and "<term>" in case["pieces"] for case in CASES)
     # A long context: the oldest line must be dropped to stay within the limit.
     assert any(
         case["pieces"] and case["pieces"].count("<sep>") < min(len(case["previous"]), 2) for case in CASES

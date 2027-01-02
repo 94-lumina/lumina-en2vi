@@ -1,5 +1,6 @@
 """Translate with an exported model."""
 
+import logging
 import re
 from collections.abc import Sequence
 from pathlib import Path
@@ -7,8 +8,11 @@ from pathlib import Path
 import ctranslate2
 import sentencepiece as spm
 
+from envi import glossary as glossaries
 from envi import inputs
 from envi.markup import PROTECTED, translate_keeping_tokens
+
+logger = logging.getLogger(__name__)
 
 
 def soften_capitals(text: str) -> str:
@@ -32,15 +36,24 @@ class Translator:
         styles: Sequence[str] | None = None,
         previous: Sequence[Sequence[str]] | None = None,
         beam_size: int = 1,
+        glossary: Sequence[tuple[str, str]] = (),
     ) -> list[str]:
-        """Translate lines; placeholders and tags come out unchanged."""
+        """Translate lines; placeholders and tags come out unchanged.
+
+        Entries of `glossary` found in a line are passed to the model as term hints.
+        """
 
         def model(lines, line_styles, contexts):
-            return self._run_model(lines, line_styles, contexts, beam_size)
+            return self._run_model(lines, line_styles, contexts, beam_size, glossary)
 
-        return translate_keeping_tokens(
+        outputs = translate_keeping_tokens(
             texts, styles or ["neutral"] * len(texts), previous or [()] * len(texts), model
         )
+        for text, output in zip(texts, outputs):
+            wanted = glossaries.match(PROTECTED.sub(" ", text), glossary)
+            for target in glossaries.missing(output, wanted):
+                logger.warning("glossary term %r missing from the translation of: %s", target, text)
+        return outputs
 
     def _run_model(
         self,
@@ -48,9 +61,16 @@ class Translator:
         styles: Sequence[str],
         previous: Sequence[Sequence[str]],
         beam_size: int,
+        glossary: Sequence[tuple[str, str]],
     ) -> list[str]:
         sources = [
-            [self._sp.id_to_piece(i) for i in inputs.encode_source(self._sp, soften_capitals(text), style, context)]
+            [
+                self._sp.id_to_piece(i)
+                for i in inputs.encode_source(
+                    self._sp, soften_capitals(text), style, context,
+                    glossary=glossaries.match(text, glossary),
+                )
+            ]
             for text, style, context in zip(texts, styles, previous)
         ]
         if not sources:

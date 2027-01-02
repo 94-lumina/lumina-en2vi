@@ -21,9 +21,9 @@ from envi.data.tokenizer import STYLES
 CONTEXT_DROP = 0.5
 # Examples are sorted by length within pools this large, so batches carry little padding.
 POOL = 20_000
-# Columns of an index row. The parts follow each other from OFFSET: previous lines, current, target.
-OFFSET, PREVIOUS_FIRST, PREVIOUS_SECOND, CURRENT, TARGET, STYLE, CONTEXT = range(7)
-COLUMNS = 7
+# Columns of an index row. The parts follow each other from OFFSET: hints, previous lines, current, target.
+OFFSET, PREVIOUS_FIRST, PREVIOUS_SECOND, CURRENT, TARGET, STYLE, CONTEXT, HINTS = range(8)
+COLUMNS = 8
 
 
 @dataclass(frozen=True, slots=True)
@@ -32,6 +32,7 @@ class Example:
     previous: tuple[Sequence[int], ...]
     current: Sequence[int]
     target: Sequence[int]
+    hints: Sequence[int] = ()
 
 
 class Dataset:
@@ -44,13 +45,15 @@ class Dataset:
     def __getitem__(self, key):
         if isinstance(key, slice):
             return Dataset(self.tokens, self.index[key])
-        offset, first, second, current, target, style, context = map(int, self.index[key])
+        offset, first, second, current, target, style, context, hinted = map(int, self.index[key])
+        hints = self.tokens[offset : offset + hinted]
+        offset += hinted
         lengths = (first, second)[:context]
         parts = []
         for length in (*lengths, current, target):
             parts.append(self.tokens[offset : offset + length])
             offset += length
-        return Example(STYLES[style], tuple(parts[:context]), parts[-2], parts[-1])
+        return Example(STYLES[style], tuple(parts[:context]), parts[-2], parts[-1], hints)
 
 
 def encode_record(record: dict, sp: spm.SentencePieceProcessor, tier: str) -> tuple[list[int], list[int]]:
@@ -60,9 +63,10 @@ def encode_record(record: dict, sp: spm.SentencePieceProcessor, tier: str) -> tu
     previous = [inputs.encode_text(sp, text) for text in record["prev"][-inputs.CONTEXT_LINES :]]
     current = inputs.encode_text(sp, record["en"])
     target = inputs.encode_target(sp, record["vi"])
+    hints = inputs.encode_hints(sp, record.get("terms", ()))
     lengths = [len(line) for line in previous] + [0] * (inputs.CONTEXT_LINES - len(previous))
-    row = [0, *lengths, len(current), len(target), STYLES.index(record["style"]), len(previous)]
-    return [i for line in (*previous, current, target) for i in line], row
+    row = [0, *lengths, len(current), len(target), STYLES.index(record["style"]), len(previous), len(hints)]
+    return [i for line in (hints, *previous, current, target) for i in line], row
 
 
 def _sample(path: Path, pairs: int | None, sources: dict[str, int] | None) -> Iterator[dict]:
@@ -122,7 +126,7 @@ def plan(
     context = index[:, CONTEXT]
     keep = (context > 0) & (rng.random(len(index)) >= drop)
     previous = index[:, PREVIOUS_FIRST] + index[:, PREVIOUS_SECOND] + context
-    source = np.minimum(index[:, CURRENT] + 2 + keep * previous, inputs.MAX_TOKENS)
+    source = np.minimum(index[:, CURRENT] + 2 + index[:, HINTS] + keep * previous, inputs.MAX_TOKENS)
     target = index[:, TARGET]
 
     order = rng.permutation(len(index))
@@ -155,7 +159,9 @@ def collate(
     for number, keep in batch:
         example = examples[number]
         previous = [line.tolist() for line in example.previous] if keep else []
-        sources.append(inputs.assemble(sp, "neutral" if neutral else example.style, previous, example.current.tolist()))
+        style = "neutral" if neutral else example.style
+        current, hints = example.current.tolist(), [int(i) for i in example.hints]
+        sources.append(inputs.assemble(sp, style, previous, current, hints=hints))
         targets.append(example.target.tolist())
     source = pad_rows(sources, pad)
     return source, (source != pad).long(), pad_rows(targets, pad)

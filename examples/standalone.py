@@ -17,6 +17,7 @@ import sentencepiece as spm
 
 STYLES = ["neutral", "casual", "formal", "rough", "epic", "older_male", "younger_to_male"]
 MAX_TOKENS = 256
+HINT_TOKENS = 128
 
 _PUNCTUATION = str.maketrans({"“": '"', "”": '"', "‘": "'", "’": "'", "…": "...", "\u200b": "", "\ufeff": ""})
 _DASH = re.compile(r"\s*(?:[\u2013\u2014]+|(?<=\S)-{2,}|-{2,}(?!\S))\s*")
@@ -49,17 +50,44 @@ def soften_capitals(text):
     return re.sub(r"[^\W\d_]", lambda letter: letter.group().upper(), text, count=1)
 
 
-def source_pieces(sp, text, style="neutral", previous=()):
-    """<style> earlier_line <sep> earlier_line <sep> current_line </s>, at most 256 pieces."""
+def match_glossary(text, glossary):
+    """The (source, target) terms found in the line as whole words, longest first, in line order."""
+    text = normalize(text)
+    taken, found = [], []
+    for source, target in sorted(glossary, key=lambda pair: len(pair[0]), reverse=True):
+        words = r"\s+".join(map(re.escape, normalize(source).split()))
+        for hit in re.finditer(rf"(?<!\w){words}(?:es|s|'s)?(?!\w)", text, re.IGNORECASE):
+            if any(hit.start() < end and start < hit.end() for start, end in taken):
+                continue
+            taken.append(hit.span())
+            if (source, target) not in [pair for _, pair in found]:
+                found.append((hit.start(), (source, target)))
+    return [pair for _, pair in sorted(found)]
+
+
+def hint_pieces(sp, terms):
+    """One <term> source = target for each entry, whole entries only."""
+    block = []
+    for source, target in terms:
+        pieces = ["<term>", *sp.encode(normalize(f"{source} = {target}"), out_type=str)]
+        if len(block) + len(pieces) > HINT_TOKENS:
+            break
+        block += pieces
+    return block
+
+
+def source_pieces(sp, text, style="neutral", previous=(), glossary=()):
+    """<style> hints earlier_line <sep> earlier_line <sep> current_line </s>, at most 256 pieces."""
     if style not in STYLES:
         raise ValueError(f"unknown style: {style}")
     current = sp.encode(normalize(text), out_type=str)
     earlier = [sp.encode(normalize(line), out_type=str) for line in list(previous)[-2:]]
-    room = MAX_TOKENS - 2
+    hints = hint_pieces(sp, match_glossary(text, glossary))
+    room = MAX_TOKENS - 2 - len(hints)
     while earlier and sum(len(line) + 1 for line in earlier) + len(current) > room:
         earlier.pop(0)
     body = [piece for line in earlier for piece in (*line, "<sep>")] + current[:room]
-    return [f"<{style}>", *body, sp.id_to_piece(sp.eos_id())]
+    return [f"<{style}>", *hints, *body, sp.id_to_piece(sp.eos_id())]
 
 
 def mask(text):
@@ -93,13 +121,15 @@ class Model:
         self._translator = ctranslate2.Translator(str(folder), device="cpu", compute_type="int8")
         self._sp = spm.SentencePieceProcessor(model_file=str(Path(folder) / "spm.model"))
 
-    def _run(self, text, style, previous):
-        pieces = source_pieces(self._sp, soften_capitals(text), style, previous)
+    def _run(self, text, style, previous, glossary):
+        pieces = source_pieces(self._sp, soften_capitals(text), style, previous, glossary)
         result = self._translator.translate_batch([pieces], beam_size=1, max_decoding_length=MAX_TOKENS)  # 4: slower, often better
         return self._sp.decode(result[0].hypotheses[0])
 
-    def translate(self, text, style="neutral", previous=()):
-        """One line. `previous` holds up to two earlier English lines of the same scene."""
+    def translate(self, text, style="neutral", previous=(), glossary=()):
+        """One line. `previous` holds up to two earlier English lines of the same scene,
+        `glossary` (English, Vietnamese) terms to follow.
+        """
         if not any(character.isalpha() for character in TOKEN.sub("", text)):
             return text
         prefix, suffix = "", ""
@@ -109,7 +139,7 @@ class Model:
         ):
             prefix, text, suffix = prefix + wrapped[1], wrapped[3], wrapped[4] + suffix
         masked, tokens = mask(text)
-        output = self._run(masked, style, [TOKEN.sub("", line) for line in previous])
+        output = self._run(masked, style, [TOKEN.sub("", line) for line in previous], glossary)
         if tokens:
             output = unmask(output, tokens)
             if output is None:
@@ -126,6 +156,7 @@ def main():
     print(model.translate("Come with me, I'll show you the way.", style="epic"))
     print(model.translate("I gave it to your brother.", style="casual", previous=["Where is the key?"]))
     print(model.translate("Press <b>[E]</b> to open the door."))
+    print(model.translate("The Warden is waiting.", glossary=[("Warden", "Giám Ngục")]))
 
 
 if __name__ == "__main__":

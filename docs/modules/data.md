@@ -164,16 +164,20 @@ synthetic data. Other kinship pairs are picked from context when possible.
 Possible later styles: polite to elders, gamer slang, wuxia, southern dialect.
 
 ## Glossary data
-Design of 2027-01-02, not built yet. `styles` adds term hints (see model.md) to synthetic lines,
-from data already there.
+`styles` adds term hints (see model.md) to synthetic and gap lines, from data already there
+(`envi.data.hints`).
 - A slot is a capitalised name found in both the English and the Vietnamese, or a short word
   pair from the translated lines whose two sides are both found in a line.
-- Most hinted copies swap the slot on both sides for another pair from the same pool, so the
-  model has to follow the hint. The rest keep it, including names that stay English.
-- One or two hints a line. About 5% of training lines carry hints.
+- Most hinted copies swap the slot on both sides for another term, so the model has to follow
+  the hint. The rest keep it. Names are only put where a name stood.
+- Adjectives are left out of the word pairs. Two words are often joined into a new term, head
+  first in Vietnamese ("Dragon Crown" = "Vương miện Rồng"), for about 14,000 distinct terms.
+- One or two hints a line. `--hints` (default 0.05) is the share of training lines with hints.
 - The source and target terms of `testsets/glossary.csv` and the held-out probe terms are never
   used, so the scores measure unseen terms.
 - Goal: glossary term accuracy from 29% to at least 80%, with no set losing over 1 chrF.
+  `styles5` (2027-01-02) reached 86%; markup fell from 64.5 to 62.2, past that limit, and the
+  owner chose to release it.
 
 ## Augmentation
 `styles` writes a share of its training lines another way (`--augment`, default 0.2): English and

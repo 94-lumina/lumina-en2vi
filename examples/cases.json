@@ -1,6 +1,6 @@
 {
  "about": "Check a port of standalone.py against these. 'pieces' must match exactly; 'output' matches with the versions in 'made_with' and may differ slightly on another CPU.",
- "model": "0.2.0",
+ "model": "0.3.0",
  "settings": {
   "compute_type": "int8",
   "beam_size": 1,
@@ -64,7 +64,7 @@
     ".",
     "</s>"
    ],
-   "output": "Mời ông ngồi vào ghế trong lúc chúng tôi xem xét yêu cầu của ông."
+   "output": "Mời bà ngồi xem xét yêu cầu của bà."
   },
   {
    "text": "Get out of my sight before I lose my temper.",
@@ -381,7 +381,7 @@
     ".",
     "</s>"
    ],
-   "output": "Rồi chúng tôi tìm chỗ trú."
+   "output": "Rồi chúng tôi tìm được chỗ trú."
   },
   {
    "text": "Fine—keep the money.",
@@ -431,7 +431,7 @@
     ".",
     "</s>"
    ],
-   "output": "Nhìn này - tôi có thể giải thích."
+   "output": "Nhìn kìa - tôi có thể giải thích."
   },
   {
    "text": "—No, wait!",
@@ -465,7 +465,7 @@
     "...",
     "</s>"
    ],
-   "output": "\"Nói xong rồi,\" anh nói..."
+   "output": "\"Kết thúc rồi,\" anh nói..."
   },
   {
    "text": "  Too   many    spaces here. ",
@@ -496,7 +496,7 @@
     "!",
     "</s>"
    ],
-   "output": "Rời khỏi đây ngay!"
+   "output": "Ra khỏi đây ngay!"
   },
   {
    "text": "<i>Three years later</i>",
@@ -574,7 +574,7 @@
     ".",
     "</s>"
    ],
-   "output": "Bạn lưu tiến độ của mình không?\\nDữ liệu chưa lưu sẽ bị mất."
+   "output": "Bạn có cứu được tiến độ của mình không?\\nDữ liệu chưa lưu sẽ bị mất."
   },
   {
    "text": "1990",
@@ -589,6 +589,49 @@
    "previous": [],
    "pieces": null,
    "output": "<i>...</i>"
+  },
+  {
+   "text": "The Wardens are waiting at the Iron Gate.",
+   "style": "epic",
+   "previous": [],
+   "glossary": [
+    [
+     "Warden",
+     "Giám Ngục"
+    ],
+    [
+     "Iron Gate",
+     "Cổng Sắt"
+    ]
+   ],
+   "pieces": [
+    "<epic>",
+    "<term>",
+    "▁Ward",
+    "en",
+    "▁=",
+    "▁Giám",
+    "▁Ng",
+    "ục",
+    "<term>",
+    "▁Iron",
+    "▁Gate",
+    "▁=",
+    "▁Cổng",
+    "▁Sắt",
+    "▁The",
+    "▁Ward",
+    "ens",
+    "▁are",
+    "▁waiting",
+    "▁at",
+    "▁the",
+    "▁Iron",
+    "▁Gate",
+    ".",
+    "</s>"
+   ],
+   "output": "Các quan Ngục đang chờ ở Cổng Sắt."
   }
  ],
  "made_with": {

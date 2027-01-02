@@ -48,7 +48,8 @@ lines.
 The user supplies `source = target` entries. Matching entries are passed as term hints. If a
 requested target is missing from the output, a warning is reported.
 
-Not built yet. `.\envi translate --glossary FILE` reads one entry a line. An entry matches whole
+`.\envi translate --glossary FILE` reads one entry a line; only a model trained with term
+hints (0.3.0 and later) follows them. An entry matches whole
 words of the current line, ignoring case and a final `s`, `es` or `'s`, longest first. Hints are
 kept when context is dropped. Evaluation passes each glossary row's terms to the model.
 

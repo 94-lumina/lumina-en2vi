@@ -1,11 +1,11 @@
 # lumina-en2vi: model nhỏ dịch tiếng Anh sang tiếng Việt
 
-Status: 0.2.0
+Status: 0.3.0
 
 [English](README.md)
 
 Model dịch được train từ đầu, dành cho phụ đề: game, phim, và lời nói tiếng Anh đã chuyển thành
-chữ. Chạy trên CPU, chọn được phong cách xưng hô, giữ nguyên các ký hiệu như `{0}` và `<i>`, và
+chữ. Chạy trên CPU, chọn được phong cách xưng hô, theo được bảng thuật ngữ, giữ nguyên các ký hiệu như `{0}` và `<i>`, và
 dịch được file SRT.
 
 Đây là model nhỏ nên còn dịch sai. Xem điểm số và hạn chế trong [MODEL_CARD.md](MODEL_CARD.md)
@@ -38,10 +38,23 @@ không bao giờ bị ghi đè.
 | Tùy chọn | Ý nghĩa |
 |---|---|
 | `--style TÊN` | phong cách, mặc định `neutral`; áp dụng cho cả file |
+| `--glossary FILE` | bảng thuật ngữ, xem bên dưới |
 | `--beam N` | lớn hơn 1: chậm hơn, thường hay hơn một chút |
 | `--output ĐƯỜNG_DẪN` | nơi ghi file phụ đề |
 | `--model THƯ_MỤC` | thư mục model khác |
 | `--threads N` | số luồng CPU |
+
+## Bảng thuật ngữ
+File văn bản, mỗi dòng một mục `tiếng Anh = tiếng Việt`; dòng bắt đầu bằng `#` được bỏ qua.
+```
+Warden = Giám Ngục
+Iron Gate = Cổng Sắt
+```
+```
+.\envi translate movie.en.srt --style epic --glossary terms.txt
+```
+Một mục khớp cả từ, không phân biệt hoa thường, kể cả khi có `s`, `es` hoặc `'s` ở cuối. Model
+thường làm theo nhưng không phải lúc nào cũng vậy: lệnh sẽ cảnh báo từng thuật ngữ bị thiếu.
 
 ## Phong cách
 | Phong cách | Tự xưng / gọi người nghe | Dùng cho |

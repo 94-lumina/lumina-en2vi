@@ -25,6 +25,7 @@ def _describe(train: Path, tokenizer: Path, tier: str) -> dict:
     status = train.stat()
     return {
         "tier": tier,
+        "columns": data.COLUMNS,
         "train_bytes": status.st_size,
         "train_changed": status.st_mtime_ns,
         "tokenizer": hashlib.sha1(tokenizer.read_bytes()).hexdigest(),

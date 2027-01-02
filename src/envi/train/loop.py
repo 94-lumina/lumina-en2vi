@@ -131,7 +131,8 @@ def validation_chrf(net, examples, sp, config: Config) -> float:
         example = examples[number]
         previous = [line.tolist() for line in example.previous]
         style = "neutral" if config.neutral_styles else example.style
-        sources.append(inputs.assemble(sp, style, previous, example.current.tolist()))
+        hints = [int(i) for i in example.hints]
+        sources.append(inputs.assemble(sp, style, previous, example.current.tolist(), hints=hints))
         references.append(sp.decode(example.target.tolist()))
     device = next(net.parameters()).device
     net.eval()

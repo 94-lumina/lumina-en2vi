@@ -2,17 +2,19 @@
 
 Usage: python -m envi translate "Come with me." [--style casual]
        python -m envi translate movie.en.srt [--output movie.vi.srt] [--force]
+       --glossary FILE takes one "source = target" entry a line.
 """
 
 import argparse
 from pathlib import Path
 
+from envi import glossary
 from envi.data.tokenizer import STYLES
 from envi.subtitles import parse_srt, render_srt, translate_cues
 from envi.translate import Translator
 
 # Where a downloaded release is unpacked, then where a local fine-tune run exports to.
-MODEL_FOLDERS = (Path("model"), Path("runs/public/styles4/ct2"))
+MODEL_FOLDERS = (Path("model"), Path("runs/public/styles5/ct2"))
 
 
 def default_model() -> Path:
@@ -44,6 +46,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("input", help="a sentence, or the path of an .srt file")
     parser.add_argument("--style", choices=STYLES, default="neutral")
     parser.add_argument("--model", type=Path, default=default_model(), help="exported model folder")
+    parser.add_argument("--glossary", type=Path, help="file of `source = target` terms")
     parser.add_argument("--output", type=Path, help="default: NAME.vi.srt beside the source")
     parser.add_argument("--force", action="store_true", help="replace an existing output file")
     parser.add_argument("--beam", type=int, default=1, help="more than 1: slower, often a bit better")
@@ -67,10 +70,15 @@ def main(argv: list[str] | None = None) -> None:
     if not args.model.is_dir():
         parser.error(f"no model in {args.model}; download a release and unpack it there (see README.md)")
 
+    try:
+        terms = glossary.load(args.glossary) if args.glossary else []
+    except (OSError, ValueError) as error:
+        parser.error(f"{args.glossary}: {error}")
+
     translator = Translator(args.model, threads=args.threads)
 
     def translate(texts, styles, previous):
-        return translator.translate_batch(texts, styles, previous, beam_size=args.beam)
+        return translator.translate_batch(texts, styles, previous, beam_size=args.beam, glossary=terms)
 
     if not source:
         print(translate([args.input], [args.style], [()])[0])

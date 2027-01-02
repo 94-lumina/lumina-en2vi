@@ -1,20 +1,20 @@
-# Model card: lumina-en2vi 0.2.0
+# Model card: lumina-en2vi 0.3.0
 
-Status: 0.2.0
+Status: 0.3.0
 
 ## Model
-- Task: English to Vietnamese, one line at a time, with a style tag and up to two previous
-  English lines.
+- Task: English to Vietnamese, one line at a time, with a style tag, up to two previous
+  English lines and optional glossary terms.
 - Architecture: MarianMT encoder-decoder, 8 / 4 layers, width 640, about 87 million parameters,
   trained from random weights.
 - Tokenizer: SentencePiece, 32,000 pieces.
 - Release formats: CTranslate2 int8, about 85 MB (`model.zip`), and ONNX int8, about 130 MB
-  (`model.onnx.zip`); CPU. ONNX scores within 0.6 chrF of the table below on every set and is
+  (`model.onnx.zip`); CPU. ONNX scores within 0.8 chrF of the table below on every set and is
   about 1.5 times slower.
 - License: Apache-2.0.
 
-0.2.0 has new weights: the same base, with the style stage trained again on more data. 0.1.1 and
-0.1.2 had the same weights as 0.1.0.
+0.3.0 has new weights: the same base, with the style stage trained again to follow glossary
+terms.
 
 ## Intended use
 Game and film subtitles and near real-time captions. Not for legal, medical, or other text where
@@ -34,6 +34,8 @@ a wrong translation can do harm. It translates one way only.
   Tatoeba, Open English WordNet, Common Voice, public-domain books, or DeepSeek; DeepSeek wrote
   the Vietnamese. About a fifth of the training lines are also written in lower case, without a
   final period, or capitalised like a name.
+- **Term hints:** about 5% of the training lines name one or two of their terms, mostly with the
+  term swapped for another on both sides.
 - Sources and licenses: [NOTICE](NOTICE).
 
 ## Scores
@@ -42,20 +44,25 @@ glossary, 100 markup lines), written for this project.
 
 | Test set | lumina-en2vi, style given | lumina-en2vi, `neutral` only | OPUS-MT en-vi |
 |---|---|---|---|
-| Dialogue | 44.4 | 38.1 | 35.6 |
-| Style contrast | 53.9 | 36.6 | 37.7 |
-| Glossary | 48.2 | 41.9 | 37.1 |
-| Markup | 64.5 | 55.1 | 41.3 |
+| Dialogue | 43.8 | 38.4 | 35.6 |
+| Style contrast | 53.9 | 37.1 | 37.7 |
+| Glossary | 61.9 | 56.3 | 37.1 |
+| Markup | 62.2 | 54.4 | 41.3 |
 
+- Glossary lines are translated with their terms; 86% of the requested terms appear in the output
+  (29% without the terms, 20% for OPUS-MT). The test terms are not used as hints in training.
+- Dialogue and markup score lower than 0.2.0 (44.4 and 64.5). The markup drop is larger than the
+  variation between samples of the test lines.
 - `testsets/probe.csv` (100 lines of mistakes seen in earlier versions, not reviewed) scores
-  54.7. Part of the training data was collected for those mistakes.
-- OPUS-MT takes no style, so the first column has information it does not.
+  53.9. Part of the training data was collected for those mistakes.
+- OPUS-MT takes no style or glossary, so the first column has information it does not.
 - Part of the training data follows the same pronoun conventions as the test sets. Real subtitles
   will probably score lower.
 - Markup scores include the code that protects placeholders; all test lines kept their tokens.
 - On the dialogue set, a 12 billion parameter LLM (Gemma 4 12B) scored 50.4.
 
-Latency on a mainstream desktop CPU, 4 threads, one line: median 13 ms, 95th percentile 20 ms.
+Latency on a mainstream desktop CPU, 4 threads, one line, over repeated runs: median 13 to 18 ms,
+95th percentile 21 to 29 ms.
 
 ## Limitations
 - Idioms are often translated word for word.
@@ -63,7 +70,9 @@ Latency on a mainstream desktop CPU, 4 threads, one line: median 13 ms, 95th per
 - Sound descriptions such as `[Door slams]` come out wrong.
 - Cut-off lines can be translated badly.
 - `neutral` still picks kinship pronouns such as anh / em on its own.
-- Glossaries are not supported; names and game terms may be translated.
+- A glossary term can still be missed (about one in seven on the test set), most often slang
+  with an everyday meaning and names used to address someone; the command warns about it.
+- Without a glossary, names and game terms may be translated.
 - A lone `<` or `>` in ordinary text is garbled.
 - A sentence split back over two subtitle cues can break a Vietnamese compound word.
 

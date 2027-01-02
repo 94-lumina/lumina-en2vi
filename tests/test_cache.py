@@ -3,6 +3,7 @@ import os
 
 import pytest
 
+from envi import inputs
 from envi.train import cache, data
 
 
@@ -63,3 +64,14 @@ def test_a_public_cache_refuses_personal_records(tmp_path, sp_path):
     assert len(cache.open_dataset(tmp_path, sp_path, "personal")) == 1
     with pytest.raises(ValueError, match="personal"):
         cache.open_dataset(tmp_path, sp_path, "public")
+
+
+def test_term_hints_are_cached_and_kept_when_the_context_is_dropped(tmp_path, sp, sp_path):
+    hinted = record("I see the gate.", "Tôi thấy cái cổng.", "epic", ["We."])
+    hinted["terms"] = [["gate", "cổng"]]
+    write(tmp_path, [hinted, record("Run!", "Chạy đi!")])
+    cached = cache.open_dataset(tmp_path, sp_path, "public")
+    for keep, prev in ((True, ["We."]), (False, [])):
+        source, _, _ = data.collate(cached, sp, [(0, keep)], pad=400)
+        assert source[0].tolist() == inputs.encode_source(sp, hinted["en"], "epic", prev, glossary=hinted["terms"])
+    assert data.collate(cached, sp, [(1, True)], pad=400)[0][0].tolist() == inputs.encode_source(sp, "Run!")
