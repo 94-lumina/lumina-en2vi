@@ -1,6 +1,6 @@
 """Build model.onnx.zip: int8 encoder and decoder, for apps that run ONNX.
 
-Usage: python -m envi onnx [--run runs/public/styles]
+Usage: python -m envi onnx [--run runs/public/styles4]
 
 Writes dist/model.onnx.zip. The cases in it are made with the packed files themselves.
 """
@@ -244,7 +244,7 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
         prog="envi onnx", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    parser.add_argument("--run", type=Path, default=Path("runs/public/styles"), help="the training run to export")
+    parser.add_argument("--run", type=Path, default=Path("runs/public/styles4"), help="the training run to export")
     args = parser.parse_args(argv)
     source, dist = Path.cwd(), Path.cwd() / "dist"
     with tempfile.TemporaryDirectory() as work:

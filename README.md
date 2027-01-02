@@ -1,6 +1,6 @@
 # lumina-en2vi: small English to Vietnamese translation
 
-Status: 0.1.2
+Status: 0.2.0
 
 [Tiếng Việt](README.vi.md)
 

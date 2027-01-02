@@ -1,6 +1,6 @@
-# Model card: lumina-en2vi 0.1.2
+# Model card: lumina-en2vi 0.2.0
 
-Status: 0.1.2
+Status: 0.2.0
 
 ## Model
 - Task: English to Vietnamese, one line at a time, with a style tag and up to two previous
@@ -13,8 +13,8 @@ Status: 0.1.2
   about 1.5 times slower.
 - License: Apache-2.0.
 
-0.1.1 and 0.1.2 have the same weights as 0.1.0. 0.1.1 added `standalone.py` and `cases.json` to
-`model.zip`; 0.1.2 added `model.onnx.zip`.
+0.2.0 has new weights: the same base, with the style stage trained again on more data. 0.1.1 and
+0.1.2 had the same weights as 0.1.0.
 
 ## Intended use
 Game and film subtitles and near real-time captions. Not for legal, medical, or other text where
@@ -24,12 +24,16 @@ a wrong translation can do harm. It translates one way only.
 | Stage | Pairs | Made of |
 |---|---|---|
 | Base | 31.0 million | FineTranslations web pairs, plus 45,000 synthetic lines |
-| Styles | 1.0 million | half web pairs, half synthetic dialogue and stories (repeated 4 times) |
+| Styles | 1.1 million | half web pairs, half synthetic dialogue, stories and gap lines (repeated 4 times) |
 
 - **Web pairs:** the Vietnamese is mostly human-written web text; the English side is machine
   translated from it.
 - **Synthetic data is AI-generated:** dialogue written and translated by DeepSeek V4.1 Flash, and
   story scenes written and reviewed with DeepSeek and Gemma 4 31B.
+- **Gap lines:** about 14,400 single lines for things the model got wrong. The English comes from
+  Tatoeba, Open English WordNet, Common Voice, public-domain books, or DeepSeek; DeepSeek wrote
+  the Vietnamese. About a fifth of the training lines are also written in lower case, without a
+  final period, or capitalised like a name.
 - Sources and licenses: [NOTICE](NOTICE).
 
 ## Scores
@@ -38,11 +42,13 @@ glossary, 100 markup lines), written for this project.
 
 | Test set | lumina-en2vi, style given | lumina-en2vi, `neutral` only | OPUS-MT en-vi |
 |---|---|---|---|
-| Dialogue | 44.8 | 38.8 | 35.6 |
-| Style contrast | 53.0 | 35.8 | 37.7 |
-| Glossary | 47.7 | 41.3 | 37.1 |
-| Markup | 61.7 | 54.2 | 41.3 |
+| Dialogue | 44.4 | 38.1 | 35.6 |
+| Style contrast | 53.9 | 36.6 | 37.7 |
+| Glossary | 48.2 | 41.9 | 37.1 |
+| Markup | 64.5 | 55.1 | 41.3 |
 
+- `testsets/probe.csv` (100 lines of mistakes seen in earlier versions, not reviewed) scores
+  54.7. Part of the training data was collected for those mistakes.
 - OPUS-MT takes no style, so the first column has information it does not.
 - Part of the training data follows the same pronoun conventions as the test sets. Real subtitles
   will probably score lower.
@@ -53,6 +59,7 @@ Latency on a mainstream desktop CPU, 4 threads, one line: median 13 ms, 95th per
 
 ## Limitations
 - Idioms are often translated word for word.
+- Rare and old-fashioned words are still often wrong.
 - Sound descriptions such as `[Door slams]` come out wrong.
 - Cut-off lines can be translated badly.
 - `neutral` still picks kinship pronouns such as anh / em on its own.

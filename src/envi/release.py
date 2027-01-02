@@ -2,7 +2,7 @@
 
 Writes dist/model.zip, dist/model.onnx.zip and the release notes.
 
-Usage: python -m envi release --repo FOLDER [--run runs/public/styles] [--force]
+Usage: python -m envi release --repo FOLDER [--run runs/public/styles4] [--force]
 
 Nothing is committed or pushed. All checks run before anything is written.
 """
@@ -237,7 +237,7 @@ def main(argv: list[str] | None = None) -> None:
         prog="envi release", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     parser.add_argument("--repo", type=Path, required=True, help="a clone of the public repository")
-    parser.add_argument("--run", type=Path, default=Path("runs/public/styles"), help="the training run to release")
+    parser.add_argument("--run", type=Path, default=Path("runs/public/styles4"), help="the training run to release")
     parser.add_argument("--force", action="store_true", help="discard uncommitted changes in the public folder")
     args = parser.parse_args(argv)
     try:

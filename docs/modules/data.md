@@ -9,6 +9,10 @@ Status: approved 2026-12-27
 | Synthetic dialogue from an open teacher model | Teacher must be Apache-2.0 or MIT | Dialogue and styles |
 | Synthetic dialogue from DeepSeek | Terms allow training other models | All styles |
 | Tatoeba en-vi | CC BY 2.0 FR | Optional, short sentences |
+| Tatoeba English sentences | CC BY 2.0 FR | Gap lines, translated here |
+| Open English WordNet 2024 | CC BY 4.0, plus the WordNet license | Gap lines: words and examples |
+| Common Voice sentence text | CC0 | Gap lines |
+| Project Gutenberg books | Public domain in the US; no Gutenberg name in the data | Gap lines, archaic |
 
 A source is added only after its license is read at the origin and recorded here.
 
@@ -127,6 +131,21 @@ a dropped name that was only called out is put back (other such lines are flagge
 on), and a casual scene using tao/mày is taken as rough. The glossary files that come
 with the stories are not used yet.
 
+## Gap lines
+English lines for words and constructions the model gets wrong, taken from the sources above
+and translated by DeepSeek into `data/translate/*.csv` (columns `id, english, vietnamese, style,
+source`). `python -m envi translated` writes `data/synthetic/translated/lines.jsonl`; `styles`
+trains on all of them and holds none out. The first import has 3,942 lines. Attribution for
+Tatoeba and WordNet goes into NOTICE with the first release trained on them.
+A second set (`generated_sentences.csv`, source `deepseek`, 4,210 lines) has both languages
+written by DeepSeek, plus standalone game names paired with its Vietnamese. In `epic` lines
+"maiden" is "thánh nữ"; in other styles it stays "thiếu nữ" (owner's choice).
+A third set (`rare_words.csv`, source `deepseek`, 6,333 lines) has sentences for 665 words of
+game text seen fewer than 20 times in training. Lines about the word itself, lines leaving it
+untranslated and neutral lines for archaic words were dropped. Only the word list came from
+game files; no game text is training data.
+Terms marked `held_out` in `testsets/probe.csv` are never collected.
+
 ## Styles
 | Tag | Typical self / addressee | Use |
 |---|---|---|
@@ -145,9 +164,18 @@ synthetic data. Other kinship pairs are picked from context when possible.
 Possible later styles: polite to elders, gamer slang, wuxia, southern dialect.
 
 ## Glossary data
-A share of synthetic lines carries term hints (see model.md) whose Vietnamese form appears in
-the target, plus lines where the hinted term must be kept unchanged.
+Design of 2027-01-02, not built yet. `styles` adds term hints (see model.md) to synthetic lines,
+from data already there.
+- A slot is a capitalised name found in both the English and the Vietnamese, or a short word
+  pair from the translated lines whose two sides are both found in a line.
+- Most hinted copies swap the slot on both sides for another pair from the same pool, so the
+  model has to follow the hint. The rest keep it, including names that stay English.
+- One or two hints a line. About 5% of training lines carry hints.
+- The source and target terms of `testsets/glossary.csv` and the held-out probe terms are never
+  used, so the scores measure unseen terms.
+- Goal: glossary term accuracy from 29% to at least 80%, with no set losing over 1 chrF.
 
 ## Augmentation
-On the English side: remove punctuation or casing, add speech-recognition style errors and
-fillers. Targets stay clean.
+`styles` writes a share of its training lines another way (`--augment`, default 0.2): English and
+context in lower case, no final period on either side, or a line of up to three words capitalised
+like a name. Validation is left as written. Speech-recognition errors and fillers are not done.

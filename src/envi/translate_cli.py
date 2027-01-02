@@ -12,7 +12,7 @@ from envi.subtitles import parse_srt, render_srt, translate_cues
 from envi.translate import Translator
 
 # Where a downloaded release is unpacked, then where a local fine-tune run exports to.
-MODEL_FOLDERS = (Path("model"), Path("runs/public/styles/ct2"))
+MODEL_FOLDERS = (Path("model"), Path("runs/public/styles4/ct2"))
 
 
 def default_model() -> Path:

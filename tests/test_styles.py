@@ -1,6 +1,7 @@
 """The training set of the dialogue and style stage."""
 
 import json
+import random
 
 from envi.data import styles
 
@@ -78,3 +79,42 @@ def test_validation_holds_unseen_scenes_and_the_base_web_lines(tmp_path):
     assert not {r["doc_id"] for r in valid} & {r["doc_id"] for r in train}
     assert "Held synthetic." not in {r["en"] for r in valid}
     assert stats["valid"] == len(valid) == 9
+
+
+def test_augmented_lines_change_the_english_and_not_the_meaning():
+    line = {"en": "Take the Old Road.", "vi": "Đi Đường Cũ.", "prev": ["Wait Here."]}
+    rng = random.Random(1)
+    seen = {(r["en"], r["vi"], tuple(r["prev"])) for r in (styles.augment(line, rng) for _ in range(60))}
+    assert seen == {
+        ("take the old road.", "Đi Đường Cũ.", ("wait here.",)),
+        ("Take the Old Road", "Đi Đường Cũ", ("Wait Here.",)),
+    }
+    assert line["en"] == "Take the Old Road." and line["prev"] == ["Wait Here."]
+
+
+def test_short_lines_are_also_seen_capitalised_like_names():
+    line = {"en": "iron sword", "vi": "kiếm sắt", "prev": []}
+    rng = random.Random(1)
+    assert {styles.augment(line, rng)["en"] for _ in range(20)} == {"Iron Sword"}
+
+
+def test_a_line_with_nothing_to_vary_is_kept():
+    line = {"en": "why?", "vi": "sao?", "prev": []}
+    assert styles.augment({**line, "en": "42?"}, random.Random(1))["en"] == "42?"
+
+
+def test_augmentation_keeps_the_size_and_leaves_validation_alone(tmp_path):
+    train, valid, stats = build(tmp_path, augment_share=1.0)
+    mine = [r for r in train if r["source"] in ("one", "two")]
+    assert len(mine) == 96 and stats["augment"] == 1.0
+    assert any(r["en"] == r["en"].lower() for r in mine) and any(not r["en"].endswith(".") for r in mine)
+    assert all(r["en"].endswith(".") for r in valid)
+
+
+def test_translated_lines_are_all_trained_on_and_none_held_out(tmp_path):
+    extra = write(tmp_path / "translated.jsonl", [
+        record(f"E{i}", 0, f"Listed {i}.", f"Liệt kê {i}.", "neutral", "tatoeba") for i in range(6)
+    ])
+    train, valid, stats = build(tmp_path, extra=[extra])
+    assert stats["train_source"]["tatoeba"] == 18
+    assert not [r for r in valid if r["source"] == "tatoeba"]

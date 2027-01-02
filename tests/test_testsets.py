@@ -149,3 +149,39 @@ def test_a_term_is_translated_the_same_way_everywhere():
     for row in load_glossary():
         for source, target in parse_glossary(row["glossary"]):
             assert targets.setdefault(source.casefold(), target) == target, (row["id"], source)
+
+
+PROBE_PATH = PATH.parent / "probe.csv"
+PROBE_COLUMNS = ["id", "group", "style", "term", "held_out", "english", "vietnamese", "reviewed"]
+
+
+def load_probe():
+    with PROBE_PATH.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        assert reader.fieldnames == PROBE_COLUMNS
+        return list(reader)
+
+
+def test_probe_set_is_complete():
+    rows = load_probe()
+    assert len(rows) == 100
+    assert len({row["id"] for row in rows}) == len(rows)
+    english = {row["english"] for row in rows}
+    assert len(english) == len(rows)
+    assert not english & {row["english"] for row in load() + load_markup() + load_glossary()}
+    assert {row["group"] for row in rows} == {"word", "phrase", "to", "casing"}
+    for row in rows:
+        assert row["style"] in STYLES, row["id"]
+        assert row["held_out"] in {"yes", "no"}, row["id"]
+        assert row["vietnamese"] and unicodedata.is_normalized("NFC", row["vietnamese"]), row["id"]
+
+
+def test_probe_terms_are_in_their_lines_and_held_out_ones_stay_apart():
+    rows = load_probe()
+    for row in rows:
+        if row["group"] in {"word", "phrase"}:
+            assert row["term"].casefold() in row["english"].casefold(), row["id"]
+    held = {row["term"].casefold() for row in rows if row["held_out"] == "yes"}
+    listed = {row["english"].casefold() for row in rows if row["held_out"] == "no"}
+    assert held
+    assert not [(term, line) for term in held for line in listed if re.search(rf"\b{re.escape(term)}\b", line)]

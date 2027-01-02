@@ -10,7 +10,7 @@ KEPT = [
     "data/tokenizer/spm32000.model",
     "data/web/000.domains.txt",
     "runs/baselines/opus/summary.json",
-    *(f"runs/public/{run}/{name}" for run in ("base", "styles")
+    *(f"runs/public/{run}/{name}" for run in ("base", "styles4")
       for name in ("best.pt", "run.json", "log.jsonl", "ct2/model.bin", "ct2/spm.model")),
 ]
 LEFT_OUT = [
@@ -20,7 +20,7 @@ LEFT_OUT = [
     "runs/public/base/ct2/eval-neutral/summary.json",
     "runs/public/trial/best.pt",
 ]
-RESUME = [f"runs/public/{run}/checkpoint.pt" for run in ("base", "styles")]
+RESUME = [f"runs/public/{run}/checkpoint.pt" for run in ("base", "styles4")]
 SECRET = ["AGENTS.local.md", "local.private-terms"]
 
 
@@ -56,7 +56,7 @@ def test_an_earlier_backup_is_not_replaced(root):
     assert first != second and first.is_file() and second.is_file()
 
 
-@pytest.mark.parametrize("gone", ["runs/public/styles/best.pt", "data/tokenizer/spm32000.model"])
+@pytest.mark.parametrize("gone", ["runs/public/styles4/best.pt", "data/tokenizer/spm32000.model"])
 def test_a_backup_that_would_be_incomplete_is_not_written(root, gone):
     (root / gone).unlink()
     with pytest.raises(backup.Incomplete, match=gone.split("/")[1]):

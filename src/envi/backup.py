@@ -11,7 +11,7 @@ import zipfile
 from datetime import datetime
 from pathlib import Path
 
-RUNS = ("runs/public/base", "runs/public/styles")
+RUNS = ("runs/public/base", "runs/public/styles4")
 # Enough to translate, to release, and to fine-tune from.
 RUN_FILES = ["best.pt", "run.json", "log.jsonl", *(f"ct2/{name}" for name in (
     "config.json", "model.bin", "shared_vocabulary.json", "spm.model"))]

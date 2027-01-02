@@ -3,6 +3,7 @@
 Usage: python -m envi train NAME [...]   a training run (see envi.train.run)
        python -m envi prepare            web files, dataset and tokens for the public build
        python -m envi stories FOLDER     import reviewed story files
+       python -m envi translated [...]   import the translated English files
        python -m envi styles [...]       the training set of the style stage
        python -m envi review [...]       the page for checking synthetic lines
        python -m envi translate [...]    translate a sentence or an SRT file
@@ -23,6 +24,7 @@ COMMANDS = {
         ("envi.train.cache", ["public", "full"]),
     ],
     "stories": [("envi.data.stories", None)],
+    "translated": [("envi.data.translated", None)],
     "styles": [("envi.data.styles", None)],
     "review": [("envi.review.__main__", None)],
     "translate": [("envi.translate_cli", None)],

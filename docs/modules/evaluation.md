@@ -9,6 +9,7 @@ Status: approved 2026-12-27
 | Style contrast | 100 lines x 7 styles | Written for this project, reviewed |
 | Markup and cut-off lines | 100 lines | Written for this project |
 | Glossary | 100 lines with term lists | Written for this project, reviewed |
+| Probe | 100 lines | Rare words, fixed phrases, "To ..." lines, casing; not yet reviewed |
 | General | Public benchmark such as FLORES | Evaluation only; check license, do not redistribute |
 
 A teacher model may draft Vietnamese references, but each one is checked by a person.
@@ -21,6 +22,8 @@ C001-C700 reviewed (complete). `markup.csv` (M001-M100) holds markup and cut-off
 lines; placeholders and tags must appear unchanged. Reviewed (complete). Proper names, including
 item and character names inside tags, stay in English unless a glossary says otherwise.
 `glossary.csv` (G001-G100) lists `source = target` terms per line. Reviewed (complete).
+`probe.csv` (P001-P100) checks reported faults; terms marked `held_out` are kept out of collected
+training lines, to show whether the model learned more than the listed words.
 These references are for evaluation only and are never used as training data or prompts.
 
 ## Metrics

@@ -1,8 +1,9 @@
 """The training set of the dialogue and style stage.
 
-Usage: python -I -m envi.data.styles [--repeat 4] [--web-ratio 1]
-Takes every synthetic line several times and a random share of the web lines of the public
+Usage: python -I -m envi.data.styles [--repeat 4] [--web-ratio 1] [--augment 0.2]
+Takes every synthetic and translated line several times and a random share of the web lines of the public
 dataset, and writes data/dataset/public-styles/. The base dataset is only read.
+A share of the training lines is written with other casing or without the final period.
 """
 
 import argparse
@@ -15,6 +16,8 @@ from envi.data import build as corpus
 from envi.data.web import test_set_keys
 
 WEB_SOURCE = "finetranslations"
+TRANSLATED = Path("data/synthetic/translated/lines.jsonl")
+NAME_WORDS = 3  # lines this short are also seen capitalised, like item and class names
 SYNTHETIC = [Path("data/synthetic/deepseek-flash/scenes.jsonl"), Path("data/synthetic/stories/scenes.jsonl")]
 
 
@@ -34,10 +37,30 @@ def _web(path: Path, share: float, held: set[str], seed: int):
                 yield record
 
 
+def augment(record: dict, rng: random.Random) -> dict:
+    """The record in another written form of the same line, or unchanged if it has none.
+
+    Lower case covers the context too, as speech recognition would. A dropped final period is
+    dropped on both sides, so the model does not learn to add one.
+    """
+    en, vi = record["en"], record["vi"]
+    variants = []
+    if en != en.lower():
+        variants.append({"en": en.lower(), "prev": [line.lower() for line in record.get("prev", [])]})
+    if en.endswith(".") and not en.endswith("..") and vi.endswith(".") and not vi.endswith(".."):
+        variants.append({"en": en[:-1], "vi": vi[:-1]})
+    words = en.split()
+    if len(words) <= NAME_WORDS:
+        named = " ".join(word[:1].upper() + word[1:] for word in words)
+        if named != en:
+            variants.append({"en": named})
+    return {**record, **rng.choice(variants)} if variants else record
+
+
 def build_styles(
     synthetic: list[list[Path]], base_dir: Path, out_dir: Path, tier: str, exclude: set[str],
     repeat: int = 4, web_ratio: float = 1.0, valid_pairs: int = corpus.VALID_PAIRS, seed: int = 1,
-    workers: int = 1,
+    workers: int = 1, augment_share: float = 0.0, extra: list[Path] = (),
 ) -> dict:
     """Write the fine-tuning set.
 
@@ -50,6 +73,11 @@ def build_styles(
     lines = (own / "train.jsonl").read_text(encoding="utf-8").splitlines()
     held = [json.loads(line) for line in (own / "valid.jsonl").read_text(encoding="utf-8").splitlines()]
     held_keys = {corpus._pair_key(record) for record in held}
+    if extra:
+        # Lines collected one by one to fill gaps: a validation share would take them all.
+        added = out_dir / "extra"
+        corpus.build([list(extra)], added, tier, exclude, 0, workers)
+        lines += (added / "train.jsonl").read_text(encoding="utf-8").splitlines()
 
     sources, styles = Counter(), Counter()
 
@@ -59,13 +87,22 @@ def build_styles(
 
     web_total = json.loads((base_dir / "stats.json").read_text(encoding="utf-8"))["train_source"][WEB_SOURCE]
     share = min(web_ratio * repeat * len(lines) / web_total, 1.0)
+    rng = random.Random(seed)
+
+    def write(handle, record: dict) -> None:
+        if rng.random() < augment_share:
+            record = augment(record, rng)
+        handle.write(json.dumps(record, ensure_ascii=False) + "\n")
+
     temporary = out_dir / "train.tmp"
     with temporary.open("w", encoding="utf-8", newline="\n") as handle:
         for line in lines:
-            handle.write((line + "\n") * repeat)
-            count(json.loads(line), repeat)
+            record = json.loads(line)
+            for _ in range(repeat):
+                write(handle, record)
+            count(record, repeat)
         for record in _web(base_dir / "train.jsonl", share, held_keys, seed):
-            handle.write(json.dumps(record, ensure_ascii=False) + "\n")
+            write(handle, record)
             count(record)
     temporary.replace(out_dir / "train.jsonl")
 
@@ -74,7 +111,7 @@ def build_styles(
         "".join(json.dumps(record, ensure_ascii=False) + "\n" for record in held), encoding="utf-8", newline="\n"
     )
     stats = {
-        "tier": tier, "train": sum(sources.values()), "valid": len(held), "repeat": repeat, "web_ratio": web_ratio,
+        "tier": tier, "train": sum(sources.values()), "valid": len(held), "repeat": repeat, "web_ratio": web_ratio, "augment": augment_share,
         "train_source": dict(sources), "train_style": dict(styles),
         "valid_source": dict(Counter(record["source"] for record in held)),
     }
@@ -86,14 +123,17 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="envi.data.styles", description=__doc__)
     parser.add_argument("--repeat", type=int, default=4, help="times each synthetic line is used")
     parser.add_argument("--web-ratio", type=float, default=1.0, help="web lines per synthetic line used")
+    parser.add_argument("--augment", type=float, default=0.2, help="share of training lines written another way")
     args = parser.parse_args()
 
     base = Path("data/dataset/public")
+    extra = [TRANSLATED] if TRANSLATED.exists() else []
     if missing := [path.as_posix() for path in [*SYNTHETIC, base / "train.jsonl"] if not path.exists()]:
         raise SystemExit(f"missing: {', '.join(missing)}")
     stats = build_styles(
         [[path] for path in SYNTHETIC], base, Path("data/dataset/public-styles"), "public",
         test_set_keys(Path("testsets")), args.repeat, args.web_ratio, workers=len(SYNTHETIC),
+        augment_share=args.augment, extra=extra,
     )
     print(json.dumps(stats, ensure_ascii=False, indent=1))
 

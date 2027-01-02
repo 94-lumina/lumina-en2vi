@@ -74,7 +74,7 @@ def source(tmp_path):
     write(folder, "docs/ops/scores.json", json.dumps({"1.2.3": {"weights": weights, "chrf": SCORES}}))
     commit(folder)
 
-    run = folder / "runs" / "public" / "styles"
+    run = folder / "runs" / "public" / "styles4"
     (run / "ct2" / "eval").mkdir(parents=True)
     torch.save({"tiers": ["public"]}, run / "best.pt")
     for name in release.MODEL_FILES:
@@ -96,7 +96,7 @@ def files(folder):
 
 
 def run(source, target, **options):
-    return release.release(source, target, source / "runs/public/styles", source / "dist", **options)
+    return release.release(source, target, source / "runs/public/styles4", source / "dist", **options)
 
 
 def test_only_the_public_files_are_exported_without_private_parts(source, target):
@@ -178,13 +178,13 @@ def test_an_unclosed_private_mark_stops_the_release(source, target):
 
 
 def test_a_model_that_saw_personal_data_is_refused(source, target):
-    torch.save({"tiers": ["personal", "public"]}, source / "runs/public/styles/best.pt")
+    torch.save({"tiers": ["personal", "public"]}, source / "runs/public/styles4/best.pt")
     refused(source, target, "personal")
 
 
 def test_an_export_older_than_its_checkpoint_is_refused(source, target):
-    old = (source / "runs/public/styles/best.pt").stat().st_mtime - 100
-    os.utime(source / "runs/public/styles/ct2/model.bin", (old, old))
+    old = (source / "runs/public/styles4/best.pt").stat().st_mtime - 100
+    os.utime(source / "runs/public/styles4/ct2/model.bin", (old, old))
     refused(source, target, "export")
 
 
@@ -199,7 +199,7 @@ def test_files_git_ignores_in_the_public_folder_are_kept(source, target):
 
 
 def test_a_model_that_does_not_reproduce_the_cases_is_refused(source, target):
-    write(source / "runs/public/styles/ct2", "config.json", "another model\n")
+    write(source / "runs/public/styles4/ct2", "config.json", "another model\n")
     refused(source, target, "make_cases")
 
 

@@ -48,6 +48,10 @@ lines.
 The user supplies `source = target` entries. Matching entries are passed as term hints. If a
 requested target is missing from the output, a warning is reported.
 
+Not built yet. `.\envi translate --glossary FILE` reads one entry a line. An entry matches whole
+words of the current line, ignoring case and a final `s`, `es` or `'s`, longest first. Hints are
+kept when context is dropped. Evaluation passes each glossary row's terms to the model.
+
 ## Subtitle files (SRT, VTT)
 1. Join cues that form one sentence (`envi.subtitles`): at most 3, no pause over 1 s, no new
    speaker, and the same italics and position. Lyrics are never joined.

@@ -1,6 +1,6 @@
 # lumina-en2vi: model nhỏ dịch tiếng Anh sang tiếng Việt
 
-Status: 0.1.2
+Status: 0.2.0
 
 [English](README.md)
 

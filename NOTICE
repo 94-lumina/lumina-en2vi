@@ -13,6 +13,17 @@ Training data attribution
 - Synthetic dialogue generated with DeepSeek V4.1 Flash. This data is AI-generated.
 - Story scenes written and reviewed with DeepSeek and Gemma 4 31B (Google, Apache-2.0).
   This data is AI-generated.
+- English sentences from Tatoeba (https://tatoeba.org), CC BY 2.0 FR:
+  https://creativecommons.org/licenses/by/2.0/fr/
+  Selected and translated into Vietnamese by machine for this project.
+- Words and example sentences from Open English WordNet 2024
+  (https://github.com/globalwordnet/english-wordnet), CC BY 4.0:
+  https://creativecommons.org/licenses/by/4.0/
+  It is derived from WordNet, Copyright Princeton University, used under the WordNet License:
+  https://wordnet.princeton.edu/license-and-commercial-use
+  Selected and translated into Vietnamese by machine for this project.
+- English sentences from Mozilla Common Voice (CC0) and from books in the public domain,
+  translated into Vietnamese by machine for this project.
 
 Tools used to prepare the data
 ------------------------------

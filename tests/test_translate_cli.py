@@ -85,8 +85,8 @@ def test_the_entry_point_knows_the_command(monkeypatch):
 @pytest.mark.parametrize(
     "folders, expected",
     [
-        (["model", "runs/public/styles/ct2"], "model"),
-        (["runs/public/styles/ct2"], "runs/public/styles/ct2"),
+        (["model", "runs/public/styles4/ct2"], "model"),
+        (["runs/public/styles4/ct2"], "runs/public/styles4/ct2"),
         ([], "model"),
     ],
 )

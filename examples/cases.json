@@ -1,6 +1,6 @@
 {
  "about": "Check a port of standalone.py against these. 'pieces' must match exactly; 'output' matches with the versions in 'made_with' and may differ slightly on another CPU.",
- "model": "0.1.2",
+ "model": "0.2.0",
  "settings": {
   "compute_type": "int8",
   "beam_size": 1,
@@ -25,7 +25,7 @@
     ".",
     "</s>"
    ],
-   "output": "Cả tối nay tôi đợi bạn."
+   "output": "Tôi đợi bạn cả đêm."
   },
   {
    "text": "Do you want to grab something to eat?",
@@ -64,7 +64,7 @@
     ".",
     "</s>"
    ],
-   "output": "Mời ông ngồi xem xét yêu cầu của ông, chúng tôi sẽ ngồi."
+   "output": "Mời ông ngồi vào ghế trong lúc chúng tôi xem xét yêu cầu của ông."
   },
   {
    "text": "Get out of my sight before I lose my temper.",
@@ -86,7 +86,7 @@
     ".",
     "</s>"
    ],
-   "output": "Cút khỏi mắt tao trước khi tao nổi nóng."
+   "output": "Biến khỏi mắt tao trước khi tao nổi điên."
   },
   {
    "text": "Come with me, I'll show you the way.",
@@ -130,7 +130,7 @@
     ".",
     "</s>"
    ],
-   "output": "Em yên tâm, anh sẽ chăm sóc em."
+   "output": "Đừng lo, anh sẽ chăm em."
   },
   {
    "text": "Wait for me, I'm coming with you.",
@@ -176,7 +176,7 @@
     ".",
     "</s>"
    ],
-   "output": "Mình đưa cho anh cậu rồi."
+   "output": "Mình đưa cho anh cậu."
   },
   {
    "text": "She left this morning.",
@@ -236,7 +236,7 @@
     ".",
     "</s>"
    ],
-   "output": "Không nữa."
+   "output": "Giờ thì không còn nữa."
   },
   {
    "text": "Then we found shelter.",
@@ -397,7 +397,7 @@
     ".",
     "</s>"
    ],
-   "output": "Được - giữ tiền đi."
+   "output": "Được - giữ tiền lại."
   },
   {
    "text": "I was there from 1986–1990.",
@@ -465,7 +465,7 @@
     "...",
     "</s>"
    ],
-   "output": "\"Nó đã kết thúc,\" anh nói..."
+   "output": "\"Nói xong rồi,\" anh nói..."
   },
   {
    "text": "  Too   many    spaces here. ",
@@ -496,7 +496,7 @@
     "!",
     "</s>"
    ],
-   "output": "Hãy ra khỏi đây ngay!"
+   "output": "Rời khỏi đây ngay!"
   },
   {
    "text": "<i>Three years later</i>",
@@ -574,7 +574,7 @@
     ".",
     "</s>"
    ],
-   "output": "Bạn lưu tiến độ của mình?\\nDữ liệu chưa lưu sẽ bị mất."
+   "output": "Bạn lưu tiến độ của mình không?\\nDữ liệu chưa lưu sẽ bị mất."
   },
   {
    "text": "1990",
